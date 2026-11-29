@@ -641,7 +641,6 @@
 | [fengmz/ForestRest](https://github.com/fengmz/ForestRest) | ![ForestRest](https://raw.githubusercontent.com/fengmz/ForestRest/master/images/preview-light-16x9.png) |
 | [aejkatappaja/cendre-obsidian](https://github.com/aejkatappaja/cendre-obsidian) | ![cendre](https://raw.githubusercontent.com/aejkatappaja/cendre-obsidian/master/screenshot.jpg) |
 | [otmivi/aurora_glass](https://github.com/otmivi/aurora_glass) | ![Aurora Glass](https://raw.githubusercontent.com/otmivi/aurora_glass/master/screenshot.png) |
-| [yeechak/paper-ember](https://github.com/yeechak/paper-ember) | ![Paper Ember](https://raw.githubusercontent.com/yeechak/paper-ember/master/screenshot.png) |
 | [pleiadesm/TufteObsidian](https://github.com/pleiadesm/TufteObsidian) | ![Tufte](https://raw.githubusercontent.com/pleiadesm/TufteObsidian/master/screenshot.png) |
 | [alex-yelisieiev/cyber-obsidian](https://github.com/alex-yelisieiev/cyber-obsidian) | ![Cyber](https://raw.githubusercontent.com/alex-yelisieiev/cyber-obsidian/master/screenshot.png) |
 | [sakurastral/obsidian-march-theme](https://github.com/sakurastral/obsidian-march-theme) | ![March](https://raw.githubusercontent.com/sakurastral/obsidian-march-theme/master/image/cover.png) |
@@ -1055,9 +1054,12 @@
 | [chenhan12306/handbook-research](https://github.com/chenhan12306/handbook-research) | ![Handbook Research](https://raw.githubusercontent.com/chenhan12306/handbook-research/master/screenshot.png) |
 | [godlen4332/obsidian-enough-light](https://github.com/godlen4332/obsidian-enough-light) | ![Enough Light](https://raw.githubusercontent.com/godlen4332/obsidian-enough-light/master/cover.png) |
 | [acid-hastam/obsidian-behbahans-night](https://github.com/acid-hastam/obsidian-behbahans-night) | ![Behbahans Night](https://raw.githubusercontent.com/acid-hastam/obsidian-behbahans-night/master/screenshot.png) |
-| [abdullahhasan42/clair-obscur-expedition-33-theme](https://github.com/abdullahhasan42/clair-obscur-expedition-33-theme) | ![Clair Obscur Expedition 33](https://raw.githubusercontent.com/abdullahhasan42/clair-obscur-expedition-33-theme/master/screenshots/note-lumiere.jpg) |
+| [abdullahhasan42/clair-obscur-expedition-33-theme](https://github.com/abdullahhasan42/clair-obscur-expedition-33-theme) | ![Clair Obscur Expedition 33](https://raw.githubusercontent.com/abdullahhasan42/clair-obscur-expedition-33-theme/master/screenshots/title-themeonly-lumiere.jpg) |
 | [jsanzdev/obsidian-scratch-buffer](https://github.com/jsanzdev/obsidian-scratch-buffer) | ![Scratch Buffer](https://raw.githubusercontent.com/jsanzdev/obsidian-scratch-buffer/master/screenshot.png) |
 | [maxchoi528/vaultvale-theme](https://github.com/maxchoi528/vaultvale-theme) | ![VaultVale Hearthwood](https://raw.githubusercontent.com/maxchoi528/vaultvale-theme/master/screenshot.png) |
 | [gustavczar/sunset-drive](https://github.com/gustavczar/sunset-drive) | ![Sunset Drive](https://raw.githubusercontent.com/gustavczar/sunset-drive/master/screenshot.png) |
 | [0xgani/obsidian-jade-horse](https://github.com/0xgani/obsidian-jade-horse) | ![Jade Horse](https://raw.githubusercontent.com/0xgani/obsidian-jade-horse/master/screenshot.png) |
 | [nekoshift777i/obsidian-duotone](https://github.com/nekoshift777i/obsidian-duotone) | ![Duotone](https://raw.githubusercontent.com/nekoshift777i/obsidian-duotone/master/screenshot.png) |
+| [shadowokami4/mirrored-pages](https://github.com/shadowokami4/mirrored-pages) | ![Mirrored Pages](https://raw.githubusercontent.com/shadowokami4/mirrored-pages/master/screenshot.png) |
+| [yeechak/obsidian-margin](https://github.com/yeechak/obsidian-margin) | ![Margin](https://raw.githubusercontent.com/yeechak/obsidian-margin/master/screenshots/screenshot.png) |
+| [mufasa-source-ux/ARIS-obsidian-theme](https://github.com/mufasa-source-ux/ARIS-obsidian-theme) | ![ARIS](https://raw.githubusercontent.com/mufasa-source-ux/ARIS-obsidian-theme/master/screenshot.png) |
