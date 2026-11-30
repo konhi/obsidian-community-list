@@ -1063,3 +1063,12 @@
 | [shadowokami4/mirrored-pages](https://github.com/shadowokami4/mirrored-pages) | ![Mirrored Pages](https://raw.githubusercontent.com/shadowokami4/mirrored-pages/master/screenshot.png) |
 | [yeechak/obsidian-margin](https://github.com/yeechak/obsidian-margin) | ![Margin](https://raw.githubusercontent.com/yeechak/obsidian-margin/master/screenshots/screenshot.png) |
 | [mufasa-source-ux/ARIS-obsidian-theme](https://github.com/mufasa-source-ux/ARIS-obsidian-theme) | ![ARIS](https://raw.githubusercontent.com/mufasa-source-ux/ARIS-obsidian-theme/master/screenshot.png) |
+| [topos-lab/obsidian-theme-typora-github](https://github.com/topos-lab/obsidian-theme-typora-github) | ![Typora GitHub](https://raw.githubusercontent.com/topos-lab/obsidian-theme-typora-github/master/screenshots/screenshot.png) |
+| [zebbkira/rubber-hose-theme](https://github.com/zebbkira/rubber-hose-theme) | ![Rubber Hose](https://raw.githubusercontent.com/zebbkira/rubber-hose-theme/master/screenshot.png) |
+| [bilibilijojo/precision-obsidian](https://github.com/bilibilijojo/precision-obsidian) | ![Precision](https://raw.githubusercontent.com/bilibilijojo/precision-obsidian/master/screenshot.png) |
+| [m2tthewk/cascadian-obsidian-theme](https://github.com/m2tthewk/cascadian-obsidian-theme) | ![Cascadian](https://raw.githubusercontent.com/m2tthewk/cascadian-obsidian-theme/master/screenshot.png) |
+| [jack2000-dev/wikipedium](https://github.com/jack2000-dev/wikipedium) | ![Wikipedium](https://raw.githubusercontent.com/jack2000-dev/wikipedium/master/assets/wikipedium_demo_light.png) |
+| [erencanucarr/ecu-dot](https://github.com/erencanucarr/ecu-dot) | ![Ecu Dot](https://raw.githubusercontent.com/erencanucarr/ecu-dot/master/screenshot.png) |
+| [erencanucarr/ecu-slate](https://github.com/erencanucarr/ecu-slate) | ![Ecu Slate](https://raw.githubusercontent.com/erencanucarr/ecu-slate/master/screenshot.png) |
+| [oemerhamzaoglu/breadbox-theme](https://github.com/oemerhamzaoglu/breadbox-theme) | ![Breadbox](https://raw.githubusercontent.com/oemerhamzaoglu/breadbox-theme/master/screenshot.png) |
+| [abhaymettu/obsidian-ametrine](https://github.com/abhaymettu/obsidian-ametrine) | ![Ametrine](https://raw.githubusercontent.com/abhaymettu/obsidian-ametrine/master/screenshot.png) |
