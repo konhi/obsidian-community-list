@@ -42,7 +42,6 @@
 | [Dangerzone Writing](https://github.com/akaalias/dangerzone-writing-plugin) | This plugin is dangerous! When you start it, you have to write without stopping for 100 seconds. If you stop, think and look around, after 3 seconds the plugin will DELETE what you've written in this note. |
 | [Maximise Active Pane](https://github.com/deathau/maximise-active-pane-obsidian) | Fill the workspace with the active pane. |
 | [Emoji Toolbar](https://github.com/oliveryh/obsidian-emoji-toolbar) | Quickly search for and insert emojis into your editor. |
-| [Fullscreen mode plugin](https://github.com/razumihin/obsidian-fullscreen-plugin) | Add a command to view a single document leaf in a fullscreen focus mode. |
 | [Leader Hotkeys](https://github.com/tgrosinger/leader-hotkeys-obsidian) | Add leader hotkey support to any command (like tmux or vim). |
 | [Footlinks](https://github.com/dahawong/obsidian-footlinks) | Extract URLs from main text to footer. |
 | [Mind Map](https://github.com/lynchjames/obsidian-mind-map) | Display Markdown notes as mind maps using Markmap. |
@@ -65,7 +64,6 @@
 | [YouHaveBeenStaring](https://github.com/fxal/obsidian-youhavebeenstaring-plugin) | Add a status bar indicator showing how long your vault has been open. |
 | [Autocomplete](https://github.com/yeboster/autocomplete-obsidian) | Autocomplete text to increase your typing speed. |
 | [Recent Files](https://github.com/tgrosinger/recent-files-obsidian) | Display a list of recently opened files. |
-| [Imgur](https://github.com/gavvvr/obsidian-imgur-plugin) | Upload images from your clipboard to imgur.com and embeds uploaded image to your note. |
 | [Checklist](https://github.com/delashum/obsidian-checklist-plugin) | Consolidate checklists across all files into a single view. |
 | [Search on Internet](https://github.com/hemile/obsidian-search-on-internet) | Add context menu items to search the internet based on the title of your note. |
 | [File path to URI](https://github.com/michalbures/obsidian-file-path-to-uri) | Convert file path to URI for easier use of links to local files outside of Obsidian. |
@@ -80,7 +78,6 @@
 | [Hotkeys for Bookmarks](https://github.com/vinzent03/obsidian-shortcuts-for-starred-files) | Set an individual hotkey for the first 9 bookmarked files and open them just with your keyboard. |
 | [Filename Heading Sync](https://github.com/dvcrn/obsidian-filename-heading-sync) | Keep the filename with the first heading of a file in sync. |
 | [Orthography](https://github.com/denisoed/obsidian-orthography) | Check & fix orthography errors in text. |
-| [Markdown Formatting Assistant](https://github.com/reocin/obsidian-markdown-formatting-assistant-plugin) | A formatting sidebar for Markdown and a command line interface to facilitate a faster workflow. |
 | [Journey](https://github.com/akaalias/obsidian-journey-plugin) | Discover the story between your notes. |
 | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | Run advanced queries over your vault. |
 | [Tag Wrangler](https://github.com/pjeby/tag-wrangler) | Rename, merge, toggle, and search tags from the tag pane. |
@@ -116,9 +113,7 @@
 | [Text Snippets](https://github.com/arianakhit/text-snippets-obsidian) | Snippets for faster typing. Replace text templates, create your own, and expand text shortcuts. |
 | [Consistent Attachments and Links](https://github.com/dy-sh/obsidian-consistent-attachments-and-links) | Move note attachments and update links automatically. |
 | [LanguageTool Integration](https://github.com/clemens-e/obsidian-languagetool-plugin) | Advanced grammar and spell checking, powered by LanguageTool. |
-| [PlantUML](https://github.com/joethei/obsidian-plantuml) | Generate PlantUML diagrams. |
 | [Open cards in imdone](https://github.com/imdone/imdone-obsidian-plugin) | Open cards in imdone kanban from their source in Obsidian. |
-| [Outliner](https://github.com/vslinko/obsidian-outliner) | Work with your lists like in Workflowy or Roam Research. |
 | [Unique attachments](https://github.com/dy-sh/obsidian-unique-attachments) | Rename attachments, making their names unique (based on hashing of file content). |
 | [Dice Roller](https://github.com/obsidian-ttrpg-community/dice-roller) | Add a little randomness to your notes! |
 | [Extract url content](https://github.com/trashhalo/obsidian-extract-url) | Extract URL converting content into Markdown. |
@@ -132,7 +127,6 @@
 | [Simplified Chinese Word Splitting](https://github.com/aidenlx/cm-chs-patch) | Adds Simplified Chinese word splitting support for the editor and Vim mode. |
 | [Table Extended](https://github.com/aidenlx/table-extended) | Enable extended table support with MultiMarkdown 6 syntax. |
 | [Highlight Public Notes](https://github.com/dennisseidel/highlightpublicnotes-obsidian-plugin) | Warn that a note is public (based on a frontmatter attribute) by coloring the note red. |
-| [Media Extended](https://github.com/aidenlx/media-extended) | Integrate, manage video or audio directly in your notes, with enhanced playback and timestamp support. (Closed source) |
 | [Regex Pipeline](https://github.com/no3371/obsidian-regex-pipeline) | Set up custom regex rules to automatically format notes. |
 | [Juggl](https://github.com/hemile/juggl) | Add a completely interactive, stylable and expandable graph view. |
 | [Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) | Fight the forgetting curve by reviewing flashcards & entire notes. |
@@ -175,7 +169,6 @@
 | [Liquid Templates](https://github.com/oen/liquid-template) | Create your templates with LiquidJS tags support. |
 | [MetaEdit](https://github.com/chhoumann/MetaEdit) | Manage your metadata. |
 | [Static File Server](https://github.com/elias-sundqvist/obsidian-static-file-server) | Host subfolders as static file servers. |
-| [Easy Typing](https://github.com/yaozhuwa/easy-typing-obsidian) | Auto format when typing. |
 | [Aut-O-Backups](https://github.com/ryanpcmcquen/obsidian-dropbox-backups) | Automated Dropbox backups of your entire vault. |
 | [Sidebar Expand on Hover](https://github.com/toiq/obsidian-sidebar-expand-on-hover) | Expand or collapse the sidebar when your mouse is hovering on the left ribbon. |
 | [Zoottelkeeper Plugin](https://github.com/akosbalasko/zoottelkeeper-obsidian-plugin) | It maintains index files in all of your folders in your vault: if you create/delete/move a note, the index files will be updated automatically. It can be used to show folders in Graph View. |
@@ -199,12 +192,10 @@
 | [Kroki](https://github.com/gregzuro/obsidian-kroki) | Render Kroki diagrams. |
 | [Timeline](https://github.com/george-debug/obsidian-timeline) | Build great timelines. |
 | [Map View](https://github.com/esm7/obsidian-map-view) | An interactive map view for your notes. |
-| [Image Context Menus](https://github.com/nomarcub/obsidian-copy-url-in-preview) | Image context menus (mostly on right click): Copy to clipboard, Open in default app, Show in system explorer, Reveal file in navigation, Open in new tab. |
 | [Cursor Location](https://github.com/spslater/obsidian-cursor-location-plugin) | Display the location of the cursor (character and line number). |
 | [Initiative Tracker](https://github.com/obsidian-ttrpg-community/initiative-tracker) | TTRPG initiative tracker. |
 | [Enhancing Mindmap](https://github.com/markmindckm/obsidian-enhancing-mindmap) | Edit mindmaps with Markdown. |
 | [Breadcrumbs](https://github.com/michaelpporter/breadcrumbs) | Visualise the hierarchy of your vault using a breadcrumb trail or matrix view. |
-| [Open vault in VS Code](https://github.com/nomarcub/obsidian-open-vscode) | Ribbon button and command to open vault as a Visual Studio Code (VSCode) workspace. |
 | [Image Uploader](https://github.com/creling/obsidian-image-uploader) | Upload the image in your clipboard to any image hosting automatically when pasting. |
 | [Garble Text](https://github.com/kurakart/garble-text) | Turn all content in the app (notes, sidebar, etc) into garbled text so you can take screenshots without exposing sensitive data. |
 | [Paste Mode](https://github.com/jglev/obsidian-paste-mode) | Paste content and mark block quotes at any level of indentation. |
@@ -245,8 +236,6 @@
 | [Diagrams](https://github.com/zapthedingbat/drawio-obsidian) | Create and edit Draw.io diagrams. |
 | [Luhman](https://github.com/dyldog/luhman-obsidian-plugin) | Commands for handling a zettelkasten with Luhman-style IDs as filenames. |
 | [Daily Named Folder](https://github.com/nemoandrea/obsidian-daily-named-folder) | Like daily notes, but nested in a daily folder with a oneline summary. Better for attachment management & glanceability. |
-| [Trello](https://github.com/nathonius/obsidian-trello) | Connect Trello cards to notes. |
-| [Annotator](https://github.com/elias-sundqvist/obsidian-annotator) | Read and annotate PDFs and EPUB files. |
 | [CustomJS](https://github.com/saml-dev/obsidian-custom-js) | Reuse custom JavaScript across desktop and mobile. |
 | [Random Structural Diary](https://github.com/shockthunder/RandomStructuralDiary) | Pick random questions from a prepared question list and answer different questions each time. |
 | [Better File Link](https://github.com/marcjulianschwarz/obsidian-file-link) | Add better external file links to notes. |
@@ -307,7 +296,6 @@
 | [Oura Ring](https://github.com/kinabalu/obsidian-oura-plugin) | Import Oura Ring data into a note. |
 | [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location) | Customize attachment location with variables($filename, $data, etc) like Typora. |
 | [Crypto Lookup](https://github.com/kinabalu/obsidian-crypto-lookup) | Use the Cryptonator API to pull prices for crypto in a target currency. |
-| [Copy as Latex](https://github.com/mo-seph/obsidian-copy-as-latex) | Quickly copy Markdown as LaTeX, with citations. |
 | [Auto Split](https://github.com/jsartelle/obsidian-auto-split) | Open notes with split editor & preview. |
 | [Word Sprint](https://github.com/kinabalu/obsidian-word-sprint) | Word Sprint for your writing projects like NaNoWriMo. |
 | [Publish and GitHub URL](https://github.com/kometenstaub/copy-publish-url) | Copy or open the URL of the corresponding note on your Publish site. You can also open its Git commit history on GitHub. |
@@ -327,7 +315,6 @@
 | [From Template](https://github.com/mo-seph/obsidian-note-from-template) | Create new notes from Templates - for each Template, provides a Command to trigger it, and a form to fill in any variables in the template. |
 | [Overdue](https://github.com/parente/obsidian-overdue) | Mark items as [[Overdue]] if they are not checked off by their due date. |
 | [Dialogue](https://github.com/holubj/obsidian-dialogue-plugin) | Create dialogues in Markdown. |
-| [Title Serial Number Plugin](https://github.com/yalvhe2009/obsidian-title-serial-number-plugin) | Add serial numbers to your Markdown title. |
 | [Generic Initiative Tracker](https://github.com/beaurancourt/obsidian-generic-initiative-tracker) | TTRPG generic initiative tracker. |
 | [Second Window](https://github.com/javalent/second-window) | Allow images & notes to be viewed in new windows. |
 | [Theme Design Utilities](https://github.com/chrisgrieser/obsidian-theme-design-utilities) | Some utilities and quality-of-life features for designers of Obsidian themes. |
@@ -350,7 +337,6 @@
 | [JSON-CSV Importer](https://github.com/farling42/obsidian-import-json) | Import a JSON file containing an array of data, creating notes from a Handlebars template file. |
 | [Completr](https://github.com/tth05/obsidian-completr) | Advanced auto-completion for LaTeX, frontmatter, and standard writing. |
 | [Binary File Manager](https://github.com/qawatake/obsidian-binary-file-manager-plugin) | Detect new binary files in the vault and create Markdown files with metadata. |
-| [Local File Interface](https://github.com/qawatake/obsidian-local-file-interface-plugin) | Commands for moving files in and out of the vault. |
 | [Thino](https://github.com/quorafind/Obsidian-Thino) | Quickly capture memos and display them in the sidebar with a heatmap. (Closed source) |
 | [PARA Shortcuts](https://github.com/goatiful/para-shortcuts) | Useful commands to set up and manage your knowledge using the PARA method. |
 | [13th Age Statblocks](https://github.com/ben/obsidian-13th-age-statblocks) | Render 13th Age statblocks. |
@@ -368,7 +354,6 @@
 | [Code Block Labels](https://github.com/stbowers/obsidian-codeblock-labels) | Add labels to fenced code blocks. |
 | [Better Command Palette](https://github.com/alexbieg/obsidian-better-command-palette) | A command palette that does all of the things you want it to do. |
 | [Relativenumber (relative line numbers)](https://github.com/thisdotrob/obsidian-relativenumber-plugin) | Display relative line numbers in the editor's gutter. |
-| [Core Search Assistant](https://github.com/qawatake/obsidian-core-search-assistant-plugin) | Enhance built-in search: keyboard interface, card preview, bigger preview. |
 | [Save as Gist](https://github.com/ghedamat/obsidian-save-as-gist) | Save current note as a GitHub Gist. |
 | [Divide and Conquer](https://github.com/mikedidomizio/obsidian-divide-and-conquer) | Commands for bulk enabling/disabling of plugins. Useful for debugging when you have many plugins. |
 | [Excel to Markdown Table](https://github.com/ganesshkumar/obsidian-excel-to-markdown-table) | Paste data from Microsoft Excel, Google Sheets, Apple Numbers and LibreOffice Calc as Markdown tables. |
@@ -389,7 +374,6 @@
 | [Full Calendar](https://github.com/obsidian-community/obsidian-full-calendar) | Keep events and manage your calendar alongside all your other notes in your vault. |
 | [Heatmap Calendar](https://github.com/richardsl/heatmap-calendar-obsidian) | Activity Year Overview for DataviewJS, Github style – Track Goals, Progress, Habits, Tasks, Exercise, Finances, "Dont Break the Chain" etc. |
 | [Mark and Select](https://github.com/anselmwang/obsidian-mark-and-select) | Set mark, move cursors freely and select from mark to cursor position. |
-| [Bible Linker](https://github.com/kuchejak/obsidian-bible-linker-plugin) | Link/Copy multiple Bible verses easily using your own Bible files. Compatible with the Bible Study Kit. |
 | [CircuitJS](https://github.com/stevengann/obsidian-circuitjs) | Embed CircuitJS circuit simulations into notes. |
 | [Creases](https://github.com/liamcain/obsidian-creases) | Tools for effectively folding Markdown sections. |
 | [Kobo Highlights Importer](https://github.com/ogkevin/obsidian-kobo-highlights-import) | Import highlights from Kobo devices. |
@@ -402,7 +386,6 @@
 | [Vim Multibyte Char Search](https://github.com/anselmwang/obsidian-vim-multibyte-char-search) | Search multibyte characters by the first character of corresponding ASCII encoding of input method. For example, for Chinese, search by the first character of Pinyin. |
 | [Extract PDF Annotations](https://github.com/munach/obsidian-extract-pdf-annotations) | Extract PDF annotations (notes and highlights) and sort them by topic. |
 | [File Cleaner](https://github.com/johnsonhong997/obsidian-file-cleaner) | Clean empty files and unused attachments in your vault. |
-| [Card View Switcher](https://github.com/qawatake/obsidian-card-view-switcher-plugin) | Quick switcher with card view. |
 | [Novel word count](https://github.com/isaaclyman/novel-word-count-obsidian) | Display a word count, page count, creation date, or other statistics for each file, folder and vault in the File Explorer pane. |
 | [Navigate Cursor History](https://github.com/heycalmdown/navigate-cursor-history) | Remember the recent cursor position history and jump back and forth like VS Code. |
 | [Waypoint](https://github.com/idreesinc/Waypoint) | Easily generate dynamic MOCs in your folder notes using waypoints. Enables folders to show up in the graph view and removes the need for messy tags! |
@@ -437,7 +420,6 @@
 | [Paste image rename](https://github.com/reorx/obsidian-paste-image-rename) | Rename image after pasting, support name pattern and auto renaming. |
 | [Scroll Offset](https://github.com/lijyze/scroll-offset) | Preserve custom distances before or after cursor. |
 | [Execute Code](https://github.com/twibiral/obsidian-execute-code) | Execute code snippets within a note. |
-| [Korean Book Info](https://github.com/kmsk99/kr-book-info-plugin) | Crawl Yes24 to get book information. |
 | [Link Embed](https://github.com/seraphli/obsidian-link-embed) | Convert URLs in your notes into embeded previews. |
 | [Columns](https://github.com/tnichols217/obsidian-columns) | Create columns in Markdown. |
 | [Enveloppe](https://github.com/enveloppe/obsidian-enveloppe) | Publish your notes to a preconfigured GitHub repository. |
@@ -453,9 +435,7 @@
 | [Paste image Png to Jpeg](https://github.com/musug/obsidian-paste-png-to-jpeg) | Screenshot png to jpeg and compress and rename. |
 | [Folder Index](https://github.com/turulix/obsidian-folder-index) | Automatically generate a Map of Content for the current Folder and Subfolders. |
 | [Filename Emoji Remover](https://github.com/ytolun/obsidian-filename-emoji-remover) | Automatically remove emojis from filenames. Main purpose is to get rid of Dropbox sync issues for Readwise imported content. |
-| [ePub Reader](https://github.com/caronchen/obsidian-epub-plugin) | Open documents with ".epub" file extension. |
 | [Pandoc Reference List](https://github.com/obsidian-community/obsidian-pandoc-reference-list) | Display a formatted reference in the sidebar for each Pandoc citekey present in the current document. |
-| [Enhancing Export](https://github.com/mokeyish/obsidian-enhancing-export) | Enhanced export based on Pandoc. Allows export to formats like HTML, DOCX, ePub and PDF or Hugo. |
 | [Release Timeline](https://github.com/cakechaser/obsidian-release-timeline) | Release timeline rendered based on notes metadata with a Dataview-like syntax. |
 | [Folder Focus Mode](https://github.com/grochowski/obsidian-folder-focus-mode) | Focus the file explorer on chosen folder and its files and subdirectories, while hiding all the other elements. |
 | [BBCode Convertor](https://github.com/salockhart/obsidian-bbcode) | Convert Markdown files to BBCode. |
@@ -466,7 +446,6 @@
 | [Note Auto Creator](https://github.com/simontc/obsidian-note-autocreation) | Automatically create notes when links are created to them. |
 | [Local Quotes](https://github.com/sundevista/local-quotes) | Collect your quotes from all over the vault and embed them in different locations and watch them refreshing in real-time. |
 | [Yaml Manager](https://github.com/lijyze/obsidian-state-switcher) | Keep you away from directly operating YAML frontmatter. |
-| [Media DB](https://github.com/mprojectscode/obsidian-media-db-plugin) | Query multiple APIs for movies, series, anime, games, music releases and wiki articles, and import them into your vault. |
 | [Sequence Hotkeys](https://github.com/moolmanruan/obsidian-sequence-hotkeys) | Set hotkeys with key sequences instead of a single chord. |
 | [Packrat](https://github.com/therden/packrat) | Manage completed instances of recurring tasks that were created and completed using the Tasks plugin. |
 | [ExcaliBrain](https://github.com/zsviczian/excalibrain) | An interactive, structured mind-map of your Obsidian vault. |
@@ -494,7 +473,6 @@
 | [Zotero Link](https://github.com/vanakat/zotero-link) | Insert link to a Zotero item. |
 | [GoLinks](https://github.com/xavdid/obsidian-golinks) | Render go/links as clickable links. |
 | [Habit Tracker](https://github.com/narsail/habit-tracker-obsidian) | Display the Habits of a calendar week. |
-| [Typing Transformer](https://github.com/aptend/typing-transformer-obsidian) | Improved, configurable auto formatting as typing. |
 | [List Callouts](https://github.com/mgmeyers/obsidian-list-callouts) | Create simple callouts in lists. |
 | [Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts) | Type text shortcuts which are then replaced with JavaScript generated text. |
 | [Metadata Menu](https://github.com/mdelobelle/metadatamenu) | For data quality enthusiasts and Dataview users: access and manage the metadata of your notes. |
@@ -515,7 +493,6 @@
 | [Open File by Magic Date](https://github.com/simplgy/obsidian-open-file-by-magic-date) | Define a hotkey and Moment.js pattern for the file that is most important to you (eg: your daily/weekly/monthly note). |
 | [Heading Shifter](https://github.com/k4a-l/obsidian-heading-shifter) | Easily Shift and Change Markdown headings. |
 | [Group Snippets](https://github.com/mara-li/obsidian-group-snippets) | Create folder of snippets to activate them in one click! |
-| [Raindrop Highlights](https://github.com/kaiiiz/obsidian-raindrop-highlights-plugin) | Sync your Raindrop.io highlights. |
 | [Note Linker](https://github.com/alexw00/obsidian-note-linker) | Automatically find and create new links between notes. |
 | [Dashing cursor](https://github.com/9r0x/obsidian-dashing-cursor) | Enable a dashing cursor that follows the page scroll. |
 | [QuickShare](https://github.com/mcndt/obsidian-quickshare) | Securely share your notes with one click. Notes are end-to-end encrypted. No API keys or configuration required. |
@@ -529,7 +506,6 @@
 | [Simple Mention](https://github.com/der-tobi/obsidian-simple-mention) | Get highlighted mentions and mention suggestions. Find all occurrences of a mention. |
 | [Auto Hide](https://github.com/skjar/obsidian-auto-hide) | Collapse sidebars when clicking on the editor/viewer panel. |
 | [Janitor](https://github.com/canna71/obsidian-janitor) | Perform cleanup tasks on your vault. |
-| [Script Launcher](https://github.com/alessandroruggiero/script-launcher) | Add scripts shortcuts on your bottom bar and launch them. |
 | [Day and Night](https://github.com/cybert17/obsidian-day-and-night) | Automatically toggle themes between day theme and night theme on a set time schedule. |
 | [TikZJax](https://github.com/artisticat1/obsidian-tikzjax) | Render LaTeX and TikZ diagrams in your notes. |
 | [Todoist completed tasks](https://github.com/ledaryy/obsidian-todoist-completed-tasks) | Add completed Todoist tasks to your notes. |
@@ -556,7 +532,6 @@
 | [Note Synchronizer](https://github.com/tansongchen/obsidian-note-synchronizer) | Synchronize your notes to other note-based software like Anki, following more strictly the principles of Zettelkasten and treating each file as a note. |
 | [URL Namer](https://github.com/zfei/obsidian-url-namer) | Retrieve the HTML title of web pages to name external links. |
 | [Image Inserter](https://github.com/cloudy9101/obsidian-image-inserter) | Help users easily search and insert images to editors from Unsplash. |
-| [Keyboard Analyzer](https://github.com/noname-oni/obsidian-keyboard-analyzer) | See and analyse your keyboard hotkeys and shortcuts. |
 | [Plugin Update Tracker](https://github.com/swar8080/obsidian-plugin-update-tracker) | Know when installed plugins have updates and evaluate the risk of upgrading. |
 | [Update Relative Links](https://github.com/val3344/obsidian-update-relative-links) | Update relative links. |
 | [Readavocado Sync](https://github.com/innneang/obsidian-readavocado-sync) | Sync your Readavocado highlights. |
@@ -576,7 +551,6 @@
 | [qmd as md](https://github.com/danieltomasz/qmd-as-md-obsidian) | Edit, preview, and render Quarto (.qmd) files with executable code cells via Quarto to PDF, DOCX, HTML, or reveal.js. |
 | [Share to Flomo](https://github.com/kaminono/obsidian-to-flomo) | Quickly share content to Flomo. |
 | [Things3 Sync](https://github.com/royxue/obsidian-things3-sync) | Sync between Obsidian and Things3. Supports multi-language, tags and dates. |
-| [Mathpad](https://github.com/canna71/obsidian-mathpad) | Computer algebra system and calculator. |
 | [Ordered List Style](https://github.com/erykwalder/obsidian-list-style) | Set ordered list style inline. Alphabetic lists, Roman numeral lists, etc. |
 | [Trash Explorer](https://github.com/proog/obsidian-trash-explorer) | Restore and delete files from the Obsidian .trash folder. |
 | [New Note New Window](https://github.com/pr0dt0s/new-note-new-window) | Easily open new notes in a floating window. |
@@ -610,32 +584,26 @@
 | [BPMN](https://github.com/joleaf/obsidian-bpmn-plugin) | Enable viewing BPMN diagrams using bpmn-js. |
 | [Image Layouts](https://github.com/vertis/obsidian-image-layouts) | Add beautiful image layouts to your notes. |
 | [Asciimath](https://github.com/widcardw/obsidian-asciimath) | Add asciimath support. |
-| [Scrybble](https://github.com/scrybbling-together/scrybble) | Synchronize highlights from your ReMarkable tablet. |
 | [Auto Glossary](https://github.com/ennioitaliano/obsidian-auto-glossary) | Automatically create a glossary of files, an index of files, or both. |
 | [SamePage](https://github.com/samepage-network/obsidian-samepage) | Official SamePage client, the intra tool-for-thought protocol. |
 | [Numerals](https://github.com/gtg922r/obsidian-numerals) | Turn any code block into an advanced calculator. Evaluate math expressions on each line of a code block, including units, currency, and optional TeX rendering. |
 | [Hidden Folder](https://github.com/ptrsvltns/hidden-folder-obsidian) | Hidden Folder. |
-| [make.md](https://github.com/make-md/makemd) | Build custom, code-free workspaces using databases, visual views, and relational trackers. |
 | [markdown export](https://github.com/bingryan/obsidian-markdown-export-plugin) | Export Markdown to a package, including images. |
 | [Sync Graph Settings](https://github.com/xallt/sync-graph-settings) | Sync global graph settings (like color groups) to local graphs. |
 | [Writing](https://github.com/johackim/obsidian-writing) | Write and format your next book. |
 | [Transcription](https://github.com/djmango/obsidian-transcription) | Create high-quality transcriptions via Whisper from Markdown linked audio files. |
-| [Mindmap NextGen](https://github.com/james-tindal/obsidian-mindmap-nextgen) | Preview notes as Markmap mind maps. |
 | [External Link Opener](https://github.com/zorazrr/obsidian-link-opener) | Open external links using a modal or a tab. |
-| [Clipper](https://github.com/jgchristopher/obsidian-clipper) | Capture highlights from the web. |
 | [ProZen](https://github.com/cmoskvitin/obsidian-prozen) | Enter Zen mode to focus on writing. The plugin expands current tab to full screen removing everything but content. |
 | [Aggregator](https://github.com/seraphli/obsidian-aggregator) | Gather information from files, and make a summary in the file. |
 | [Text Dataset Aid](https://github.com/connerohnesorge/Text-Dataset-Aid-Plugin) | Create personal datasets for fine-tuning language models. |
 | [Chord Lyrics](https://github.com/nevernotmove/obsidian-chordlyrics) | Display chord names over lyrics. Supports line wrapping, section headers and auto-detection. |
 | [Crumbs](https://github.com/tgrosinger/crumbs-obsidian) | Breadcrumb navigation. |
-| [D2](https://github.com/terrastruct/d2-obsidian) | A modern diagram scripting language that turns text to diagrams. |
 | [Translate](https://github.com/fevol/obsidian-translate) | Translate text and notes with Google Translate, DeepL, Azure, and more. |
 | [DMN](https://github.com/joleaf/obsidian-dmn-plugin) | Enable viewing DMNs using dmn-js. |
 | [FuzzyTag](https://github.com/adriandersen/obsidian-fuzzytag) | Fuzzy match autocomplete tags in frontmatter. |
 | [Project Garden](https://github.com/bgoosman/obsidian-project-garden) | See all your projects in one place. |
 | [Workona Import](https://github.com/holmes555/workona-to-obsidian) | Import Workona resources through generated JSON file. |
 | [Read Later](https://github.com/canna71/obsidian-readlater) | Synch web pages to Markdown and integrate with read-it-later apps (Pocket, Instapaper). |
-| [Surfing](https://github.com/pkm-er/Obsidian-Surfing) | Surf the net like a web browser. |
 | [Toggle Case](https://github.com/matthewalner/obsidian-toggle-case) | Set a hotkey to toggle between `lowercase` `UPPERCASE` and `Title Case`. |
 | [Open Gate](https://github.com/nguyenvanduocit/obsidian-open-gate) | Embed any website to Obsidian, from now all, you have anything you need in one place. |
 | [Canvas Presentation](https://github.com/quorafind/Obsidian-Canvas-Presentation) | Display cards based on sequence. |
@@ -687,7 +655,6 @@
 | [Reference Map](https://github.com/anoopkcn/obsidian-reference-map) | Reference and citation map for literature review and discovery. |
 | [Khoj](https://github.com/khoj-ai/khoj) | An AI personal assistant for your digital brain. |
 | [Custom File Extensions Plugin](https://github.com/meeptech/obsidian-custom-file-extensions-plugin) | Simple and modular control over what views open what file extensions from the app settings. |
-| [Incremental ID](https://github.com/adziok/obsidian-incremental-id) | Generate Jira-like IDs for each note. |
 | [Canvas Mindmap](https://github.com/quorafind/Obsidian-Canvas-MindMap) | Make your canvas work like a mindmap. |
 | [Link Exploder](https://github.com/benhughes/obsidian-link-exploder) | Link Exploder creates a canvas from a note, embedding it's incoming (i.e. backlinks) and outgoing links onto the canvas (as well as the their linked notes). |
 | [Cycle In Sidebar](https://github.com/houcheng/obsidian-cycle-in-sidebar-plugin) | Hotkeys to cycle through tabs in the left or right sidebars. |
@@ -715,7 +682,6 @@
 | [ProgressBar](https://github.com/zwpaper/obsidian-progressbar) | Render CodeBlock into a progress bar based on time or manually. |
 | [Material Symbols](https://github.com/cberane/obsidian-material-symbols) | Add Google's Material Symbols (outlined). |
 | [Unicode Search](https://github.com/bambuscontrol/obsidian-unicode-search) | Search and insert Unicode characters into your editor. |
-| [Awesome Reader](https://github.com/awesomedog/obsidian-awesome-reader) | Add support for multiple ebook formats. Remember reading progress and create notes from the table of contents. |
 | [LaTeX Algorithms](https://github.com/samzhang02/obsidian-latex-algorithms) | Facilitate writing algorithm blocks in LaTeX. |
 | [Heading Level Indent](https://github.com/svonjoi/obsidian-heading-level-indent) | Indenting content under headers based on their level. |
 | [Open files with commands](https://github.com/lostpaul/ob-open-files-with-commands) | Create commands that only open one file at the time and that can be used with the commander plugin. |
@@ -727,8 +693,6 @@
 | [MSG Handler](https://github.com/ozntel/obsidian-msg-handler) | Easily display and search MSG files from Outlook in your vault. |
 | [ActivityWatch](https://github.com/grimmtheshrimp/aw-watcher-obsidian) | Integrate with ActivityWatch to allow detailed tracking of time spent in Obsidian. |
 | [Mixa](https://github.com/mixasite/obsidian-mixa) | Publish your notes and blog posts with Mixa. |
-| [Vextab](https://github.com/luigman/obsidian-vextab) | Render guitar tablature and music notation using Vextab. |
-| [Callout Manager](https://github.com/eth-p/obsidian-callout-manager) | Easily create and customize callouts. |
 | [Awesome Image](https://github.com/awesomedog/obsidian-awesome-image) | One-stop solution for image management and viewing. |
 | [Callout Integrator](https://github.com/cleoche/obsidian-callout-integrator) | Integrate long blocks of text into callouts. |
 | [Emoji Magic](https://github.com/simplgy/obsidian-emoji-magic) | Easily add emoji, with a powerful keyword search. |
@@ -778,8 +742,6 @@
 | [Colorful Note Borders](https://github.com/rusi/obsidian-colorful-note-borders) | Add customizable colorful borders to notes based on folder location or frontmatter metadata, enhancing visual organization. |
 | [Code Files](https://github.com/lukasbach/obsidian-code-files) | Edit code files with VS Code's powerful Monaco Editor. |
 | [Flashcard Learning](https://github.com/gaetanmuck/obsidian-flashcard-learning) | Improved flashcard learning system. |
-| [AnyBlock](https://github.com/any-block/any-block) | Take any fragment as a block and render it into multiple effects. |
-| [WuCai highlights Official](https://github.com/makediff/obsidian-wucai) | Sync WuCai highlights into your notes. |
 | [File Order](https://github.com/lukasbach/obsidian-file-order) | Use number-prefixes in your file names to define a custom order, and drag-and-drop the files to update that order. |
 | [Tab Rotator](https://github.com/autohub7/obsidian-tab-rotator) | Rotate opened files to the left or right with a specified interval. |
 | [Bulk open selected links](https://github.com/autohub7/obsidian-open-selected-links) | Easily open all selected links in edit mode. |
@@ -804,7 +766,6 @@
 | [Ring a secretary](https://github.com/vrtmrz/ring-a-secretary) | Yet another ChatGPT-powered digital secretary. |
 | [Latex Matrices](https://github.com/deltekk/Obsidian-Latex-Matrices) | Speed up LaTeX matrices writing. |
 | [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename) | Rename notes keeping previous title in existing links. |
-| [Folder notes](https://github.com/lostpaul/obsidian-folder-notes) | Create notes within folders that can be accessed without collapsing the folder, similar to the functionality offered in Notion. |
 | [Pocketbook Cloud Highlight Importer](https://github.com/lenalebt/obsidian-pocketbook-cloud-highlight-importer) | Import notes and highlights from your Pocketbook Cloud account. |
 | [Pivotal Tracker Integration](https://github.com/jonnydeates/obsidian-pivotal-tracker-integration-plugin) | Pull stories, bugs, chores from Pivotal Tracker. |
 | [File Diff](https://github.com/friebetill/obsidian-file-diff) | View the differences between two files with merge options. |
@@ -815,13 +776,10 @@
 | [Image OCR](https://github.com/kaffarell/obsidian-tesseract-ocr) | Run OCR on images and paste the result in the description. |
 | [GPT-LiteInquirer](https://github.com/ittuann/obsidian-gpt-liteinquirer-plugin) | Experience OpenAI ChatGPT assistance, drafting content without interrupting your creative flow. |
 | [Loom](https://github.com/cosmicoptima/loom) | A recursively branching interface to GPT-3 and other language models. |
-| [Links](https://github.com/mii-key/obsidian-links) | Manipulate links. |
-| [Confluence Integration](https://github.com/markdown-confluence/obsidian-integration) | Publish Markdown content to Atlassian Confluence. It supports some Obsidian Markdown extensions for richer content. |
 | [Copilot](https://github.com/logancyang/obsidian-copilot) | Run AI agents such as Claude Code, Codex, and OpenCode inside your vault. Turn your second brain into a smart assistant that gets knowledge work done. |
 | [GitHub Issue Augmentation](https://github.com/samprintz/obsidian-issue-augmentation-plugin) | Augment GitHub issue IDs. |
 | [Persistent Links](https://github.com/ivan-lednev/obsidian-persistent-links) | Automatically repair internal links to blocks and headings when moving them between files. |
 | [Personal Assistant](https://github.com/edonyzpc/personal-assistant) | AI-powered workflows to streamline the management of records, callouts, frontmatter, graph view, themes, and plugins. |
-| [April Automatic Timelines](https://github.com/april-gras/obsidian-auto-timelines) | Simple timeline generator for story tellers. |
 | [AI Mentor](https://github.com/clementpoiret/ai-mentor) | Meet your open source AI mentor. Ask questions, get answers, and learn new things. |
 | [Game Search](https://github.com/cmorooney/obsidian-game-search-plugin) | Help insert game metadata into game notes or vaults, optionally sync with Steam Library and Wishlist |
 | [Show Diff](https://github.com/ivan-lednev/obsidian-automatic-changelog) | Render Git diffs in your notes. |
@@ -832,11 +790,8 @@
 | [File Creation and Last Modified Timestamps in Status Bar](https://github.com/yustynn/obsidian-last-modified-timestamp-in-status-bar) | Dynamic display of file modification timestamp in the status bar. |
 | [Askify Sync](https://github.com/helloworldkr/Askify-Obsidian-Sync) | Syncing between Obsidian and Askify. |
 | [Custom State for Task List](https://github.com/okamiwong/obsidian-custom-state-for-task-list) | Add custom states to task list items. |
-| [Fuzzy Chinese Pinyin](https://github.com/lazyloong/obsidian-fuzzy-chinese) | Fuzzy search using Chinese Pinyin. |
 | [Financial Doc](https://github.com/studiowebux/obsidian-findoc) | Financial documentation and tracking using CSV format and Chart.js. |
 | [Auto Template Trigger](https://github.com/numeroflip/obsidian-auto-template-trigger) | Automatically prompt for a template, when creating a note. |
-| [Publish with Flowershow](https://github.com/flowershow/obsidian-flowershow) | Publish your Obsidian vault as a beautiful website. Perfect for digital gardens, blogs, documentation, wikis, and knowledge bases. |
-| [Ketcher](https://github.com/yulei-chen/obsidian-ketcher) | View or draw chemical structures and reactions using Ketcher. |
 | [Open Plugin Settings](https://github.com/mara-li/obsidian-open-settings) | Create a command to open a specified plugin settings. |
 | [MathLive](https://github.com/danzilberdan/obsidian-mathlive) | Visual LaTeX math editor with formula OCR. Scan screenshots, PDFs and handwriting into editable equations. |
 | [Auto Hide Cursor](https://github.com/jmxo/obsidian-auto-hide-cursor) | Hide the cursor when scrolling and show it again when moving the mouse. |
@@ -899,7 +854,6 @@
 | [EmoTagsTitler](https://github.com/cyfine/EmoTagsTitler) | Add the emojis contained in the tags to the beginning of the note title. |
 | [Advanced Random Note](https://github.com/karstenpedersen/obsidian-advanced-random-note) | Create commands from custom queries to open random notes. |
 | [Git Url](https://github.com/khuongduy354/obsidian-git-url) | Create a url to your file on your git remote repo. |
-| [Pathfinder 2E Action Icons](https://github.com/thiagocoutinhor/pf2-action-icons) | Display Pathfinder 2E action icons. |
 | [Badges](https://github.com/gapmiss/badges) | Add inline badges/callouts to notes. |
 | [Readability Score](https://github.com/zuchka/obsidian-readability) | Score the readabilty of your writing using the Flesch Reading Ease (FRE) formula. |
 | [Hide Folders](https://github.com/jonasdoesthings/obsidian-hide-folders) | Quickly toggle the visibility of specific folders in the file navigator based on configured names. Useful for hiding attachment folders. |
@@ -916,7 +870,6 @@
 | [Notes Sync Share](https://github.com/alt-er/obsidian-sync-share) | Sync and share (publish) your notes in your own private service. |
 | [NovelAI](https://github.com/salokingreen/NAI4Obsidian) | Generate text with NovelAI's models. |
 | [Password Protection](https://github.com/qing3962/password-protection) | Lock and protect your private notes and diary with a password, no encrypt, no decrypt. |
-| [LDS Scriptures Reference](https://github.com/pacokwon/obsidian-lds-library-plugin) | Easily insert references to LDS scriptures. |
 | [Edit History](https://github.com/antoniotejada/obsidian-edit-history) | Keep an automatic edit history of your notes, review the history, diff against or restore previous edits. |
 | [Memorization](https://github.com/nwindian/Memorization-Plugin) | Generate study index notes using a spaced repetition algorithm (SM-2). |
 | [TinyPNG Image](https://github.com/ckt1031/obsidian-tinypng-plugin) | Compress images using TinyPNG to save your storage. |
@@ -924,7 +877,6 @@
 | [Bulk Exporter](https://github.com/symunona/obsidian-bulk-exporter) | Filter, export notes from your vault using metadata into a customizable new structure. |
 | [Code Styler](https://github.com/mayurankv/Obsidian-Code-Styler) | Style codeblocks and inline code in reading view and editing view. |
 | [Auto Hyperlink](https://github.com/take6/obsidian-plugin-auto-hyperlink) | Insert hyperlink according to user-defined rule. |
-| [Colored Tags](https://github.com/pfrankov/obsidian-colored-tags) | Colorize tags in different colors to visually distinguish them from each other. |
 | [Ruled template](https://github.com/ypetremann/obsidian-ruled-template) | Use templates based on rules when creating a new file. |
 | [oblogger](https://github.com/lofttech/obsidian-oblogger) | Tag explorer and frontmatter logger. |
 | [Simple CanvaSearch](https://github.com/ddalexb/obsidian-simple-canvasearch) | Quickly fuzzysearch notes, cards and their content and shift focus to them within the currently opened canvas. |
@@ -933,7 +885,6 @@
 | [Source Scanner](https://github.com/gerrie-myburgh/source-scanner) | Scanner that extracts comments from source and places it in Markdown files. |
 | [Markdown to Slack Message](https://github.com/idreamer/markdown-to-slack-message) | Convert a Markdown note to the Slack message blocks that enable you to send to Slack. |
 | [Micro templates](https://github.com/epszaw/obsidian-micro-templates) | Flexible embedded micro templates powered by Javascript functions. |
-| [Poker](https://github.com/maadhattah/obsidian-poker) | Easily document and view your poker hands. |
 | [Color Palette](https://github.com/alegendstale/obsidian-color-palette) | Create and insert color palettes into your notes. |
 | [Link Tree](https://github.com/j-palindrome/obsidian-link-tree) | View file links and backlinks as a recursively expandable, filterable list with editable text, combining the structure of outliners like Dynalist & WorkFlowy with the flexibility of Obsidian. |
 | [Custom list character](https://github.com/lilian-pouliquen/obsidian-custom-list-character) | Choose the character to use when creating a bullet list between '-', '*' and '+'. |
@@ -971,7 +922,6 @@
 | [Cloze](https://github.com/dearvikki/obsidian-cloze-plugin) | Convert highlights, underlines, bolded texts or any selected texts into clozes. |
 | [Wikidata Importer](https://github.com/samwho/obsidian-wikidata-importer) | Import data from Wikidata into your vault. |
 | [Copilot auto completion](https://github.com/j0rd1smit/obsidian-copilot-auto-completion) | A highly configurable copilot-like auto-completion using the ChatGPT API. |
-| [UNITADE.md](https://github.com/falcion/UNITADE.md) | Treat any file as any view, code editor and syntax highlighting, modals for creating and renaming files, assign views for files, unloading registries and many more for advanced work with non-markdown files. |
 | [Quick note](https://github.com/jamesgreenblue/obsidian-quicknote) | Create a quick note in a floating window (on command or by right-clicking the Obsidian app icon). |
 | [Update modified date](https://github.com/alangrainger/obsidian-frontmatter-modified-date) | Automatically update a frontmatter modified date field when the file is modified. |
 | [Multi Tag](https://github.com/technohiker/obsidian-multi-tag) | Add tags to multiple notes at once. Either right-click a folder, or select multiple notes and right-click the selection. |
@@ -982,7 +932,6 @@
 | [Zotero Sync](https://github.com/frthjf/obsidian-zotero-sync-client) | Zotero API client to sync your Zotero library into your vault. |
 | [Harpoon](https://github.com/rodrez/obsidian-harpoon) | Use shortcuts to manage and navigate your top four frequently-used files. |
 | [Nostr Writer](https://github.com/jamesmagoo/nostr-writer) | Publish your writing directly to Nostr. |
-| [Image Converter](https://github.com/xryul/obsidian-image-converter) | Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align, drag-resize, rename with variables, and batch process images: WEBP, JPG, PNG, HEIC, TIF |
 | [Data Entry](https://github.com/waynevanson/data-entry-obsidian-plugin) | Create forms that save data simply; the data view of data entry. |
 | [Attachment Manager](https://github.com/chenfeicqq/obsidian-attachment-manager) | Bind attachment folder names to note names, which automatically rename, delete and show/hide when changed. |
 | [Nested tags graph](https://github.com/drpilman/obsidian-graph-nested-tags) | Link nested tags in graph view. |
@@ -1047,7 +996,6 @@
 | [Sync Contacts on macOS](https://github.com/motschel123/Mac-Contact-Sync-Obsidian) | Sync your macOS contacts. |
 | [Tag Page](https://github.com/mjsumpter/obsidian-tag-page) | Dynamically generate and update tag-specific pages, offering a consolidated view of each tag's references across your vault. |
 | [Contentful Publisher](https://github.com/ziyafenn/obsidian-contentful-publisher) | Manage your Contentful content. |
-| [ZotLit](https://github.com/aidenlx/zotlit) | Your Zotero research desk: browse and query your library, read and annotate PDFs, take literature notes, cite as you write, and export to Word with a formatted reference list. |
 | [Text Transform](https://github.com/ipshing/obsidian-text-transform) | Add options to transform text to different casings using keyboard shortcuts. |
 | [Copy Metadata](https://github.com/wenlzhang/obsidian-copy-metadata) | Copy file metadata, e.g., creation time, to clipboard. Insert copied metadata to file name. |
 | [Text Conversions](https://github.com/ironsigma/obsidian-text-conversions) | Perform various text conversions on the selected text. |
@@ -1060,7 +1008,6 @@
 | [Cardify](https://github.com/joshuakto/obsidian-cardify) | Create links for blocks in a Markdown file and generate Markdown file for each link within a folder. Enabling drag-and-drop of cards onto canvas. |
 | [Vocabulary Cards](https://github.com/meniam/obsidian-vocabulary-cards) | An easy way to display vocabulary words as flashcards and as a list. |
 | [Calctex](https://github.com/developer-mike/obsidian-calctex) | Calculate LaTeX formulas. |
-| [Timetracker](https://github.com/hedgehog1833/obsidian-timetracker) | A stopwatch whose value can be inserted in the editor with a hotkey. |
 | [Eleven Labs](https://github.com/veritas1/eleven-labs-obsidian-plugin) | Turn your notes into text-to-speech audio files with Eleven Labs. |
 | [digital paper](https://github.com/danferns/digital-paper-obsidian-plugin) | turn off backspace and undo, just like writing with a pen on real paper. |
 | [Merge Notes](https://github.com/fnya/merge-notes) | Merge the selected notes. |
@@ -1070,7 +1017,6 @@
 | [AnkiSync+](https://github.com/rochag07/anki-sync-plus) | Integration between Obsidian and Anki. |
 | [Moviegrabber](https://github.com/superschnizel/Obsidian-Moviegrabber) | Grab movie data from public APIs and transform it into notes that can be used with dataview and properties. |
 | [Auto Tag](https://github.com/ctrlaltfocus/obsidian-plugin-auto-tag) | Easily generate relevant tags for your notes or selected text. |
-| [Timer](https://github.com/raboro/obsidian-timer-plugin) | Measure time. |
 | [Go To Heading](https://github.com/oin/obsidian-gotoheading) | Quickly navigate between headings. |
 | [gpgCrypt](https://github.com/tejado/obsidian-gpgCrypt) | Encrypt your notes using GPG. Supports smartcards for enhanced security! Keep your information safe and accessible only to you. |
 | [Share Note](https://github.com/alangrainger/share-note) | Instantly share/publish a note, with the full theme and content exactly like you see in Obsidian. Data is shared encrypted by default, and only you and the person you send it to have the key. |
@@ -1081,11 +1027,9 @@
 | [Permalink Opener](https://github.com/kepano/obsidian-permalink-opener) | Open URLs based on a permalink or slug in the note properties. Useful with static site generators such as Jekyll, Hugo, Eleventy, etc. |
 | [iDoRecall](https://github.com/idorecall/idorecall) | Create recalls from your notes. |
 | [Recipe view](https://github.com/lachsh/obsidian-recipe-view) | View your notes as interactive recipe cards while you cook. |
-| [Modal forms](https://github.com/danielo515/obsidian-modal-form) | Define forms for capturing data that you will be able to open from anywhere you can run JavaScript. |
 | [Markdown table checkboxes](https://github.com/0x-dln/obsidian-table-checkboxes) | Add support for stateful checkboxes inside Markdown tables. |
 | [Image2LaTEX](https://github.com/hugo-persson/obsidian-ocrlatex) | Convert your images with math to LaTeX code. |
 | [Tag Breakdown Generator](https://github.com/hananoshikayomaru/obsidian-tag-generator) | Break down nested tags into multiple parent tags. |
-| [ReClipped Official](https://github.com/tech-reclipped/ReClipped-Obsidian-Official) | Export video annotations from ReClipped into your vault. |
 | [Ollama](https://github.com/hinterdupfinger/obsidian-ollama) | Enable the usage of Ollama within your notes. |
 | [Lunar Calendar](https://github.com/whg555/lunar-calendar) | A calendar that supports the lunar calendar. |
 | [Mini Vimrc](https://github.com/cabra-arretado/mini-vimrc-obsidian) | Add Vim keybindings via .vimrc |
@@ -1176,7 +1120,6 @@
 | [CalcCraft](https://github.com/klaudyu/CalcCraft) | Enable table-based calculations with a spreadsheet-like approach, utilizing references. Highlight the dependencies within tables and identifies circular references with support for array formulas. |
 | [Tag Buddy](https://github.com/moremeyou/Obsidian-Tag-Buddy) | Add, edit, and remove tags in reading mode. Copy, move, or edit tagged blocks in reading and edit mode. |
 | [Adjacency Matrix Exporter](https://github.com/danielegrazzini/adjacency-matrix-exporter) | Create a numerical adjacency matrix of your vault in two ways: Absolute and Normalized. |
-| [Key-Value List](https://github.com/christianwannerstedt/obsidian-key-value-list) | Turn lists into neatly formatted key-value lists. |
 | [Disk Usage](https://github.com/promptier/disk-usage) | Measure disk usage for tracking size of folders and file types. |
 | [Attachment Uploader](https://github.com/aningdev/obsidian-attachment-uploader) | Upload attachments to PicSee or uPic, with customization for commands and file type. |
 | [ChatCBT](https://github.com/clairefro/obsidian-chat-cbt-plugin) | AI-powered journaling assistant for your notes, inspired by cognitive behavioral therapy (CBT). |
@@ -1188,7 +1131,6 @@
 | [Quick Preview](https://github.com/ryotaushio/obsidian-quick-preview) | Quickly preview a suggestion before selecting it in link suggestions & quick switcher. |
 | [Desk](https://github.com/davidlandry93/obsidian-desk) | A desk to see notes at a glance. Requires Dataview. |
 | [tldraw](https://github.com/tldraw/obsidian-plugin) | Integration with tldraw, allowing users to draw and edit content on a virtual whiteboard. |
-| [Autocorrect Formatter](https://github.com/b-yp/obsidian-autocorrect) | Format Markdown content using Autocorrect. |
 | [Vim Yank Highlight](https://github.com/aleksey-rowan/obsidian-vim-yank-highlight) | Highlight yanked text in Vim mode. Enjoy that subtle animation you've missed so much. |
 | [TickTickSync](https://github.com/thesamim/TickTickSync) | Sync TickTick tasks. |
 | [Slash Commander](https://github.com/alephpiece/obsidian-slash-commander) | Customize the slash command list, assign each command an icon. |
@@ -1210,8 +1152,6 @@
 | [Intelligence](https://github.com/ransurf/obsidian-intelligence) | OpenAI GPT Assistants functionality |
 | [Neighbouring Files](https://github.com/fabianuntermoser/obsidian-neighbouring-files-plugin) | Navigate to the next and previous file in the current directory. |
 | [Storyclock Viewer](https://github.com/jonzfisher/obsidian-chronostory) | Map timing onto a storyclock. Inspired by Plot Devices Storyclock. |
-| [Local GPT](https://github.com/pfrankov/obsidian-local-gpt) | Local Ollama and OpenAI-like GPT's assistance for maximum privacy and offline access. |
-| [NoteToMP](https://github.com/sunbooshi/note-to-mp) | Send notes to WeChat MP drafts, or copy notes to WeChat MP editor, perfect preservation of note styles, support code highlighting, line numbers in code, and support local image uploads. |
 | [Wechat Public Platform](https://github.com/ai-chen2050/obsidian-wechat-public-platform) | Release the article from your vault to WeChat, Baidu Baijiahao, or another article release platform. |
 | [my anime list text exporter](https://github.com/xmoncoco/my_anime_list_text_exporter) | add anime data for your notes. |
 | [Meal Plan](https://github.com/tmayoff/obsidian-meals) | Meal planning and recipe manager. |
@@ -1224,7 +1164,6 @@
 | [Latex OCR](https://github.com/lucasvanmol/obsidian-latex-ocr) | Generate LaTeX equations from images in your vault or clipboard. |
 | [Object Writer](https://github.com/iagograh/obsidian-object-writer) | Utility for object writing with random words. |
 | [Task Status](https://github.com/vburzynski/obsidian-task-status) | Quickly change checkbox and task status markers. |
-| [Docxer](https://github.com/developer-mike/obsidian-docxer) | Import Word files easily. Adds a preview mode for .docx files and the ability to convert them to markdown (.md) files. |
 | [Strip Internal Links](https://github.com/adiron/obsidian-strip-internal-links) | Copy the contents of files or selections within to the clipboard, without internal links. |
 | [Git File Explorer](https://github.com/mateusmolina/obsidian-git-file-explorer) | Add relevant git information of detected git repositories to the file explorer. |
 | [IMDb](https://github.com/aaachen/IMDb-Obsidian) | Sync your IMDb list. |
@@ -1243,18 +1182,15 @@
 | [Soundscapes](https://github.com/andrewmcgivery/obsidian-soundscapes) | Adds a music/ambiance (E.g. lofi, white noise) player to the status bar to help with concentration |
 | [Paste From History](https://github.com/karakaz/obsidian-paste-from-history) | Paste from the editor's recent clipboard history. |
 | [Static Site MD Exporter](https://github.com/yy4382/obsidian-static-site-export) | Export specific notes to general Markdown files for static page generator like Hugo, Hexo, Astro and more. |
-| [Enhanced Copy](https://github.com/mara-li/obsidian-enhanced-copy) | Copy your selection and add it some edit to paste in other markdown software. Allows to keep markdown in reading view, removing wikilinks in editing, copy from locked canvas, and more! |
 | [Instapaper](https://github.com/instapaper/obsidian-instapaper) | Sync notes and highlights from Instapaper. |
 | [Full Screen Toggle](https://github.com/donkeypacific/obsidian-full-screen-cross-platform-plugin) | Toggle fullscreen across all platforms. |
 | [Settings profiles](https://github.com/4source/settings-profiles-obsidian-plugin) | Create various global settings profiles, that sync between vaults. |
 | [Font Size Adjuster](https://github.com/ryotaushio/obsidian-font-size) | Adjust font size via commands. |
-| [Create Task](https://github.com/simonknittel/obsidian-create-task) | Create tasks faster from anywhere. |
 | [Timeline Schedule](https://github.com/ebonsignori/obsidian-timeline-schedule) | Inline timelines generated from human-readable time strings, e.g. 'Walk dog (30min)' in a ```schedule codeblock. |
 | [cursor-goaway](https://github.com/liuxingyu521/obsidian-plugin-cursor-goaway) | Hide the cursor after opening a note |
 | [Continuous Mode](https://github.com/gasparschott/obsidian-continuous-mode) | Displays all open notes in a tab group as a continuous scrollable page (sometimes called Scrivenings mode). |
 | [Multi State CheckBox Switcher](https://github.com/kubamiszcz/MultiStateCheckBoxSwitcher) | Click to handle multistate checkboxes. |
 | [InsightA](https://github.com/hongjiantang/obsidian-insighta) | Extract a set of atomic notes from a long article and create MOC by note title using LLM |
-| [Single File Daily Notes](https://github.com/pranavmangal/obsidian-single-file-daily-notes) | Create and manage daily notes in a single file. |
 | [Apple Books - Import Highlights](https://github.com/bandantonio/obsidian-apple-books-highlights-plugin) | ️Fastest Apple Books highlights importer. The only one protecting your own reflections across imports. Fully customizable. |
 | [Rss Copyist](https://github.com/aoout/obsidian-rss-copyist) | Get RSS articles as notes. |
 | [Orgmode (cm6)](https://github.com/bbazard/obsidian-orgmode-cm6) | Edit Orgmode files. |
@@ -1262,7 +1198,6 @@
 | [Pinyin Replacer](https://github.com/larrysal/pinyin-replacer) | Use the Pinyin tones without having to install extra keyboard layouts. |
 | [Markline](https://github.com/hotoo/obsidian-markline) | Timeline view from Markdown |
 | [Youtube Summarizer](https://github.com/ozdemir08/youtube-video-summarizer) | Summarize Youtube videos using ChatGPT 3.5. |
-| [UseSemaLogic](https://github.com/mm-go/UseSemaLogic) | Real-time use of the SemaLogic formal language |
 | [Nested Daily Todos](https://github.com/thomasbrezinski/obsidian-nested-daily-todos) | Carry over incomplete todos from Daily Notes grouped by headers, with support for nesting and flexible todo states. |
 | [Root Folder Context Menu](https://github.com/mnaoumov/obsidian-root-folder-context-menu) | Enables context menu for vault root folder |
 | [Daily note creator](https://github.com/mario-holubar/obsidian-daily-note-creator) | Automatically creates missing daily notes |
@@ -1271,7 +1206,6 @@
 | [Alt-Click to Copy](https://github.com/veersheth/obsidian-alt-click-to-copy) | Alt-click on codeblocks to copy its data to the clipboard |
 | [Hatena Blog Publisher](https://github.com/takmatsukawa/obsidian-hatena) | Post directly to your Hatena Blog. |
 | [Enzyme](https://github.com/jshph/obsidian-enzyme) | A chat agent that actually knows the ideas in your Obsidian vault. |
-| [iCloud Contacts](https://github.com/trulsaa/obsidian-icloud-contacts) | Imports contacts from iCloud and manages a note for each contact. |
 | [Dynamic Text Concealer](https://github.com/mattcoleanderson/obsidian-dynamic-text-concealer) | Conceal or replace user-configured text patterns in Live Preview and reading mode. |
 | [Timelines (Revamped)](https://github.com/seanlowe/obsidian-timelines) | Generate a chronological timeline in which all 'events' are notes that include a specific tag or set of tags. |
 | [Gemini Assistant](https://github.com/eatgrass/obsidian-gemini-assistant) | Your Gemini AI assistant |
@@ -1307,7 +1241,6 @@
 | [Set View Mode per Note](https://github.com/yunidev-uk/obsidian-frontmatter-viewmode) | Use YAML frontmatter to specify a view mode per note. |
 | [WordWise](https://github.com/ckt1031/obsidian-wordwise-plugin) | Writing companion for AI content generation. |
 | [Git Integration](https://github.com/noradroid/obsidian-git-integration) | Easily backup vault on a remote repository. |
-| [GitHub Link](https://github.com/nathonius/obsidian-github-link) | Enrich your notes with issue and pull request content from GitHub. |
 | [Simple File Push](https://github.com/huedaya/obsidian-simple-file-push) | Push Markdown file to API endpoint. |
 | [MemoryLane](https://github.com/bangca85/obsidian-memorylane-plugin) | Relive and celebrate your life's milestones on a personal, interactive timeline. A nostalgic journey through your history with anniversary reminders and cherished memories. |
 | [Copy as source](https://github.com/gapmiss/copy-as-source) | Select and copy source HTML in reading view. |
@@ -1319,7 +1252,6 @@
 | [Graphs](https://github.com/dylanhojnoski/obsidian-graphs) | Create interactive graphs by writing YAML |
 | [CardNote](https://github.com/cycsd/obsidian-card-note) | Quickly extract your thoughts in the Canvas and Excalidraw. |
 | [Simple Image Inserter](https://github.com/jdholtz/obsidian-image-inserter) | Add images from the file system into notes through a built-in file picker. |
-| [Graph Link Types](https://github.com/natefrisch01/Graph-Link-Types) | Link types for graph view. |
 | [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit) | Allows to do a lot of things with JavaScript/TypeScript scripts from inside the Obsidian itself |
 | [Auto Definition Link](https://github.com/nmcarp99/Obsidian-Auto-Definition-Link) | Automatically converts text to definition links within the current folder when you type them. |
 | [Chord Sheets](https://github.com/olvidalo/obsidian-chord-sheets) | Work with chord sheets (chords over lyrics or inline) in Live Preview and reading mode: Chord diagrams for guitar, ukulele, mandolin and piano, transpose, autoscroll, and more. |
@@ -1409,7 +1341,6 @@
 | [Etymology Lookup](https://github.com/clairefro/obsidian-plugin-etymology-lookup) | Get the etymology of words in your notes, from Online Etymology Dictionary |
 | [Fight Note](https://github.com/loac/obsidian-fight-note) | Render Tekken notation into an easy-to-read format (partially useful for other fighting games: Guilty Gear, Street Fighter and etc). |
 | [Cards View](https://github.com/jillro/obsidian-cards-view-plugin) | Displays a card view of your notes. |
-| [SwiftLaTeX Render](https://github.com/gboyd068/obsidian-swiftlatex-render) | Render LaTeX in codeblocks into a PDF, without needing to install LaTeX separately. |
 | [Slides Extended](https://github.com/ebullient/obsidian-slides-extended) | Create markdown-based reveal.js presentations. Fork of Advanced Slides. |
 | [Password Protect](https://github.com/aspharmyx/obsidian-password-protect) | Password protect your notes. |
 | [Moulinette Search for TTRPG](https://github.com/svenwerlen/moulinette-obsidian-plugin) | Search, browse and download TTRPG content from Moulinette Cloud. |
@@ -1438,7 +1369,6 @@
 | [Reverse Prompter](https://github.com/ryanhalliday/obsidian-reverse-prompter) | Generate prompts to keep you writing with AI. |
 | [Current Folder Notes](https://github.com/caffa/Obsidian-Current-Folder-Note-Display-Plugin) | Shows a list of notes in the current folder, and allows you to filter the titles to include or exclude notes. |
 | [Univer](https://github.com/dream-num/obsidian-univer) | Create, edit, and view spreadsheets and documents in various formats like Excel and Word directly within your knowledge base. |
-| [Telegram Inbox](https://github.com/icealtria/obsidian-telegram-inbox) | Receive messages from Telegram bot and add them to daily note. |
 | [Misskey Connector](https://github.com/minimarimo3/Obsidian-plugin-for-Misskey) | Enables posting and embedding Misskey notes. |
 | [Automation](https://github.com/benature/obsidian-automation) | Execute commands on specific events. |
 | [Shiki Highlighter](https://github.com/mprojectscode/obsidian-shiki-plugin) | Highlight code blocks with Shiki. |
@@ -1472,7 +1402,6 @@
 | [Alias Picker](https://github.com/rostunic/obsidian-alias-picker) | Your alias management companion: Pick aliases or blocks of links. Update backlinks when renaming aliases. Backlink search for multiple files and exact aliases. Alias overview to see alias backlinks. |
 | [Fuzzy Note Creator](https://github.com/halogamer33/Obsidian-Fuzzy-Note-Creator) | Create notes in folders with the help of a fuzzy finder. |
 | [POWER MODE](https://github.com/zhouhua/obsidian-power-mode) | Active POWER MODE!!!! |
-| [Strapi Exporter AI](https://github.com/cinquinandy/notes-to-strapi-export-article-ai) | Effortlessly export your notes to Strapi CMS with AI-powered handling and SEO optimization. |
 | [Mindmap](https://github.com/onecalmcloud/obsidian-mindmap) | Create notes with Mindmaps. |
 | [Fontsource](https://github.com/fontsource/obsidian-fontsource) | Load custom fonts from Fontsource into your notes. |
 | [Bearings](https://github.com/jeetsukumaran/obsidian-bearings) | Flow through dynamically-scoped collapsible tree views of your vault's semantic and logical architectures. |
@@ -1489,7 +1418,6 @@
 | [Nextcloud Link Fixer](https://github.com/kfreon/nextcloud-link-fixer) | Nextcloud breaks Wiki-links. This fixes them. |
 | [Generate Hash](https://github.com/zigahertz/obsidian-hash) | Generates a cryptographically strong pseudorandom hash. |
 | [Note Splitter](https://github.com/decaf-dev/obsidian-note-splitter) | Split a note into individual notes based on a delimiter. |
-| [zettelkasten navigation](https://github.com/pkm-er/obsidian-zettelkasten-navigation) | Visualize a Luhmann-style zettelkasten. |
 | [Simple Citations](https://github.com/masaki39/simple-citations) | Add & update simple literature notes from Zotero. |
 | [YouTube downloader](https://github.com/ai-chen2050/obsidian-youtube-downloader) | Download videos from YouTube |
 | [GitHub Copilot](https://github.com/pierrad/obsidian-github-copilot) | Implement suggestions from Github Copilot directly in your editor. |
@@ -1503,18 +1431,15 @@
 | [Tab Navigator](https://github.com/o02c/obsidian-tab-navigator) | Simple Tab Switcher, search open tabs. |
 | [AI Chat](https://github.com/arenasys/obsidian-ai-chat) | Chat with AI about your notes. |
 | [Draft Indicator](https://github.com/beardicus/obsidian-draft-indicator-plugin) | Show draft status in the file explorer. |
-| [Day One Importer](https://github.com/marcdonald/obsidian-day-one-importer) | Import Day One journals. |
 | [Select word](https://github.com/connorespino/ObsidianSelectWord) | Selects the word that is closest to the caret. |
 | [Text2Audio](https://github.com/luhaifeng666/obsidian-text2audio) | Convert text to speech. |
 | [Local LLM Helper](https://github.com/manimohans/obsidian-local-llm-helper) | Use a local LLM server to augment your notes |
 | [ruby.wasm](https://github.com/geeknees/obsidian-ruby-wasm-plugin) | Run ruby code in your notes using WebAssembly. |
 | [TinyChart](https://github.com/alincoop/obsidian-tinychart) | Generate simple ASCII charts. |
-| [Checkbox Sounds](https://github.com/yasd251/checkbox-sounds-plugin) | Adds a nice completion sound to checkboxes when ticked off |
 | [Note Chain](https://github.com/zigholding/obsidian-notechain-plugin) | Thoughts as river, notes as chain. Add prev and next notes to a notes, and order files by the chain in File Explorer. |
 | [S3agle](https://github.com/turnercore/s3agle) | Use S3 providers and/or Eagle to manage vault attachments locally and remotely. |
 | [Markwhen](https://github.com/mark-when/obsidian-plugin) | Create timelines, gantt charts, calendars, and more using markwhen. |
 | [MostUsed](https://github.com/levi-ivel/MostUsed) | Creates a list from your 100 most commonly used words |
-| [BibTeX Manager](https://github.com/akopdev/obsidian-bibtex-manager) | Create a literature notes from a BibTeX entries. |
 | [Canvas Keyboard Pan](https://github.com/nathonius/obsidian-canvas-pan) | Pan around your canvas using the keyboard |
 | [Folder Periodic Notes](https://github.com/andrewheekin/obsidian-folder-periodic-notes) | Periodic notes in a year, month, and day folder hierarchy. |
 | [Weekly Review notes linker](https://github.com/adityakhowalgithub/weekly-review-notes-linker) | This links all of the files you have created in the last week into a Weekly Review note. |
@@ -1585,7 +1510,6 @@
 | [Dataview Publisher](https://github.com/udus122/dataview-publisher) | Output markdown from your Dataview queries and keep them up to date. You can also publish them. |
 | [NSFW filter](https://github.com/catvatar/Obsidian-NSFW-Plugin) | Adds customizable and easly togglable NSFW filter |
 | [Smart Connections Visualizer](https://github.com/mossy1022/Smart-Connections-Visualizer) | View your Smart Connections in a visualized format. |
-| [Iron Vault](https://github.com/iron-vault-plugin/iron-vault) | Gameplay plugin/VTT for the Ironsworn/Starforged family of tabletop RPGs. |
 | [Close Window When Empty](https://github.com/taylorjadin/close-window-when-empty) | Close the window when the last note is closed, kind of how browsers work. |
 | [Pinned Notes](https://github.com/vasilcoin002/pinned-notes-plugin-obsidian) | Pin frequently-used notes on Ribbon actions (left sidebar) |
 | [You and Your Research](https://github.com/neozhang/you-and-your-research) | Research with the help of A.I. |
@@ -1595,14 +1519,12 @@
 | [Dataview Serializer](https://github.com/dsebastien/obsidian-dataview-serializer) | Serialize Dataview queries to Markdown, and keep the Markdown representation up to date |
 | [Toggle Readable line length](https://github.com/drichardson/obsidian-toggle-readable-line-length) | Add command to toggle Readable line length editor setting. |
 | [mpv links](https://github.com/patsh90/mpv-obsidian-plugin) | Add mpv links with timestamps |
-| [Entity Linker](https://github.com/ankush-chander/obsidian-entity-linker) | Link research terms to standard entities |
 | [Smart Text Mover](https://github.com/ankush-chander/obsidian-smart-move-text) | Intelligent way to arrange text/links in file. |
 | [Definition List](https://github.com/shammond42/definition-list) | Adds HTML definition list support. |
 | [Line Arrange](https://github.com/chitwan27/lineArrange) | Shuffle, reverse, or sort lines, using either visual width or lexical order. |
 | [Search In Canvas](https://github.com/quorafind/Obsidian-Search-In-Canvas) | Search text in canvas. |
 | [Heading Adjuster](https://github.com/netajam/heading-adjuster) | Easily adjust header levels in Markdown documents by increasing or decreasing their levels. |
 | [Lookalike](https://github.com/jlweston/obsidian-note-proximity-plugin) | Find similar notes based on the frequency of terms within the vault. |
-| [AnySocket Sync](https://github.com/lynxaegon/obsidian-anysocket-sync) | Self-Hosted synchronization for you Vault using AnySocket |
 | [Sheet Plus](https://github.com/ljcoder2015/obsidian-sheet-plus) | Create Excel-like spreadsheets and easily embed them in Markdown. |
 | [Asciidoc Reader](https://github.com/voidgrown/obsidian-asciidoc) | Enables the rendering of AsciiDoc. |
 | [Another Sticky Headings](https://github.com/zhouhua/obsidian-sticky-headings) | Display headings tree during editing and preview to indicate the current position. |
@@ -1643,7 +1565,6 @@
 | [AI Chat as Markdown](https://github.com/cpbotha/obsidian-ai-chat-as-md) | Multiple branching AI conversations as Markdown hierarchy |
 | [Hash Pasted Image](https://github.com/hardingadonis/hash-pasted-image) | Auto rename pasted images added to the vault via hash algorithm SHA-512 |
 | [Journal Folder](https://github.com/chfourie/obsidian-journal-folder) | Utilities for folder-based journaling. |
-| [Harper](https://github.com/automattic/harper-obsidian-plugin) | The fastest grammar and spell checker that respects your privacy. |
 | [Account Viewer](https://github.com/muaz742/obsidian-accointing-viewer) | Automatically generate accounting tables from Markdown code blocks tagged with accounting. |
 | [Lite Gallery](https://github.com/jpoles1/obsidian-litegal) | Easily create carousel galleries to better organize/view images in your notes. |
 | [Image to notes by Photes.IO](https://github.com/kanaries/photes-io-obsidian-plugin) | Turn your images into text notes with AI. |
@@ -1662,7 +1583,6 @@
 | [Smart Templates](https://github.com/brianpetro/obsidian-smart-templates) | AI powered templates for generating structured content. Works with Local Models, Anthropic Claude, Gemini, OpenAI & more. |
 | [Inline spoilers](https://github.com/logonoff/obsidian-inline-spoilers) | Adds Discord-like syntax for inline spoilers. |
 | [Daily Statistics](https://github.com/yefengr/obsidian-daily-statistics) | Count the number of words written each day and display it on a calendar. |
-| [Block Link Plus](https://github.com/jasper-1024/block-link-plus) | Simplifies the creation of multi-line blockquotes, with customizable block IDs. |
 | [Paste as Embed](https://github.com/i-m-mll/obsidian-paste-as-embed) | Redirect pasted text into a separate note, and embed it. |
 | [Better Recall](https://github.com/florianwoelki/obsidian-better-recall) | Add anki-like spaced repetition and recall to your vault. |
 | [Recursive Copy](https://github.com/structbylightning/obsidian-recursive-copy) | Recursively copies all Markdown files in a folder, concatenates them, and copies them into the clipboard. |
@@ -1727,7 +1647,6 @@
 | [Tokenz](https://github.com/ferenk/obsidian-tokenz) | Insert any type of short codes into your document. You can add smileys (:), ;), ...) or emojis (:smile:, :wink:, ...). More code maps will be added later. Even you, as a user can create your own. |
 | [BookXNote Sync](https://github.com/codelistening/obsidian-bookxnote) | Sync reading notes from BookXNote. |
 | [Quarto Exporter](https://github.com/andreasthinks/obsidian-to-quarto-exporter) | Export notes to Quarto-compatible QMD files. |
-| [Diarian](https://github.com/erallie/diarian) | All-in-one journaling toolkit. |
 | [Nexus AI Chat Importer](https://github.com/superkikim/nexus-ai-chat-importer) | Import AI chats from ChatGPT, Claude, Mistral Vibe, Perplexity, and Grok into Obsidian as clean Markdown notes. |
 | [Auto Periodic Notes](https://github.com/jamiefdhurst/obsidian-auto-periodic-notes) | Creates new periodic notes automatically in the background and allows these to be pinned in your open tabs, requires the Periodic Notes plugin. |
 | [Lemons Search](https://github.com/mprojectscode/obsidian-lemons-search-plugin) | A blazingly fast fuzzy finder with file preview. |
@@ -1741,7 +1660,6 @@
 | [Immich](https://github.com/talal-a/obsidian-immich) | Link your Immich images within your vault. |
 | [Brain Dump Mode](https://github.com/yesjinu/brain-dump-mode) | Done is better than perfect. Complete your first-messy-draft before you make it perfect. Your delete key will be DISABLED and all you can do is JUST BURN YOUR KEYBOARDS |
 | [Remove HTML Tag](https://github.com/gitcpy/obsidian-remove-html-tag) | Remove HTML tags from Markdown files |
-| [Epiphany](https://github.com/epiphany-notes/epiphany-obsidian-plugin) | Synchronize voice notes from the Epiphany app directly into your vault |
 | [Figma Embed](https://github.com/kocheck/obsidian-figma-viewer) | Embed Figma files as inline previews. |
 | [Callout menu](https://github.com/anareaty/callout-menu) | Adds some extra options to callouts context menu and allows you to add your own custom callouts. |
 | [Enhanced Image](https://github.com/situ2001/obsidian-enhanced-image) | Enhance the experience of image seamlessly. For example, operations for image in context menu, command palette. |
@@ -1761,7 +1679,6 @@
 | [FFmpeg Converter](https://github.com/mranyx/obsidian-ffmpeg-converter) | Convert most used file formats into another format to optimize your vault space. |
 | [Cloud Storage](https://github.com/yingjialong/obsidian-CloudStorage) | Allows users to upload local files to the cloud, reducing the burden on local vaults and enabling seamless synchronization across multiple devices. |
 | [Hugo Sync](https://github.com/crayhuang/Obsidian-Hugo-Sync) | Sync and convert the selected notes to Hugo blog. |
-| [Colorizelt](https://github.com/wine-ineff/colorizelt) | Easy color and clear selected text |
 | [Editing Mode Hotkey](https://github.com/signynt/obsidian-editing-mode-hotkey) | Adds a command and hotkey to toggle the default editing mode (between Live Preview and Source) |
 | [Visual Crossing Weather](https://github.com/willasm/vc-weather) | Visual Crossing Weather API for Your Notes |
 | [Crackboard](https://github.com/bruce-pain/crackboard-obsidian) | tpot leaderboard productivity tracker |
@@ -1783,11 +1700,8 @@
 | [Fold Properties](https://github.com/itsonlyjames/obsidian-fold-properties) | Adds fold/unfold properties function to folder and file context menu. |
 | [Japanese Novel Ruby](https://github.com/k-quels/japanese-novel-ruby) | Treat ruby(Furigana) ​​marks commonly used in Japanese novels |
 | [Replace All](https://github.com/patrickchiang/obsidian-replace-all) | Adds replace all functionality into search. |
-| [Tree Search](https://github.com/catacgc/obsidian-tree-search) | Supercharged search across backlinks and relations in your notes |
 | [Metadata Auto Classifier](https://github.com/goberomsu/obsidian-metadata-auto-classifier) | Automatically classifies and applies metadata to your notes. |
-| [Note From Form](https://github.com/arhichief/obsidian-note-from-form) | Define dynamic input form and use it to create notes |
 | [Strava Sync](https://github.com/watsonbox/obsidian-strava-sync) | Sync activities from Strava. |
-| [Another Simple Todoist Sync](https://github.com/eudennis/ultimate-todoist-sync-for-obsidian-experiment) | Simple plugin to sync with Todoist. Fork from Ultimate Todoist Sync plugin. |
 | [Translate Inline](https://github.com/kon-foo/Obsidian-Translate-Inline) | Translations at your fingertips. Inline Translations for your Notes. |
 | [AmpliFlow Page Publisher](https://github.com/pbjorklund/obsidian-ampliflow-page) | Publish notes easily to AmpliFlow (https://www.ampliflow.se) |
 | [Newledge (Xinzhi)](https://github.com/departingagain/obsidian-newledge) | Import Newledge data. |
@@ -1865,7 +1779,6 @@
 | [Beautiful Contact Cards](https://github.com/seth10/beautiful-obsidian-contacts) | Renders "contact" code blocks with tappable links for phone, social media, etc. |
 | [BlazeJump](https://github.com/henryco/BlazeJump-Obsidian) | Navigate through text at blazing speed. |
 | [Wardley Maps](https://github.com/damonsk/obsidian-wardley-maps) | View and edit Wardley Maps directly within your notes using the popular Online Wardley Maps (OWM) format. |
-| [File Manager](https://github.com/jfsicilia/obsidian-file-manager) | Adds missing features to the file explorer. |
 | [StandardForm](https://github.com/philphilphil/obsidian-standardform) | Transforms code blocks with Standard Form logical syntax into clean, styled renderings. Perfect for philosophy, logic, and argument reconstructions. |
 | [Simple Focus](https://github.com/linqing24/obsidian-simple-focus) | Allows you to focus on a specific file or folder |
 | [Proletarian Wizard Task Manager](https://github.com/cfe84/obsidian-pw) | Track your tasks across all the notes in your workspace. Organize your day. Plan your work |
@@ -1879,12 +1792,10 @@
 | [Emoji Picker](https://github.com/alifa98/obsidian-emoji-picker) | An Emoji Picker that allows you to insert the latest released emojis in your notes. |
 | [Auto switch themes between dark and light mode](https://github.com/carlrobert/double-switch) | Toggling dark/light mode switches themes automatically |
 | [Bluesky](https://github.com/eharris128/obsidian-bluesky) | Post to Bluesky. |
-| [Tags for Markdown](https://github.com/binarynoir/obsidian-markdown-tags) | Enhance your Markdown documents with tags and arrow tags. Use predefined or custom labels, customizable colors, and arrow indicators to visually track tasks and statuses. |
 | [Markdown Timeline](https://github.com/recklyss/markdown-timeline) | Convert markdown into timeline visualization |
 | [Folder Canvas](https://github.com/nancyel/obsidian-foldercanvas-plugin) | Generate a Canvas view of your folder structure. |
 | [AI bot](https://github.com/kuzzh/obsidian-ai-bot) | Polish, summarize, translate, analyze, and interpret code using AI |
 | [Paper Importer](https://github.com/chenzhekl/obsidian_paper_importer) | Import papers from arXiv with one click. |
-| [Friday](https://github.com/mdfriday/obsidian-friday-plugin) | Notes to Website. Friday helps you turn Markdown documents into websites in minutes. |
 | [Class Relation Visualization](https://github.com/cold-dragon7/Obsidian-Class-Relation-Visualization) | Visualize your classes and their inheritance, composition, aggregation relation. |
 | [Ridian](https://github.com/michelnivard/Ridian) | Execute R code blocks and display outputs and plots & render documents with Quarto. |
 | [Blur Mode](https://github.com/dangehub/obsidian-blur-mode) | Blur anything you want to keep your privacy. |
@@ -1928,8 +1839,6 @@
 | [Vault Nickname](https://github.com/rscopic/obsidian-vault-nickname) | Override the vault's display name. Intended to disambiguate vaults with the same folder name when adhering to a common folder structure between projects. |
 | [Link Opening Restore](https://github.com/smallzombie/link-opening-restore) | Restore the link opening method to Ctrl + Left Click. |
 | [Anchor Link Display Text](https://github.com/rca-umb/anchor-link-display-text) | Automatically uses the linked heading as the display text for anchor links. |
-| [Focus Time](https://github.com/astradev123/obsidian-focus-time) | Track the time spent on each note and visualize the data. |
-| [Multiple Daily Notes](https://github.com/vaibzzz123/multiple-daily-notes) | Create multiple daily notes in one vault, with additional configuration options including time offsets for creating notes past midnight, choosing the ribbon icon to use for the note, and more. |
 | [ExMemo Assistant](https://github.com/exmemo-ai/obsidian-exmemo-assistant) | Using LLMs to manage files and generating metadata such as tags and summaries. |
 | [Inbox Organiser](https://github.com/jamiefdhurst/obsidian-inbox-organiser) | Capture any new notes into an inbox and periodically prompt to organise these into other folders within the vault. |
 | [Color Folders and Files](https://github.com/mithadon/obsidian-color-folders-files) | Customize the appearance of folders and files in the file explorer. |
@@ -1958,7 +1867,6 @@
 | [External File Embed and Link](https://github.com/oylbin/obsidian-external-file-embed-and-link) | Embed and link local files outside your vault with relative paths for cross-device and multi-platform compatibility. |
 | [Photopea Editor](https://github.com/karmatoast40340/photopea-editor) | Automatically opens images in Photopea when clicked in your vault. |
 | [Update Locker](https://github.com/lemon695/obsidian-plugin-update-locker) | Prevent specific plugins from being updated |
-| [Easy Timeline](https://github.com/romelium/obsidian-easy-timeline) | This simplifies creating and visualizing timelines from text using dates and metadata. |
 | [Image Picker](https://github.com/ariamckinley/obsidian-image-picker) | A blazingly fast way to browse, search, and embed pictures across your vault |
 | [Kikijiki Habit Tracker](https://github.com/kikijiki/obsidian-habit-tracker) | A simple habit tracker |
 | [Open Editors](https://github.com/4source/open-editors-obsidian-plugin) | Adds a view which shows the opened windows, groups, tabs and editors inside them. Makes managing the open editors easier. |
@@ -1974,7 +1882,6 @@
 | [Karakeep Sync](https://github.com/jhofker/obsidian-hoarder) | Sync your Karakeep bookmarks |
 | [Tengwar](https://github.com/mikevetkin/obsidian-tengwar) | Support Tengwar (The Elvish Letters). |
 | [Friend Tracker](https://github.com/buzzguy/friend-tracker) | Keep track of friends, birthdays, and interactions |
-| [Circuit Sketcher](https://github.com/code-forge-temple/circuit-sketcher-obsidian-plugin) | Draw circuits on a canvas using circuit-sketcher-core. |
 | [Easy Test](https://github.com/forrest1398/obsidian-easyTest-plugin) | Easily create simple tests |
 | [Christmas](https://github.com/matse2005/Obsidian-Christmas) | Track the time left till Christmas. |
 | [Type Chinese Like English](https://github.com/hwenyi/obsidian-type-chinese-like-english) | Convert pinyin to Chinese and LaTeX |
@@ -2010,7 +1917,6 @@
 | [Pixel Perfect Image](https://github.com/johansan/pixel-perfect-image) | Pixel perfect 100% image resizing, copy to clipboard, show image in Finder/Explorer, and much more. |
 | [Media Companion](https://github.com/nick-de-bruin/obsidian-media-companion) | Creates a searchable gallery and sidecar files for attachments such as images and videos. The sidecar files allow you to add notes and tags to your media files. |
 | [Media Viewer](https://github.com/devon22/obsidian-mediaviewer) | Transform notes with beautiful interactive media galleries and seamless fullscreen viewer. |
-| [AI Providers](https://github.com/pfrankov/obsidian-ai-providers) | A hub for setting AI providers (OpenAI-like, Ollama and more) in one place. |
 | [Folder overview](https://github.com/lostpaul/obsidian-folder-overview) | Provides a dynamic overview of your vault or folders in the format of a codeblock. |
 | [WHISPERER.md](https://github.com/falcion/Whisperer.md) | Play ambience in your vault, assign audio to files through metadata with support of local (from vault) and URLs (Youtube, Soundcloud) versions of audio: works on mobile vaults. |
 | [MoreDraw](https://github.com/webceoboy/moredraw-obsidian) | A infinite canvas whiteboard with ai to draw flowchart ,mind map and other diagram. |
@@ -2037,14 +1943,12 @@
 | [Fold Properties By Default](https://github.com/tbergeron/obsidian-fold-properties-by-default) | Always have editor/metadata properties folded by default |
 | [Combo Colors](https://github.com/kevinkickback/Combo-Colors) | Automatically apply color to fighting game combo notations. |
 | [Note ID](https://github.com/dominikmayer/obsidian-note-id) | Displays notes by their ID, enabling structured sequences for manuscripts or a Zettelkasten ("Folgezettel"). |
-| [Autofit Tabs](https://github.com/bwya77/autofit-tabs) | Automatically adjusts tab header widths to fit each tab's title content. |
 | [Blog AI Generator](https://github.com/garethng/obsidian-blog-generator) | Generate blog posts from your notes using OpenAI |
 | [Task Mover](https://github.com/nemariia/task-mover) | Move unfinished tasks to the daily note automatically |
 | [Inline Checkbox Groups](https://github.com/bwya77/Inline-Checkbox-Groups) | Create multiple checkboxes on a single line, separated by a customizable separator character (default '\|'), with the option to automatically cross out text when all checkboxes in the line are checked. |
 | [Title As Link Text](https://github.com/lextoumbourou/obsidian-title-as-link-text) | Automatically updates link text to use note titles instead of filenames. |
 | [Runsh](https://github.com/deedone/obsidian-runsh) | Create buttons that run shell commands from your notes. |
 | [Codeless Heatmap Calendar](https://github.com/webtechaccess/obsidian-heatmap-calendar) | Fully-featured activity visualizer powered by Toggl data and more. |
-| [Thecap cv generator](https://github.com/xthecapx/Thecap-cv-generator) | Generate PDF curriculum from your notes. |
 | [WeWrite](https://github.com/learnerchen-forever/wewrite) | AI assisting writing, Rendering and publishing notes to WeChat MP platform |
 | [Papyrus](https://github.com/papyrus-doc-ai/papyrus-obsidian) | The most amazing documentation assistant |
 | [Spaced Repetition AI](https://github.com/ai-learning-tools/obsidian-spaced-repetition-ai) | Review, generate, and add flashcards for your notes using AI |
@@ -2054,11 +1958,9 @@
 | [Every Day Calendar](https://github.com/sporarum/every-day-calendar) | Create calendars inspired by Simone Giertz's Every Day Calendar |
 | [Note Favicon](https://github.com/mdklab/note-favicon) | Extracts a URL from the frontmatter of notes and displays an associated favicon image next to the note title in the file tree. Supports standard URLs and base64-encoded images. |
 | [Symbol linking](https://github.com/mara-li/obsidian-symbol-linking) | Adds ability to link with any trigger. Each trigger can limit linking to specific folders or file. |
-| [Last Position](https://github.com/saktawdi/obsidian-last-position) | Automatically scroll to the last viewed position when opening the markdown document. |
 | [PDF Writer](https://github.com/jkom4/obsidian-pdf-writer) | to write and fill a PDF. |
 | [Inkporter](https://github.com/amadeusssystem/Inkporter) | digitize handwritten notes with intelligent ink isolation, adaptive theming, and automated workflows. |
 | [Rsync](https://github.com/ganapathyraman/rsync-plugin) | Sync notes and automate backups using Rsync. |
-| [Collapsible Code Blocks](https://github.com/bwya77/collapsible-code-blocks) | Makes code blocks collapsible in preview mode as well as enabling scroll-able code blocks. |
 | [CSV All-in-One](https://github.com/hangeol-chang/obsidian-csv-allinone) | all about CSV. |
 | [FolderFile Splitter](https://github.com/xuquan-nikkkki/FolderFile-Splitter-Plugin) | Splits folder and file lists into separate views, simplifying navigation, improving clarity, and making it more intuitive to organize your notes |
 | [PomoBar](https://github.com/semanticdata/obsidian-pomodoro) | A simple Pomodoro timer that lives in your status bar. Left click to start/stop, right click to reset when paused, middle click to cycle between 25/15/5 minute durations. |
@@ -2125,13 +2027,11 @@
 | [Cursor Position History](https://github.com/fgubler/obsidian-cursor-position-history) | Remember the previous positions of the cursor across files: auto-scroll to the correct position in a new file. Navigate backward and forward through your cursor position history without losing context. |
 | [Inline Code Copy](https://github.com/lhinxue/obsidian-inline-code-copy-plugin) | Copy inline code on click in reading view. |
 | [Student Repo](https://github.com/yingflower/obsidian-stu-repo-helper) | Manage student repositories. |
-| [KOI Sync](https://github.com/metagov/koi-obsidian-plugin) | Synchronizes data from a Slack Telescope instance using the KOI-net protocol. |
 | [Notes Explorer](https://github.com/tu2-atmanand/obsidian-notes-explorer) | Explore your notes as cards in gallery or masonry view. A new way to revise your content. |
 | [PDF Folder to Markdowns](https://github.com/crishood/pdf-folder-to-markdowns) | Convert a folder of PDFs into Markdown files with embedded PDFs |
 | [Daily News Briefing](https://github.com/chenziqiadam/Daily-News-Briefing) | Get AI-powered daily news summaries in your vault. Features customizable topics, smart filtering, and automated scheduling. |
 | [Attachments Cache](https://github.com/luisbs/obsidian-attachments-cache) | Store images and other attachments on the vault |
 | [HiNote](https://github.com/catmuse/HiNote) | Add comments to highlighted notes, use AI for thinking, and flashcards for memory. |
-| [Idealogs Annotator](https://github.com/idlgcl/obsidialogs) | For viewing and linking Idealogs articles. |
 | [Wordflow Tracker](https://github.com/lecheenax/WordFlow-Tracker) | Track time, edits, word changes & AI change/diff summary per note automatically. Show live stats in status bar & sidebar (Heatmap view). Record to daily note (periodic notes) as table/list/YAML). |
 | [Sync Emails](https://github.com/taskrobin/Obsidian-Plugin) | Sync and save emails and attachment files to your vault with TaskRobin. |
 | [Smart Chat](https://github.com/brianpetro/smart-chatgpt-obsidian) | Integrate OpenAI's ChatGPT seamlessly in notes. Automatically saves links, allows marking threads as done, and integrates with Dataview. |
@@ -2215,7 +2115,6 @@
 | [Reactive Notes](https://github.com/prodigist/ReactiveNotes) | Transform your vault into a reactive computational environment. Create dynamic React components directly in your notes. |
 | [Proofreader](https://github.com/chrisgrieser/obsidian-proofreader) | AI-based proofreading and stylistic improvements for your writing. Changes are inserted as suggestions directly in the editor, similar to suggested changes in word processing apps. |
 | [Image Embedder](https://github.com/sky150/obsidian-image-embedder) | Automatically downloads and embeds images from URLs when pasting |
-| [Quick Peek Sidebar](https://github.com/bwya77/obsidian-quick-peek-sidebar) | Opens the left and/or right side panel by hovering over it. |
 | [Simple File Info](https://github.com/lukas-cap/simple-file-info) | A lightweight file info pane with native look and feel. |
 | [Advanced Note Composer](https://github.com/mnaoumov/obsidian-advanced-note-composer) | Merge, split and extract notes, bulk rename notes and folders with find and replace and numbering, and flatten, move and reorder folders. Enhances the core Note composer. |
 | [Japanese note taking helper](https://github.com/overfitted/obsidian-japanese-helper) | Streamline Japanese note-taking with romaji to kana conversion |
@@ -2237,12 +2136,10 @@
 | [Zhongwen Reader](https://github.com/natipt/obsidian-zhongwen-reader) | This lightweight plugin helps you read Chinese more easily with a CEDICT based hover-dictionary and vocabulary saving features. |
 | [Checkbox Sort](https://github.com/mattang687/obsidian-checkbox-sort) | Automatically moves completed checkboxes to the end of the list |
 | [Vertical Timeline List](https://github.com/jalad25/vertical-timeline-list) | Utilizes lists to create a timeline... or something resembling a timeline. |
-| [Note UID Generator](https://github.com/netajam/obsidian_note_uid_generator) | Automatically or manually generates Unique IDs (UIDs) for notes and registers them in metadata (frontmatter). |
 | [logos-refs](https://github.com/joey-kilgore/logos-refs) | Easily take refs from Logos and connect them within your notes |
 | [Custom Commands](https://github.com/staaaaaaaaaan/obsidian-custom-commands) | Create custom commands to be executed in the command palette, and by hotkey. Currently supports opening specific notes, creating notes, inserting snippets, and executing sequences of commands. |
 | [Backlink Settings](https://github.com/calvinwyoung/obsidian-backlink-settings) | Allow saving default settings for the backlinks / "Linked mentions" pane at the bottom of notes. |
 | [Convert Base64 to PNG](https://github.com/nykkolin/obsidian-convert-base64-to-png) | Convert base64-encoded images in notes to local PNG images. |
-| [MemoChron](https://github.com/formax68/memoChron) | Calendar integration and note creation with support for public iCalendar URLs. |
 | [Paste Image Rename and Convert](https://github.com/yiaos/obsidian-paste-image-rename-convert) | Renames pasted images and covert the formats |
 | [Enhanced Publisher](https://github.com/chararch/obsidian-enhanced-publisher) | Add improved image saving, cleaner HTML preview, and publishing to content platforms such as WeChat. |
 | [Text Block Timer](https://github.com/wth461694678/text-block-timer) | Add a timer to text block to track task time consumption. |
@@ -2250,7 +2147,6 @@
 | [Format Automatically with Prettier](https://github.com/dylanarmstrong/obsidian-prettier-plugin) | Format files with Prettier using built-in settings for configuration. |
 | [FileName Styler](https://github.com/marc-f/obsidian-file-name-styler) | Customize and style file names in the file explorer using patterns, prefixes, suffixes, colors, and icons. |
 | [YouTrack Fetcher](https://github.com/forketyfork/obsidian-youtrack-fetcher) | Fetches YouTrack issues into notes |
-| [Book Smith](https://github.com/yeban8090/book-smith) | Simplify long-form writing and book creation. Organize chapters, track progress, and export your manuscript in various formats for a seamless publishing workflow. |
 | [MP Preview](https://github.com/yeban8090/mp-preview) | Preview and convert Markdown files to MP format |
 | [JIRA links shortener](https://github.com/rplatonovs/obsidian-jira-links-shortener) | Modifies pasted JIRA links to use JIRA issue number as the link title |
 | [Simple Colored Folder](https://github.com/mara-li/obsidian-simple-colored-folder) | Automagically add color to roots folders, and customize it with Style Settings. |
@@ -2292,7 +2188,6 @@
 | [Live Background](https://github.com/remememe/Live-Wallpaper) | Add dynamic live wallpapers (images/videos) to your workspace with customizable effects |
 | [Google Contacts](https://github.com/aleksejs1/obsidian-contact-sync-plugin) | Synchronize your Google Contacts with separate contact-notes |
 | [Images to Notes](https://github.com/rodolfo-terriquez/images-to-notes) | Turn photos of handwritten or printed notes into Markdown using AI. |
-| [Notemd](https://github.com/jacobinwwey/obsidian-NotEMD) | Integrates with various LLMs to process notes, generate wiki-links, and create concept notes |
 | [Daily Task Auto Generator](https://github.com/maigamo/Daily-Task-Auto-Generator) | Daily Task Auto Generator can helps you automatically generate daily task files with customizable templates. |
 | [Themed Discord RPC](https://github.com/mouadhbendjedidi/themed-obsidian-discord-rpc) | A Customizable Discord RPC |
 | [Pure Chat LLM](https://github.com/thejusticeman/pure-chat-llm) | Turn notes into conversations with chatGPT |
@@ -2303,7 +2198,6 @@
 | [Tasks Cleaner](https://github.com/lowitea/obsidian-tasks-cleaner) | Find and remove outdated tasks. |
 | [Ace Code Editor](https://github.com/raven-pensieve/obsidian-ace-code-editor) | An enhanced code editor using Ace editor, providing syntax highlighting, code folding, and other advanced editing features. |
 | [Easy Keep View](https://github.com/tazihad/obsidian-easy-keep-view) | Easy Keep View mimics the Google Keep interface, allowing you to view and manage your notes with image thumbnails and excerpts. |
-| [Kindle Highlights Import](https://github.com/leonluttenberger/obsidian-kindle-highlight-import) | Imports the Kindle highlights HTML file and saves it as a note in your vault. |
 | [Streams](https://github.com/bfloydd/streams) | Create and manage multiple Daily Note streams |
 | [Custom Selected Word Count](https://github.com/banisterious/obsidian-custom-selected-word-count) | Provides advanced word counting features for selected text across all view modes. Goes beyond basic word counting with customizable path exclusion, and more. |
 | [Folder Filelist](https://github.com/band/obsidian-folder-filelist) | Create and maintain a list of wikilinks to files in specified folders. |
@@ -2314,7 +2208,6 @@
 | [Table List](https://github.com/akaswan/table-list) | Adds a table view to manage your tasks. |
 | [Move Files](https://github.com/nitishkhurana/obsidian-move-files-plugin) | Moves all the files linked to a open md file to a folder and updates the link in md file. |
 | [Tree Diagram](https://github.com/limpido/obsidian-tree-diagram) | Convert directory structure formatted in tab-indented text to a tree diagram. |
-| [Banyan](https://github.com/ratiger/obsidian-banyan) | A homepage to browse, organize, and access notes in card form easily with multi-tag filtering. |
 | [Coalesce](https://github.com/bfloydd/coalesce) | Coalesce your backlinked notes into a single view |
 | [Korean Book Search](https://github.com/lazerfit/korean-book-search) | Automatically fills in YAML frontmatter with Korean book information from Aladin API based on the note title. |
 | [Performium](https://github.com/ruikurenaii/performium) | Integrates the osu! Performance Points system to to gamify your note-taking experience! |
@@ -2351,7 +2244,6 @@
 | [Timeline Canvas Creator](https://github.com/chris-codes1/timeline-canvas-creator) | Quickly create timeline structured canvases. |
 | [Blueprint Renderer](https://github.com/goderyu/obsidian-blueprint-renderer) | Render Unreal Engine Blueprint nodes as interactive visual diagrams using BlueprintUE rendering engine |
 | [Animated Cursor](https://github.com/kotaindah55/animated-cursor) | Simple yet smooth animated cursor. |
-| [Simple Anki Sync](https://github.com/lukmay/simple-anki-sync) | Simple way to sync basic flashcards with Anki with zero time tweaking settings and 100 % of your time learning. |
 | [Copy Path](https://github.com/shumadrid/obsidian-copy-path) | Adds context menu actions for copying the full/vault-relative path of files and folders. |
 | [Frontmatter Metadata Link Classes](https://github.com/zmeeeeeva/obsidian-plugin-metadata-link-classes) | Adds classes to internal links based on frontmatter metadata. |
 | [Insert Arknights URL Banner](https://github.com/rerurate514/insert_ArknightsURL_banners) | Select the Arknights image and place it in the banner property. |
@@ -2388,7 +2280,6 @@
 | [Auto Close Tags](https://github.com/k0src/Obsidian-Auto-Close-Tags-Plugin) | Auto close HTML tags. |
 | [Checkbox Autochecker](https://github.com/klaasklee/checkbox-autochecker-obsidian) | Sync notes or plugins between vaults. |
 | [Quick Emoji](https://github.com/asibilia/obsidian-quick-emoji) | Quick, in-editor, emoji inserting. Type ":" to start selecting an emoji to insert. |
-| [Private AI](https://github.com/gabosgab/ObsidianPrivateAI) | Effortlessly chat with your notes using locally hosted AI.  Private by design, your notes never leave the device and use locally processing only. |
 | [Custom Slides](https://github.com/davidvkimball/obsidian-custom-slides) | Customize the Slides core plugin's navigation, styles, and behavior. |
 | [Scrolls To Nav Top](https://github.com/mariomui/scroll-to-nav-top) | Scrolls File Explorer to top position. |
 | [Mini-RAG](https://github.com/jjwheatley/mini-rag) | Leverage Retrieval Augmented Generation (RAG) for your notes using a locally running LLM or AI. |
@@ -2413,7 +2304,6 @@
 | [Code Blocks commands](https://github.com/dragonish/code-blocks-commands) | Provide commands to insert code blocks with markup, and support triggering commands with backticks. |
 | [Startpage](https://github.com/kuzzh/obsidian-startpage) | Automatically opens a customized homepage upon startup, displaying pinned and recent notes. |
 | [JuliaPlots](https://github.com/ivnmansi/juliaplots) | Plot a function graph inside of your notes using Julia. |
-| [Tiny Habits](https://github.com/nazoadiego/tiny-habits) | Habit tracking in a calendar table |
 | [Zettelkasten Branch Tracker](https://github.com/thelivingphilosophy/zettelkasten-branch-tracker) | Specialised graph visualisation for Zettelkasten note hierarchies |
 | [Open in Cursor](https://github.com/awaken233/open-in-cursor) | Add a hotkey to open the current file in Cursor IDE and jump to the cursor position |
 | [NoteSmith](https://github.com/csteamengine/notesmith) | NoteSmith is a powerful note-refining plugin using OpenAI's API. It allows you to refine your notes, generate summaries, and create new content based on your existing notes. |
@@ -2469,7 +2359,6 @@
 | [External Links View](https://github.com/theamritanair/obsidian-external-links) | View all external links from your notes in one organized place, sorted by their source notes. |
 | [Pretty Properties](https://github.com/anareaty/pretty-properties) | Makes note properties look more fun: adds side image, banners, list property colors and allows to hide specific properties. |
 | [Linear Integration](https://github.com/casals/obsidian-linear-integration-plugin) | Sync Linear (https://linear.app) issues with notes. Create, update, and track Linear issues directly from your vault. |
-| [Open or Create File](https://github.com/iparips/open-or-create-file-obsidian-plugin) | Create custom commands that open or create files using configurable patterns and templates. |
 | [Image Darkmodifier](https://github.com/0qln/obsidian-image-darkmodifier) | Turn your inline images into darkmode (...and more!). |
 | [Prologue](https://github.com/joshavanier/prologue) | Display a random quote or reminder on the new tab page. |
 | [Copy As PlainText](https://github.com/finickyspider/Obsidian-Copy-as-Plaintext) | Adds a copy as plaintext command to the command palette and context menu. |
@@ -2492,10 +2381,7 @@
 | [Life in Weeks Calendar](https://github.com/szuc/obsidian-life-in-weeks-calendar) | Display your entire life in weeks, with weekly notes integration. |
 | [LaTeX autocomplete](https://github.com/yanis-gerst/latex-autocomplete) | Simple auto-completion for LaTeX. As simple as typing '\\'. |
 | [Custom Syntax Highlights](https://github.com/outsiders17711/Obsidian-Custom-Syntax-Highlights) | Display files with custom extensions as syntax-highlighted code blocks in reading view with configurable extension-to-language mappings. |
-| [Nutstore Sync](https://github.com/nutstore/obsidian-nutstore-sync) | Sync your vault with Nutstore (坚果云) using WebDAV protocol. |
 | [Tag Group Manager](https://github.com/stargazer-cc/obsidian-tag-group-manager) | Manage tag groups and quickly insert tags. |
-| [Checkbox Style Menu](https://github.com/reticenteclectic/checkbox-style-menu) | Provides an intuitive menu for quickly changing checkbox styles. |
-| [SideNote](https://github.com/mofukuru/side-note) | Add comment on the part of sentence and refer in comment view. |
 | [Table Checkbox Renderer](https://github.com/dannns/obsidian-table-checkbox-renderer) | Interactive checkboxes for Markdown tables. Toggle checkboxes in Reading Mode to instantly update the Markdown file. Supports multiple checkboxes per cell and any table layout. |
 | [Vault Encrypt](https://github.com/pluppen/obsidian-vault-encrypt-plugin) | Encrypts and decrypts the contents of the vault using a password. |
 | [Lark Style CountDown Timer](https://github.com/moshiqaq/obsidian-lark-countdown-plugin) | Create Feishu/Lark-style countdown blocks. |
@@ -2533,7 +2419,6 @@
 | [Next TOC](https://github.com/raven-pensieve/obsidian-next-toc) | Floating panel displaying the current document's reading progress, table of contents, and navigation aids. |
 | [GoBoard](https://github.com/dsokolov/goboard) | Render Go game diagrams from Markdown code blocks. |
 | [RSS Dashboard](https://github.com/amatya-aditya/obsidian-rss-dashboard) | A dashboard for organizing and consuming RSS feeds, YouTube channels, and podcasts with smart tagging, media playback, and seamless content flow. |
-| [YOLO](https://github.com/lapis0x0/obsidian-yolo) | Smart, snappy, and multilingual AI assistant for your vault. |
 | [Connections](https://github.com/evancleve/obsidian-connections) | Define and view named connections between your notes. |
 | [Japanese Manuscript Counter](https://github.com/yofujii0705/japanese-manuscript-counter) | Displays the number of Japanese characters and their equivalent in 400-character manuscript paper in real time. Provides an accurate count taking into account line breaks, paragraphs, and character breaks. |
 | [Easy Tracker](https://github.com/hunter-ji/obsidian-easy-tracker) | Instantly track goals and habits. Simple, beautiful, and configuration-free. |
@@ -2552,7 +2437,6 @@
 | [Anki Helper](https://github.com/panatgithub/anki-helper) | Standardizes Anki card display for seamless integration with the expand_to_anki plugin. |
 | [Hardcover](https://github.com/aliceinwaterdeep/obsidian-hardcover) | Sync your Hardcover library to your notes. |
 | [Mermaid Icons](https://github.com/toshs/obsidian-mermaid-icons) | Use Font Awesome and other icon sets within your Mermaid diagrams. |
-| [Pandoc Extended Markdown](https://github.com/errortzy/obsidian-pandoc-extended-markdown) | Render Pandoc extended markdown syntax: fancy lists, definition lists, example lists with cross-references, superscripts, and subscripts. |
 | [Typst Mate](https://github.com/azyarashi/obsidian-typst-mate) | Render math expressions with Typst instead of MathJax. |
 | [Blueprint](https://github.com/madx/blueprint-obsidian-plugin) | Write once, update everywhere - note templates that pull from Properties. |
 | [Decks](https://github.com/dscherdi/decks) | Decks - Spaced repetition flashcards plugin with FSRS algorithm. |
@@ -2574,7 +2458,6 @@
 | [Auto Math](https://github.com/loglux/auto-math-for-obsidian) | Auto-expands LaTeX snippets. External rules with live reload, Custom Rules Editor, and default math pack. |
 | [Negative Heading](https://github.com/cyne-wulf/obsidian-negative-heading) | Render Discord-style "-#" lines as compact headings in reading view and the editor. |
 | [Banners Reloaded](https://github.com/dgcreations00/obsidian-banners-reloaded) | A simple, fast, and lightweight way to add customizable banners to your notes. |
-| [Content-Addressed Attachments](https://github.com/natescarlet/obsidian-content-addressed-attachments) | Content-addressed attachment storage for automatic deduplication. Works entirely locally; optionally uses GitHub private repositories for hosting. |
 | [Graphic Organizer](https://github.com/nickfreedom/obsidian-graphic-organizer) | Interactive tree view for visualizing and managing your vault's file hierarchy. |
 | [Calendar Bases](https://github.com/edrickleong/obsidian-calendar-bases) | Adds a calendar layout to bases so you can display notes with dates in an interactive calendar view. |
 | [LighterPack importer](https://github.com/nsiniscalchi/LighterPackObsidianImporter) | Import a packing list from https://lighterpack.com. |
@@ -3899,6 +3782,7 @@
 | [Preserve Blank Lines](https://github.com/ivanohe73/obsidian-preserve-blank-lines) | Preserves consecutive blank lines in reading mode, matching the source 1:1. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tracekeeper](https://github.com/sparkwild/obsidian-tracekeeper) | Connect AI agents to your vault through a local MCP runtime for scoped recall, task tracking, source capture, and governed memory updates. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Liminal](https://github.com/napard-web/liminal-plugin) | AI-powered note assistant — generate structured notes, suggest tags & links, summarize YouTube videos. Bring Your Own Key (Anthropic Claude). - This plugin has not been manually reviewed by Obsidian staff. |
+| [DnD Beyond Importer](https://github.com/webcreator3478/D-D-Beyond-Character-Importer---Obsidian-Plugin) | Import public D&D Beyond characters as beautifully formatted Obsidian notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Whereday Maps](https://github.com/codybontecou/whereday-maps) | Render Leaflet maps inline from iso.me exports. Supports JSON, CSV, Markdown, OwnTracks, Overland, and GPX formats with stats and duration-encoded markers. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Review Builder](https://github.com/mlevison/obsidian-review-builder) | Simplify quarterly and weekly reviews by combining many Daily and Weekly notes - This plugin has not been manually reviewed by Obsidian staff. |
 | [time.md](https://github.com/codybontecou/timemd-visualizer) | Navigate and visualize data exported from the time.md screen-time analytics app. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -4306,6 +4190,7 @@
 | [Folder Sort](https://github.com/t0masgutierrez/folder-sort) | Sort folders A-Z or Z-A - This plugin has not been manually reviewed by Obsidian staff. |
 | [Gallery View Dashboard](https://github.com/kawecz/gallery-view-dashboard) | Transforms your vault's directory structures into a streamlined grid of card visuals with fallback banners and interactive metadata. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vir](https://github.com/djolex999/vir-obsidian) | An LLM Wiki for Claude Code, in your Obsidian sidebar. Surface relevant notes from your distilled session knowledge as you work. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Folder Graph Organizer](https://github.com/jacobbarcys-dot/folder-graph-organizer) | Automatically creates folder index notes and links all notes to them, creating clean folder-cluster bubbles in Obsidian's graph view. - This plugin has not been manually reviewed by Obsidian staff. |
 | [DidaSync](https://github.com/cyzice/Obsidian-DidaSync) | Sync tasks between Obsidian and Dida365 or TickTick. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Little Milestones](https://github.com/tinswangtao-web/little-milestones) | Daily record plugin for kids — behavior scoring, diary, diet & activity tracking, with structured data ready for AI analysis. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Claude Code Bridge](https://github.com/radical7vii/obsidian-claude-code-bridge) | Bridge selected text to Claude Code CLI for real-time context sharing. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -4572,7 +4457,6 @@
 | [Life OS Assistant](https://github.com/xiaoqiang-huang/obsidian-life-os-community) | Organize diary entries, tasks, knowledge, memory, and AI-assisted reviews inside your Obsidian vault. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Live Image Editor](https://github.com/britz/obsidian-live-image-editor) | Edit images non-destructively: crop, rotate, flip, resize, and apply CSS filters live, without modifying the original file. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Logcollector](https://github.com/awkman00/obsidian-logcollector) | A simple proxy for `console.*()` calls which copies log messages and uncaught exceptions to a file (inside or outside the vault). - This plugin has not been manually reviewed by Obsidian staff. |
-| [Code Block Fold](https://github.com/mkali-personal/obsidian-code-block-fold) | Fold and unfold code blocks in the editor with a single click. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Supabase Vault Sync](https://github.com/dsnbyte/obsidian-supabase-sync) | Sync your Obsidian vault notes and attachments to Supabase. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Links with Icons](https://github.com/radegast546/links-with-icons) | Dynamically shows native OS file icons and website favicons for links in your notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Book Index](https://github.com/usero2/obsidian-plugins-book-index) | Creates a book-like index from words defined in a code block by searching your vault. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -4900,6 +4784,7 @@
 | [DBML ER Diagrams](https://github.com/wrojasa/obsidian-dbml-erd) | Render dbml code blocks as interactive entity-relationship diagrams with dbdiagram.io-style orthogonal routing. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tasks Timeline](https://github.com/leonezz/tasks-timeline-obsidian) | View and manage vault tasks on a timeline. - This plugin has not been manually reviewed by Obsidian staff. |
 | [CoNote Git](https://github.com/maximilianwte/Obsidian_CoNote_Git) | Sync individual vault subfolders with collaborators via GitHub — automatic push/pull, no manual commits, with side-by-side conflict resolution. Super simple, full data ownership, completely free. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Subscription Calculator](https://github.com/citrusrenegade/subscription-calculator-obsidian) | Track enabled and disabled subscriptions, yearly totals, and cached favicons. - This plugin has not been manually reviewed by Obsidian staff. |
 | [StoneGate](https://github.com/zexorion/StoneGate-plugin) | Lock screen protection for your vault - This plugin has not been manually reviewed by Obsidian staff. |
 | [Synapse AI](https://github.com/fredrix1/synapse-ai-obsidian) | Chat with your notes using Gemini, OpenRouter or any OpenAI-compatible model. Bring your own key, vault-aware context, saved replies. Private, local-first. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Unified Chinese-characters Searcher (UCCS)](https://github.com/omgyork/Unified-Chinese-Characters-Searcher) | Fixes cross-script search issues for Simplified and Traditional Chinese in your vault, allowing any Chinese query to automatically return all corresponding - This plugin has not been manually reviewed by Obsidian staff. |
@@ -5254,7 +5139,6 @@
 | [Gym Workout Tracker](https://github.com/piero24/obsidian-gym-tracker) | Track gym workouts with templates, calendar view, and quick data entry. No vault clutter, all data in one file. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Google Drive Vault Sync](https://github.com/haniewicz/ObsidianGoogleDriveSync) | Two-way auto/manual sync for an Obsidian vault using Google Drive. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Sidebar Resource Saver](https://github.com/kjh-portfolio/202606-sidebar-resource-saver) | Automatically suspends unused webviews and iframes in collapsed sidebars to drastically save RAM and CPU usage. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Gamebase](https://github.com/andypandy1189/obsidian-game-search) | Effortlessly search and pull rich video game metadata to automatically generate beautifully formatted notes in your vault using your own custom markdown templates - This plugin has not been manually reviewed by Obsidian staff. |
 | [Pinned Files](https://github.com/mattmaiorana/pinned-files) | Pin files for quick access in a simple sidebar view. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Uncertainty Calculator](https://github.com/masoudmim/obsidian-uncertainty-calc) | Spreadsheet-style calculator that propagates measurement uncertainty: input forms, significant figures, expanded uncertainty, uncertainty budgets, and Monte Carlo, following the GUM and its Supplement 1. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Video Summarizer and Transcript Generator](https://github.com/wayinvideo/WayinVideo-Obsidian-Plugin) | Create video summaries and speaker-labeled transcripts with WayinVideo. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -5398,6 +5282,7 @@
 | [Task Manage](https://github.com/heart-freely/obsidian-task-manage) | 3-level task management (file/heading/list), 19 views (kanban/matrix/calendar/Gantt/task tree/statistics), batch edit task marks, supports multiple task management methods. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Key Sequence](https://github.com/wantchane/key-sequence-obsidian) | Assign multi-key sequences to any command. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Speak Out](https://github.com/landyking/speak-out-plugin-for-obsidian) | Adds reading-view text-to-speech controls for content tagged in Markdown source. - This plugin has not been manually reviewed by Obsidian staff. |
+| [MarkItDown Flow](https://github.com/greatgc-flow/MarkItDown-Flow) | Convert text documents to Markdown and identify originals that need external OCR. - This plugin has not been manually reviewed by Obsidian staff. |
 | [S-Calc](https://github.com/abdulkader-safi/obsidian-s_calc-plugins) | A live calculator code block: write expressions and see each line's result, with units, currencies, percentages, and dates. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Auto Beautiful Mermaid](https://github.com/rxdxxxx/obsidian-auto-beautiful-mermaid) | Smart-routes Mermaid diagrams: beautiful-mermaid for its 6 supported types, Obsidian's built-in engine for everything else. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Calibre Bridge](https://github.com/p24l/calibre-bridge) | Import books from a Calibre (Content Server) as Markdown notes. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -5883,7 +5768,7 @@
 | [Linkwarden](https://github.com/heiss/obsidian-linkwarden) | Search and link your Linkwarden bookmarks, archive URLs, show their highlights beside your notes, and insert highlights as quotes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Publish on GitHub](https://github.com/fleker/publish-on-github-for-obsidian) | Publish selective notes marked with a tag (e.g. #public) to a Git repository hosting Jekyll. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Kcal Calc](https://github.com/13green13/kcal-calc) | Annotates ingredient lines with kcal values from USDA FoodData Central. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Grill](https://github.com/theadamdanielsson/grill) | An AI agent for your vault, on desktop and phone. No API key needed, or run it on Claude Code or Codex. It edits notes with undo, turns photos, scans and PDFs into notes - This plugin has not been manually reviewed by Obsidian staff. |
+| [Grill](https://github.com/theadamdanielsson/grill) | An AI agent for your vault, on desktop and phone. No API key needed, or run it on Claude Code or Codex. It edits notes, turns photos, scans and PDFs into notes, and tests you on what you wrote. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Chartdown](https://github.com/nossimonov/obsidian-chartdown) | Render Chartdown map blocks (battlemaps, hex charts, region maps) as SVG, right in your notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Auto Tag Graph Colors](https://github.com/trisko06/auto-tag-graph-colors) | Automatically assign distinct, stable colors to every tag in the graph view. Includes smart tag blending, monochrome mode, and heat coloring by connection count. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Canvas Positioning Toolkit](https://github.com/valleytheknight/Canvas-Positioning-Toolkit) | Auto-layout and arrange Canvas cards into a grid, pick one up and place it with a hotkey instead of dragging, or find a card in a cluster with a text search. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -6081,6 +5966,7 @@
 | [Canvas to PDF](https://github.com/2d3dtreasures/obsidian-canvas-to-pdf) | Export Obsidian canvases into clean, searchable vector PDF and HTML documents directly on your computer. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Classy PDF Extractor](https://github.com/pan4ratte/obsidian-classy-pdf-extractor) | Import all types of annotations from PDFs inside and outside your vault, with flexible settings and templates. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Git Ribbon Sync](https://github.com/deltaplanoo/git-ribbon-sync) | Sync vault changes: quicky pull, push, and view git history from ribbon icons and commands. - This plugin has not been manually reviewed by Obsidian staff. |
+| [myBrain](https://github.com/carlb01/myBrain) | A high-performance semantic network graph displaying notes in structured Parents, Children, Friends, and Siblings quadrants. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Reading Progress and Bookmarks](https://github.com/ironunicorn66/reading-progress-bookmarks) | Tracks reading progress and bookmarks for Markdown and PDF files. - This plugin has not been manually reviewed by Obsidian staff. |
 | [reMarkable Round-Trip](https://github.com/maxonamission/obsidian-remarkable-round-trip) | Write notes where writing works best, review on reMarkable and get your remarks back in the note they came from. As markdown you can actually edit and refine. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tagged Sync for reMarkable](https://github.com/thomas-hochbichler/obsidian-remarkable-tagged-sync) | Sync tagged notebooks, PDFs and EPUBs from reMarkable to Obsidian as searchable Markdown. Handwriting is transcribed locally. No subscription. Not affiliated with reMarkable AS. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -6452,6 +6338,7 @@
 | [Kindle Bridge](https://github.com/x5gtrn/kindle-bridge) | Sync Kindle highlights and notes from Amazon into per-book Markdown notes in your vault. - This plugin has not been manually reviewed by Obsidian staff. |
 | [VaultForge](https://github.com/walsplitter/vaultforge-obsidian) | Bring Claude into your vault: a local MCP server, an AI chat assistant, and Claude Skills management. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Things3 Pages](https://github.com/nejmlabs/Things-Pages) | Mirror the Things3 Inbox, projects, and areas as editable Markdown notes. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Study Time Statistics](https://github.com/tanzy226/obsidian-study-time-statistics) | Private, local-first study analytics for notes and PDFs: sessions, streaks, heatmaps, trends, and rankings. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Checkbox Progress](https://github.com/wallacewyslas/obsidian-checkbox-progress) | Shows checkbox progress bar in the view header (mobile + desktop) and status bar, with a reset button to clear all checkboxes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Hephaestus](https://github.com/davidkendig/HephaestusObsidianPlugin) | Chat with local models (Ollama or LM Studio) inside your vault, with attachments, web search, and note integration. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Homepage Studio](https://github.com/ashenashes/homepage-studio) | A modular desktop homepage for journals, tasks, plans, file groups, and writing activity. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -6749,6 +6636,7 @@
 | [Daily Task Mover](https://github.com/moziar/obsidian-daily-task-mover) | Move the task to the same heading on the previous or next day. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Solar Graph](https://github.com/cardozodiegob/obsidian-solar-graph) | A 3D graph view built like a solar system: notes orbit the notes they belong to, with real lighting, shadows and eclipses. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Reading Room](https://github.com/arangutambo/democratised-read-it-later) | Read PDFs, EPUBs, articles and video transcripts inside Obsidian and clip what matters into your notes — a passage becomes a quote, a dragged box becomes an image, and you write underneath it. - This plugin has not been manually reviewed by Obsidian staff. |
+| [BloomMD](https://github.com/moellenbeck-digital/bloommd-obsidian) | Visualize your Markdown notes as interactive mind maps while keeping Markdown as the source of truth. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Attachment Steward](https://github.com/m1roff/obsidian-attachment-steward) | Organizes attachments into templated folders and filenames - never loses the original filename, never breaks links elsewhere, and catches bulk imports (e.g. from Apple Notes) the moment they land. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Table Cards](https://github.com/surdeddd/obsidian-table-cards) | Study Markdown tables as adaptive, all-visible cards with a visual layout editor. - This plugin has not been manually reviewed by Obsidian staff. |
 | [CogniTree](https://github.com/stef4678/cognitree) | AI-powered branching knowledge trees. Grow a concept into tens of thousands of interconnected notes with a polymathic taxonomist LLM. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -6832,7 +6720,6 @@
 | [Writing Asset](https://github.com/creative781/writing-asset) | Link local files into an asset group and insert them while writing. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Fortune Weather Calendar](https://github.com/qhx-hx/life-weather-forecast) | 每天根据你的八字生成专属人生天气运势，包含每日宜忌、幸运色、吉时，以及事业、财运、健康、情感四维分析。由命局、大运、流年、流日四层推演，内容供传统文化娱乐参考。 - This plugin has not been manually reviewed by Obsidian staff. |
 | [PDF Translator](https://github.com/jujinqian162/pdf-translator) | Read and translate academic PDFs with precise source alignment. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Omni Quiz](https://github.com/pavelpeng7/omni-quiz) | Render interactive single-choice quizzes from Markdown quiz blocks and persist answer progress. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Python Editor](https://github.com/issac404/obsidian-python-plugin) | Browse and edit Python files with Lezer-powered structure, highlighting, search, and auto-save. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Blog Outbox](https://github.com/supralune/obsidian-blog-outbox) | Publish selected Markdown notes and local attachments to a configurable local blog project. - This plugin has not been manually reviewed by Obsidian staff. |
 | [ToDoList](https://github.com/sasunhuevich/ToDoList) | Plugin for manage ToDos. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7102,9 +6989,13 @@
 | [Attest AI Deep Research](https://github.com/altavelor/attest_deep_research) | Ask questions across your notes and the web, then open the note, heading, PDF page, or URL behind every answer. Use local models with Ollama or LM Studio, or connect a cloud API. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mermaid Relay](https://github.com/armanjr/obsidian-mermaid-relay) | Edit Mermaid diagrams visually while keeping portable Markdown in sync with external tools and AI agents. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Pressmark](https://github.com/villcabo/pressmark) | Export notes to PDF with portable theme packs: versionable formats you can share with your team. The same packs the Pressmark CLI uses, so terminal and vault produce identical documents. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Planner](https://github.com/myicor/icor-for-life-planner) | Plan your week on one board in your vault: Todoist, ClickUp, starred email and your calendars arrive as markdown notes you drag onto your days. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Focus](https://github.com/myicor/icor-for-life-focus) | See where your attention goes: you sit in the center of the map, today's work orbits close and older work ripples outward. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Connect](https://github.com/myicor/icor-for-life-connect) | Bring your myICOR membership into your vault: ICOR Journey and Growth Assignment dashboards, knowledge-base search and reflections as notes you own. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mobile-Translate](https://github.com/kfirgumay2005-hash/Mobile-Translate) | Select the text and click button for translation , uses Google Translate (API not required) - This plugin has not been manually reviewed by Obsidian staff. |
 | [Claude Notes](https://github.com/jeffersongoncalves/obsidian-claude-notes) | Sidebar, generate-note command, and live refresh for Markdown notes written into this vault by the Claude Code obsidian-notes CLI. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Numbers Viewer](https://github.com/jorbelca/obsidian_numbers) | Read-only viewer for Apple Numbers spreadsheets. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR AI Chat](https://github.com/myicor/icor-for-life-chat) | Chat with AI in a panel in your vault, with bots that work from your vault's own rules, skills and schema, on Claude Code, Codex or your own API key. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Note Pi](https://github.com/ch-yyk/obsidian-pi) | A obsidian native Pi agent chat view for your notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Omarchy Tray](https://github.com/lopezjuanma96/omarchy-tray) | Keep Obsidian in the system tray with an icon that auto-adapts to your Omarchy theme. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Safe Vault](https://github.com/eghosa-osayande/safe_vault) | Backup your vault as an archive, with optional encryption and Git version control. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7161,6 +7052,7 @@
 | [AI Advice](https://github.com/doryyan/obsidian-ai-advice) | Analyze the current note with DeepSeek, then copy or insert the suggestions. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Compact Empty Properties](https://github.com/allberry-dev/compact-empty-properties) | Hide empty Properties rows in Markdown editing views without changing note data. - This plugin has not been manually reviewed by Obsidian staff. |
 | [RedLark Receiver](https://github.com/larry-biu/redlark-receiver) | Receives current-page captures from RedLark Clipper and stores notes with local attachments. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Interface](https://github.com/myicor/icor-for-life-interface) | Set the vault's look in one place: app controls as switches, where properties show, and folder colours, icons and labels by ICOR stage, drawn by the INKLINE theme. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tag Group Organizer](https://github.com/inoriakiha/Tag-Group-Organizer) | Organize tags into flexible groups and blocks without changing your tag structure. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Midjourney Viewer](https://github.com/spencer1975/obsidian-midjourney-viewer) | Browse downloaded Midjourney images with full prompts read from embedded metadata, search, a lightbox, and gallery embeds in notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Sync Assets](https://github.com/hasanyilmaz/sync-assets) | Detect and repair oversized community plugin assets skipped by Obsidian Sync. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7216,7 +7108,6 @@
 | [Obelisk](https://github.com/zachhannum/obelisk) | Comment on any passage in a note and propose GitHub-style suggested edits. Comments live in the note's frontmatter, so they travel with the file. - This plugin has not been manually reviewed by Obsidian staff. |
 | [YouSpot](https://github.com/onstartups/youspot-obsidian) | Two-way sync between a vault folder and your YouSpot Brain. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Terminalogue](https://github.com/yumizu11/Terminalogue) | Turns termlogue code blocks into animated terminal sessions. Commands are never executed. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Month Finance](https://github.com/kharbacheuski/obsidian-month-finance) | Track month income and expenses in a markdown table: balance, spending charts by category and a summary dashboard. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Klomimory Word Cards](https://github.com/klomix/Klomimory) | Plugin for learning words in the format: Word - [Transcription] - Translation - This plugin has not been manually reviewed by Obsidian staff. |
 | [Terminalogue Presenter](https://github.com/yumizu11/obsidian-terminalogue-presenter) | Turns a Marp note into an HTML presentation with animated Terminalogue terminals, and opens it in the default browser. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Image Annotator](https://github.com/adlinz/obsidian-image-annotator) | Annotate images in your vault with rectangles, arrows, text, and freehand marks, then save the result as a PNG. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7263,6 +7154,7 @@
 | [Rowbase](https://github.com/soulaymane01/Rowbase) | Interactive database for Obsidian with different views backed by human-readable .rbase files. Supports formulas, rollups, relations, sorting, filtering, grouping - This plugin has not been manually reviewed by Obsidian staff. |
 | [GitLab Merge Request](https://github.com/risadams/obsidian-gitlab-mr) | Reference GitLab merge requests inline or in code blocks and see their live status, right in your notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [PQC WebDAV Sync](https://github.com/normanify/post-quantum-webdav) | Encrypt your vault with post-quantum cryptography (ML-DSA/ML-KEM) and sync to any WebDAV server (Nextcloud, etc.) with chunked transfer and multi-device conflict resolution. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Terminal](https://github.com/myicor/icor-for-life-terminal) | Run a real terminal inside your vault: your login shell in a tab or a split, and a one-command launcher for Claude Code in the vault folder. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Simple Backup](https://github.com/laszlorepassy/obsidian-simple-backup) | Backs up the vault to a folder of your choice, versioned by date and time, in the background without blocking the interface, with automatic daily/weekly/monthly retention. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Fluent Pomofocus](https://github.com/2607044640/fluent-pomofocus) | A Pomofocus recreation for Obsidian with system sound notifications, drift-free timer, and popout mini-window. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Punctilious](https://github.com/mrelvin/obsidian-punctilious) | 统一 Markdown 标点格式：中文标点转英文标点，并在中英文与数字之间自动补空格，链接 URL 自动豁免。 - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7301,7 +7193,6 @@
 | [NutEgg](https://github.com/staff-000/nutegg-obsidian-release) | Read less, hatch more. Capture web content, curate your knowledge base in Obsidian - This plugin has not been manually reviewed by Obsidian staff. |
 | [Custom Folder Links](https://github.com/ianhays/obsidian-custom-folder-links) | Enables wikilinks pointing to folders, with custom settings to control how those links appear in the editor and what happens when one is clicked. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Typesetter](https://github.com/ichenh/obsidian-typesetter) | Render publication-quality typography in prose without changing Markdown source, with syntax-aware protection for technical content. - This plugin has not been manually reviewed by Obsidian staff. |
-| [HTML Studio](https://github.com/pherehouse/obsidian-html-studio) | Read, view and visually edit HTML files in Obsidian — slide decks, long pages and more. Based on obsidian-html-plugin by Nuthrash. - This plugin has not been manually reviewed by Obsidian staff. |
 | [SummaryOnly](https://github.com/tylercarrol/obsidian-summary-only) | Base view that shows summaries only. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Super Smart Random Note](https://github.com/isaquepereira/obsidian-super-smart-random-note) | Open random notes matched by saved filters written in Obsidian's search query syntax. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Task Cascade](https://github.com/nikvoronin/task-cascade) | Keeps parent checkboxes in sync with their children's status using configurable rules. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7349,6 +7240,7 @@
 | [OnceMarked](https://github.com/ovspianist/oncemarked-obsidian) | Publish notes and linked articles to your OnceMarked blog. - This plugin has not been manually reviewed by Obsidian staff. |
 | [My Tasks](https://github.com/sa1f3r/MyTasks) | Task tracker with Kanban, Calendar and Tree views - This plugin has not been manually reviewed by Obsidian staff. |
 | [Git Graph](https://github.com/luis85/obsidian-git-graph) | VS Code's source control graph as a side pane: lanes, refs, and commit details for the vault's git repository. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Outliner](https://github.com/myicor/icor-for-life-outliner) | Make lists behave like an outline: move a bullet with everything under it, Enter that knows about children, and a cursor that stays out of the bullet. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Caption Gallery Slider](https://github.com/skrpln/caption-gallery-slider) | A native-feeling gallery slider for local images and videos with editable Markdown captions. - This plugin has not been manually reviewed by Obsidian staff. |
 | [GooglyEyes](https://github.com/loopman90/GooglyEyes) | Put living googly eyes in Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tab Candy](https://github.com/lvnacy-notes/tabcandy) | Creates a customizable new tab view with backgrounds, quotes, search, and more. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7367,6 +7259,8 @@
 | [agentNote](https://github.com/xinxinrana/agentNote-Obsidian-) | Share local notes and files with AI agents through a private HTTP service. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Copy with Footnotes](https://github.com/systina12/copy_with_footnotes) | Copy selected Markdown together with its referenced footnote definitions. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mogao Content Studio](https://github.com/ai-scarlett/obsidian-content-studio) | Format notes for WeChat, Zhihu, Xiaohongshu and X with reusable templates, embedded images and article style learning. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Canvases](https://github.com/myicor/icor-for-life-canvases) | Draw on a canvas with ink saved in the file, nest canvases, give text cards shapes and colours, and see under every note the canvases it is on. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR PDF Annotation](https://github.com/myicor/icor-for-life-pdf-annotation) | Highlight text or draw a box on a PDF and get a note for it, with a deep link back, a card on any canvas, and a sidebar of every highlight. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [PNG WebP Companion](https://github.com/irisable/png-webp-companion) | Preserves PNG originals, creates and links same-name WebP companions, follows renames, and normalizes PNG filenames. Requires ImageMagick. - This plugin has not been manually reviewed by Obsidian staff. |
 | [BookView](https://github.com/nonkuri/obsidian-bookview) | A PDF and EPUB reader with two-page spread support for right-to-left bound (vertical Japanese) books, including an Acrobat-style cover page option. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Embed Link](https://github.com/exbob/obsidian-embed-link) | Paste and drop URLs and files as web page cards, video previews, or filename links. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7502,6 +7396,7 @@
 | [Tundra AI Frontmatter Wrangler](https://github.com/tutivsoft-com/tool-app-Obsidian-Tundra-Frontmatter-Wrangler) | Safely preview, apply, and roll back bulk frontmatter and property changes offline. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Meridian Timeline](https://github.com/tutivsoft-com/tool-app-Obsidian-Meridian-Timeline) | Explore dated notes and historical spans on an interactive, local-only timeline. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Aegis Note Locker](https://github.com/tutivsoft-com/tool-app-Obsidian-Aegis-Note-Locker) | Protect note bodies and selected frontmatter values with local authenticated encryption. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Scratchpad](https://github.com/myicor/icor-for-life-scratchpad) | Open a floating scratchpad window from any app with a shortcut you pick yourself: today's daily note or a new scratch note. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
 | [S3 Auto Sync](https://github.com/hlyang1992/s3-auto-sync) | Sync notes and attachments with S3 or Cloudflare R2, manually by default or automatically when enabled. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Canvas Inbox Sync](https://github.com/torus211/canvas-inbox-sync) | Collects unchecked tasks from Obsidian Canvas cards into an Inbox card. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mica WebP Optimizer](https://github.com/tutivsoft-com/tool-app-Obsidian-Mica-WebP-Optimizer) | Optimize PNG and JPEG media locally as verified WebP files without breaking Obsidian links. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -7944,7 +7839,6 @@
 | [Xteink Sync](https://github.com/ptk862010/obsidian-xteink-sync) | Send notes, or sync folders and a tag, to an Xteink e-reader running CrossPoint firmware as EPUB, over Wi-Fi or through an Xteink Lover shelf. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mobile-SR](https://github.com/kfirgumay2005-hash/Mobile-SR) | FSRS Spaced Repetition plugin with games and mobile support with text to speech and remote ring and page-turner support. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Branch Delivery Manager](https://github.com/fzk177/branch-delivery-manager) | 在 Obsidian 中管理 Git 分支交付记录、关联事项、验收证据与上线检查。 - This plugin has not been manually reviewed by Obsidian staff. |
-| [Process Tracker](https://github.com/skrpln/process-tracker) | Daily habit and progress tracker in a table: rows are your tracks, columns are days, and every checked day is a note you can open and edit in place. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Random Notes Cat](https://github.com/jennyyue051/random-notes-cat) | 随机抽卡：像素风抽卡弹窗，点击侧边栏骰子图标或执行命令，随机打开库中的一篇笔记；每次抽卡随机抽出一只像素小猫（20 只）；支持排除文件夹、只抽日记、避免连抽同一篇，抽到自动打卡记录. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Bulletbar](https://github.com/tangweijuan/bullet-bar) | A minimalist toolbar for managing bullet list tasks, statuses, priorities, and hierarchy. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Nimbus Vault Sync](https://github.com/lengedliu/obsidian-plugin) | Real-time bidirectional synchronization with self-hosted Nimbus Server for Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -8066,7 +7960,7 @@
 | [WakaTime Box for LifeOS](https://github.com/luke-evan/wakatime-box-lifeos) | Write your WakaTime project, language, editor and category stats into your LifeOS daily note. - This plugin has not been manually reviewed by Obsidian staff. |
 | [List Item Callouts](https://github.com/perezamadorluisenrique-gif/list-item-callouts) | Highlight single list items as coloured callouts by starting them with a character such as & ! ? or @. Compatible with List Callouts notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Create In Chosen Folder](https://github.com/bubbatlc/create-in-chosen-folder) | Choose which folder to create a note in when you click a link to a note that doesn't exist yet. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Quran and Hadith Fetcher](https://github.com/afzgit/Obsidian-Quran-Hadith-Fetcher) | Fetch and insert Islamic texts from the Quran and Hadith using multiple online providers, with many more features. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Quran and Hadith Fetcher](https://github.com/afzgit/Obsidian-Quran-Hadith-Fetcher) | Fetch and insert Islamic texts from the Quran, Tafsir, and Hadith using multiple online providers, with many more features. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Split Groups](https://github.com/lagudafuadtosin/split-groups) | A Bases view that puts a note in every group its list property names, instead of one combined group. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Pick Me](https://github.com/sxinyuhoo/pickme) | Annotate and ask questions about the text or region you select, in notes and PDFs, without leaving the page. Annotations live in their own Markdown files and stay linked to the source; the original document is never modified. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Catea](https://github.com/cunyu6666/catea-obsidian-plugin) | The only Agent plugin you need. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -8925,6 +8819,7 @@
 | [Borderless Tab](https://github.com/ensapra/borderless-tab) | Add a per-tab toggle that removes borders from the tab content. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Desktop Stickies](https://github.com/springrain1/obsidian-desktop-sticky-notes) | Beautiful, always-on-top desktop sticky notes with Live Preview, rich-text toolbar, 7 paper skins, and notes hub for Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Lareia Read Listen and Study](https://github.com/ybraz/lareia-read-listen-study) | Sends a note from your vault to Lareia, with its images, to read, listen to and study there. Resending updates the same text. Requires a Lareia account. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Tahoe Run](https://github.com/krishnanefx/obsidian-tahoe-run) | Run code blocks in place with live output: a Python notebook with a debugger and variables view, MATLAB, C/C++, Swift and more on desktop, and Python on iPhone and iPad (beta). - This plugin has not been manually reviewed by Obsidian staff. |
 | [Code References](https://github.com/bluebeard63/obsidian-code-references) | Link prose to specific lines of a code block with [label](#id:11-14). Hover to highlight, click to jump, plus code block titles and source links. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Cpp-Input-Guard](https://github.com/yaki-blake/Cpp-Input-Guard) | Stops angle brackets, square brackets, asterisks, underscores, double equals and preprocessor directives from breaking your Markdown C++ notes. Escapes them as you type or paste, and repairs existing notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [HTML Frontmatter](https://github.com/thhapp/obsidian-html-frontmatter) | Edit HTML metadata with native Properties and include it in the vault property catalog. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9031,7 +8926,6 @@
 | [Ranked Search](https://github.com/mtptru/obsidian-search) | Search your vault with the closest match first, ranking exact titles and headings above notes that only mention your words. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Tab Groups](https://github.com/imsang27/obsidian-tab-groups) | Group tabs Chrome-style with colored labels. Collapse, reorder, and drag whole groups, and tabs join or leave groups as you move them. - This plugin has not been manually reviewed by Obsidian staff. |
 | [AI Terminal](https://github.com/hyunho058/obsidian-ai-terminal) | Run Claude Code, Antigravity and a shell in terminal panels inside Obsidian, with tools that let the AI read the open note and selection. - This plugin has not been manually reviewed by Obsidian staff. |
-| [VaultOre](https://github.com/cronai-labs/vaultore) | Run AI, TypeScript, and shell workflow cells inside Markdown notes, with per-note permissions, code cells in containers, and cron scheduling. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Daily Notes Stream](https://github.com/madhurya27/daily-notes-stream) | Read your existing daily notes as a read-only journal timeline with infinite scroll, on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search all notes or jump to a date. - This plugin has not been manually reviewed by Obsidian staff. |
 | [oVaultd Sync](https://github.com/kastormdz/ovaultd-plugin) | Sync your vault through your own ovaultd server: end-to-end encrypted, revision-based, no third parties. - This plugin has not been manually reviewed by Obsidian staff. |
 | [WXLink](https://github.com/nextcaicai/WXLink) | WeChat messaging bridge: send and receive messages, attachments, and articles between WeChat and your vault. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9105,6 +8999,7 @@
 | [Deck homepage](https://github.com/bigmanbaron/qingjian-home) | 一个简洁的 Obsidian 自用首页：RSS 阅读、待办、每日瞬间、提醒、内容收集和快捷入口。 - This plugin has not been manually reviewed by Obsidian staff. |
 | [Stretch](https://github.com/channingwalton/obsidian-stretch) | Stretchtext: a nested bullet list reads as a paragraph in reading view, each sentence opening one level in place when clicked. - This plugin has not been manually reviewed by Obsidian staff. |
 | [JSON Toolbox](https://github.com/kbmjj123/json-toolbox) | View JSON as a collapsible rich tree with inline previews for images, colors, links, timestamps, JWT and more. Format, validate, convert to YAML or a table. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Agent Deck](https://github.com/matsurimw/obsidian-agent-deck) | Track Claude Code, Codex, Antigravity, and dozens of agents from Obsidian; delegate with a command; keep agent status in the macOS menu bar. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Report Exporter](https://github.com/phdhebde/Obisidian-pdf-export) | Export notes as professional PDF and Word reports: cover page, table of contents, callouts, Mermaid diagrams, footnotes. Branded templates, your own Word template, client versions. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mermaid Fence Helper](https://github.com/ayush4265/mermaid-fence-helper) | Add mermaid to opening code fences without changing closing fences. - This plugin has not been manually reviewed by Obsidian staff. |
 | [AI Short Drama Assistant](https://github.com/zeng198708/ai-short-drama-assistant) | 短剧创作者六模块工具：选题评分与灵感卡、立项检查、单集写作流水线、政策红线快检、46项质检清单、去AI味改写、投稿格式/转小说检查。规则源自 AI短剧创作系统（六大赛道选题引擎、四维评分 v4.8、立项工作流 v3.22、8 类政策红线、46 项问题模板库、台词去AI化与投稿转换规则）。 - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9584,6 +9479,7 @@
 | [Solo Oracle](https://github.com/wickedcreativesystems/solo-oracle) | A yes or no oracle, scenes, threads and your own tables for solo tabletop play, in Obsidian. Every roll writes itself into your note. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Wujie Hub](https://github.com/adventurer2008/wujie-hub) | Search, install, and update community plugins through download mirrors for users in China, and manage Wujie Sync releases. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vocalis TTS](https://github.com/mack-yilman/vocalis-tts) | Offline neural text-to-speech with dual teleprompter and per-note memory. Powered by Piper TTS. - This plugin has not been manually reviewed by Obsidian staff. |
+| [dotdotgod Traceability](https://github.com/dotdotgod/dotdotgod-kit) | Explore exported project traceability in the native graph with relation colors, weights, filters, and document groups. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Bases Row Deltas](https://github.com/theluckystrike/bases-row-deltas) | Show each number value and its change from the prior row in each Bases group. - This plugin has not been manually reviewed by Obsidian staff. |
 | [TrewSync](https://github.com/waynehoover/trewsync) | Self-hosted vault sync with full history and built-in MCP. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Augmented View](https://github.com/gameboard-dev/obsidian-augmented-view) | Colour each sentence of a note by the role it plays using machine intelligence. The note itself is never changed. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9819,6 +9715,7 @@
 | [Ink Notebook](https://github.com/stefanmayer06/Obsidian-writing-for-eink) | Write by hand on paper-like pages, made for e-ink tablets. Turn your handwriting into Markdown with Azure OCR, keep drawings live on the text page, annotate PDFs and import arXiv papers. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vault Cloud Sync](https://github.com/javakenn/vault-cloud-sync) | Sync notes and attachments across devices using your own Cloudflare backend, with conflict copies and version recovery. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Brand-widget](https://github.com/dernestbank/obsidian-brand-widget) | Display your logo, motto and quick links in a sidebar widget and status bar, with custom backgrounds and optional animations. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Simple Mind](https://github.com/fickit/simple-mind) | Edit Markdown-outline mind maps with themes and a source view. - This plugin has not been manually reviewed by Obsidian staff. |
 | [1C (BSL) Language Support](https://github.com/sanal/obsidian-onec-syntax-highlight) | 1C (BSL) Language Support for Markdown files in Obsidian - This plugin has not been manually reviewed by Obsidian staff. |
 | [Backlinks Magic](https://github.com/wlecki/backlinks-magic-for-obsidian) | Show linked references the way Logseq does: whole blocks with their children and breadcrumbs, editable in place, under each note and in the sidebar. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Kiln Claude](https://github.com/rathnams089/kiln-claude) | Chat with Claude about the note you're working on, rewrite selections and continue writing, using your own Anthropic API key. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9868,7 +9765,7 @@
 | [Po1ish](https://github.com/ha1ssam/obsidian-po1ish) | Select some text and pick “Melhorar desc” to fix its spelling, or “Melhorar desc com IA” to also make it clearer. Works with no setup. - This plugin has not been manually reviewed by Obsidian staff. |
 | [CertFS Quiz](https://github.com/karamguliyev/CertFS) | AI exam prep from your notes: practice questions for any certification or test (PMP, CSM, AWS, CompTIA, university). Mistakes re-quizzed. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Life Map](https://github.com/moyanmoyu/obsidian-life-map) | Plot notes, GeoJSON, CSV and any JSON API on one map, with layers, filters, clustering, photo wall and timeline. - This plugin has not been manually reviewed by Obsidian staff. |
-| [bz Reader](https://github.com/yeshimei/bz-reader) | Turn Obsidian into a place to read: desktop and mobile, multiple formats, AI Q&A, source links, and all data stored locally. - This plugin has not been manually reviewed by Obsidian staff. |
+| [bz Reader](https://github.com/yeshimei/bz-reader) | Turn your vault into a reading app: desktop + mobile, EPUB/PDF/comics, multilingual, AI follow-ups, whole-book Q&A, semantic search, knowledge base, offline audiobooks, backlinks, stats — all local. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Hide Folders and Files](https://github.com/jrayas/hide-folders-and-files) | Hides and toggles configured folders and files in the file explorer. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Smart Sync](https://github.com/adventurer2008/obsidian-smart-sync-release-global) | Sync notes, attachments and selected settings with compression and client-side encryption. - This plugin has not been manually reviewed by Obsidian staff. |
 | [SoftMatcha Search](https://github.com/yuigawada/obsidian-softmatcha) | Fast, powerful local vector search. Find passages beyond exact words, with highlighted matches. English & Japanese, desktop & mobile. No API key or server. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9901,7 +9798,6 @@
 | [Booklet](https://github.com/benthepsychologist/booklet-obsidian) | Opens a Booklet note in a view of its own, and writes the answers given there into the note's records section. - This plugin has not been manually reviewed by Obsidian staff. |
 | [To Substack](https://github.com/tcrouzet/obsidian-to-substack) | Publish Obsidian notes on Substack. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Date Tags Automation](https://github.com/bobthearsonist/obsidian-date-tags) | Maintain creation and modification timestamps and daily date tags for notes edited in Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Tag Scope](https://github.com/tonykurts/obsidian-tag-scope) | Search notes through progressive tag filtering. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Research Radar](https://github.com/iduoduo1002/research-radar) | Personalized literature discovery, manual local and online AI translation, and optional Zotero integration. - This plugin has not been manually reviewed by Obsidian staff. |
 | [HTML Widget Embed](https://github.com/mrdongshan/obsidian-html-widget) | Embed a vault-local HTML file in a note as a sandboxed iframe, using ![[file.html]] or an html-embed code block. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Unresolved Link Helper](https://github.com/miao-aa/unresolved-link-helper) | Enhance Ctrl+click on unresolved links with alias and template options. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -9949,7 +9845,6 @@
 | [simply-scroll-next](https://github.com/quincy-leo/obsidian-simply-scroll-next) | Only records the scroll position of files, not the cursor position. No flickering, no jumping. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Syrup](https://github.com/tinnyterr/syrup-obsidian) | Run and highlight Syrup circuit code blocks, with circuit diagrams. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Folder Mindmap](https://github.com/bathert/obsidian-folder-mindmap) | Explore and manage any folder as an interactive mind map, including folders outside the vault: sizes, counts, file search, rename, move, drag and drop. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Take the Floor](https://github.com/jorritvanderheide/obsidian-take-the-floor) | Present a note as slides, with its links turned into real citations and your speaker notes on your own screen. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Better Images](https://github.com/krullmensch/better-images) | Sort images you paste onto a canvas into a folder next to it, and move images to the trash once no canvas or note uses them anymore. - This plugin has not been manually reviewed by Obsidian staff. |
 | [LaTeX Super Converter](https://github.com/fqm1149/latex-super-converter) | Convert \\( \\) and \\[ \\] LaTeX delimiters to Obsidian-compatible $ and $$, and auto-detect bare LaTeX formulas that have no delimiters at all. Tables, bold, code, and links are fully preserved. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Protobuf and Nanopb Highlighting](https://github.com/tobiasfrahm/obsidian-protobuf-nanopb) | Syntax highlighting for Protocol Buffers and nanopb options in fenced code blocks. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10032,7 +9927,7 @@
 | [English Word Boundaries](https://github.com/adiron/obsidian-english-word-boundaries) | Treat apostrophes inside words (can't, won't) as part of the word when deleting or moving by word. - This plugin has not been manually reviewed by Obsidian staff. |
 | [RecordNote](https://github.com/0xcjl/RecordNote) | Transcribe audio recordings and organize them into summaries, action items, and Markdown notes with AI. - This plugin has not been manually reviewed by Obsidian staff. |
 | [MyPocket](https://github.com/zoepiqian/mypocket) | 记录日常收支、独立专项账本与理财持仓，以本地 Markdown 保存，查看分类图表与支出趋势. - This plugin has not been manually reviewed by Obsidian staff. |
-| [AI ChatBridge](https://github.com/sundowna/obsidian-ai-chatbridge) | Import & sync your AI chats: Proton Lumo, Claude, ChatGPT, Gemini and Hermes chats in your vault, incl. files & artifacts. (Karpathy LLM Wiki / Second Brain / Project Brain) - This plugin has not been manually reviewed by Obsidian staff. |
+| [AI ChatBridge](https://github.com/sundowna/obsidian-ai-chatbridge) | Import & sync your AI chats: Proton Lumo, Claude, ChatGPT, Gemini and Hermes chats in your vault, incl. files & artifacts. In 20 languages. (Karpathy LLM Wiki/Second Brain/Project Brain) - This plugin has not been manually reviewed by Obsidian staff. |
 | [Task Block](https://github.com/n-kort/task-block) | Keep tasks in self-sorting blocks with created, completion and cancelled dates. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Random Note Filters](https://github.com/perezamadorluisenrique-gif/random-note-filters) | Open or link a random note from a folder, tag, property or the current search results. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Property Date Format](https://github.com/prometheus-maker/property-date-format) | Show and type dates in Properties in your own format (DD.MM.YYYY, 24-hour time, ...), independent of your system language. Notes keep the standard value. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10429,7 +10324,6 @@
 | [Prepper Field Guide](https://github.com/dg0988/prepperguide) | Build an offline field guide for your location: topo maps, nearby water sources, edible and poisonous plants, weather alerts, and survival guides, saved as notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Qishen Creator Workbench](https://github.com/monica-kk/workspace-preset-kit) | Organize a personal workspace and install bundled templates, styles, and optional vault settings. - This plugin has not been manually reviewed by Obsidian staff. |
 | [GZH Aura Design](https://github.com/jackiechan24/WeChat_gzh_studio) | Format Markdown for WeChat Official Accounts with styled previews and image-rich clipboard export. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Proton-SDK-Sync](https://github.com/ondreu/proton-sdk-sync) | End-to-end encrypted two-way sync between your vault and Proton Drive, with three-way conflict detection and a headless daemon for Linux servers. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Kindle USB Highlights](https://github.com/brduru/kindle-usb-highlights) | Importa destaques e notas do My Clippings.txt do Kindle (USB), uma nota por livro, no formato do Kindle Highlights. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vault Presence](https://github.com/0crazy-0/vault-presence) | Show your current note and vault on Discord with Rich Presence. - This plugin has not been manually reviewed by Obsidian staff. |
 | [PostWire Social Share](https://github.com/perufitlife/postwire-obsidian) | Post the current note or the selected text to your connected social media accounts through PostWire. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10682,6 +10576,7 @@
 | [LAN Vault Bridge](https://github.com/hardkor88/lan-vault-bridge) | Sync your vault bidirectionally over the local network with tombstone protection and conflict resolution. - This plugin has not been manually reviewed by Obsidian staff. |
 | [KeyMask](https://github.com/devinovanexus/obsidian-keymask) | Zero-plaintext credential protection & interactive UI masking for sensitive secrets in Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
 | [BlackOps Center](https://github.com/blackopscenter/blackops-obsidian) | Two-way sync between your BlackOps Center brains and a folder in your vault. Requires a paid BlackOps Center account. - This plugin has not been manually reviewed by Obsidian staff. |
+| [BigCaseManager3](https://github.com/bransoninbrazil/BigCaseManager3) | Manage projects, tasks, owners, and schedules in your vault, and import or export records with Excel. - This plugin has not been manually reviewed by Obsidian staff. |
 | [JW Bible Reading Plan](https://github.com/londonspeed/jw-bible-reading-plan) | Create a Bible reading plan with a compact daily view: tick a whole day or single chapters, pick books and chapters already read. Links to JW Library. Estonian, English and Russian. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Fluxygram](https://github.com/fluxygram/fluxygram-obsidian) | Animated diagrams that explain themselves: write the JSON in a fluxygram code block and watch it play step by step. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Table Focus](https://github.com/daisen4/obsidian-table-focus) | Keep header rows and left columns in view in Reading view, and open a single table in full screen. In edit mode, view the table at the cursor with a command or the ribbon button. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10697,6 +10592,7 @@
 | [Vault Tidy](https://github.com/didrod205/vault-tidy) | Rename, merge and delete tags, bulk-edit properties and find & replace across your vault, with a preview of every change and one-click undo. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Right-click Menu](https://github.com/liushenn/ob-right-click-menu) | Choose which items appear in the editor right-click menu, and pin any command to it. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Pineapple Cantonese Listening](https://github.com/louiseleeai/pineapple-cantonese) | Listen to Cantonese podcasts sentence by sentence with automatic Jyutping, transcripts, word lookup, shadowing, spaced repetition, mistake review, and study stats. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Recents](https://github.com/khaister/obsidian-recents) | Recent and pinned files in a sidebar pane. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Red Sheet](https://github.com/hello-my-neighborhood/obsidian-red-sheet) | Hide marked text behind a virtual red sheet and reveal it to test your recall, inspired by the Japanese study technique. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Diff Sync](https://github.com/sylvaire/obsidian-diff-sync) | Content-defined-chunk differential sync over WebDAV. Only changed blocks are transferred; conflicts are kept as copies. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Citation Snowball](https://github.com/hackrlife/Citation-Snowball) | Import papers by DOI, arXiv or PubMed ID, then follow their references and citations to pick the next papers and turn them into literature notes. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10735,7 +10631,6 @@
 | [Saga](https://github.com/lobrenov/saga-obsidian) | A mobile-compatible map Bases view, custom note renderers and more for TTRPG world-building vaults. - This plugin has not been manually reviewed by Obsidian staff. |
 | [OpenAleph OmniSearch](https://github.com/noop-ptf/OpenAlephOmniSearch) | Run multiple searches across multiple OpenAleph instances - This plugin has not been manually reviewed by Obsidian staff. |
 | [Contract Word Export](https://github.com/kevinsong0/contract-word-export) | Export notes to Word documents with a Chinese contract layout: A4, FangSong and Times New Roman, cover page, and page numbers. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Project Workbench](https://github.com/phlens/obsidian-project-workbench) | A mobile-compatible Markdown-backed project workbench for Obsidian. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Journal Scroll](https://github.com/karthikselva/obsidian-journal-scroll) | Read every daily journal entry as one continuous, read-only page or as a page-by-page book, opened at today. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Start in Tray at Login](https://github.com/whyfaust/obsidian-start-in-tray) | Start at Linux desktop login with the vault hidden in the system tray. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Keep Open in Tray](https://github.com/whyfaust/obsidian-close-to-tray) | Hide the vault to the system tray on GNOME and bring it back from the panel menu. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10843,7 +10738,6 @@
 | [test-testing](https://github.com/anastasia12t/test-plugin) | Test. - This plugin has not been manually reviewed by Obsidian staff. |
 | [SyncMedic](https://github.com/meghan008288/obsidian-syncmedic) | Diagnose sync failures locally. Scans your logs on your own machine, matches them against real upstream issue signatures, and tells you exactly how to fix it. Nothing leaves your machine. - This plugin has not been manually reviewed by Obsidian staff. |
 | [YouTube Study Hub](https://github.com/chi-li-peppers/obsidian-youtube-study-hub) | Turn YouTube videos and playlists into structured study courses and chapter-based notes with clickable timestamps and progress tracking. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Questlog](https://github.com/cmdhertel/obsidian-questlog) | Focus on one task at a time, measure the time you invest, keep a done list, and reflect weekly. Quests, tasks and time logs are plain Markdown. - This plugin has not been manually reviewed by Obsidian staff. |
 | [OpenMarks](https://github.com/exploitedblackduck/OpenMarks) | A local-first bookmark manager with portable Markdown storage. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vaultsmith](https://github.com/nihadcommits/Vaultsmith) | Create and edit structured notes from your own schemas and catalogs. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Getnote Brain](https://github.com/magicbaobaoli/obsidian-getnote) | 把「得到大脑（Get笔记）」搬进本地库：三栏 Markdown 笔记面板，浏览、搜索、编辑、反链、大纲、标签全部离线可用；云端同步与录音卡导入是可选增强. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10942,14 +10836,13 @@
 | [Bambu Print Sync](https://github.com/grissspy/obsidian-bambu-print-sync) | Plan 3D prints, import print history from the Bambu Lab cloud, and track filament spools and cost with Bases. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Ollama Prompts](https://github.com/soulbits-vibe/Obsidian-Ollama-Prompts) | Right-click a selection, pick one of your prompt files, run it on a local Ollama model. Amend or replace. - This plugin has not been manually reviewed by Obsidian staff. |
 | [SpinDeck](https://github.com/fjordor-dev/spindeck) | A local music library and listening journal. Find albums, track spins, challenges, and ratings, and keep ordinary Markdown notes. - This plugin has not been manually reviewed by Obsidian staff. |
-| [PM Workbench](https://github.com/mfaveri/obsidian-pm-mod) | Personal spin-off of dotpm for Obsidian: Markdown project management with Table, Gantt and Kanban views, CPM critical path, baseline tracking, FS/SS/FF dependencies with lag/lead, duration risk, parent rollup and workload analysis. - This plugin has not been manually reviewed by Obsidian staff. |
+| [PM Workbench](https://github.com/mfaveri/obsidian-pm-mod) | Manage Markdown-native projects inside Obsidian with advanced tools. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Verbex Dataview Bridge](https://github.com/everydaymind/obsidian-verbex-dataview-bridge) | Lets the Verbex AI agent run read-only Dataview (DQL) queries and reports the source note of every row so private notes can be refused. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Verbex Tasks Bridge](https://github.com/everydaymind/obsidian-verbex-tasks-bridge) | Lets the Verbex AI agent compute Tasks check-off results (including recurrence) through the Tasks plugin; nothing is written without the host's approval. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Verbex Templater Bridge](https://github.com/everydaymind/obsidian-verbex-templater-bridge) | Gives the Verbex AI agent a guide to Templater templates and tp.* syntax. It runs no templates and offers no tools. - This plugin has not been manually reviewed by Obsidian staff. |
 | [LaTeX Bridge](https://github.com/tokarievnikitas/latex-bridge) | Clean up pasted LaTeX, edit formulas with a live preview, and write readable pseudocode. - This plugin has not been manually reviewed by Obsidian staff. |
 | [DnD Character Sheet](https://github.com/viktorhugoss197/Plugin-DnD) | Editable DnD 5e character sheets with automatic ability modifiers and dice rolls. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Sealed Note](https://github.com/njuptlzf/obsidian-sealed-note) | Encrypt selected notes and inline blocks with Obsidian's native editor. Password, TOTP, or recovery key unlock - no keyring file, no sidecar: each note's own body holds the ciphertext. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Formula AI Writer](https://github.com/lidaxiong-eng/obsidian-formula-ai-writer) | Turn a formula name into ready-to-paste LaTeX, as inline $...$ or block $$...$$, inserted at your cursor. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Paper Bridge](https://github.com/bit-penry/Paper-Bridge) | Turn an arXiv or IEEE Xplore link, or a DOI, into a reading note with the paper’s abstract, PDF, and main figure when available. - This plugin has not been manually reviewed by Obsidian staff. |
 | [GitHub Repo Sync](https://github.com/giljae/obsidian-github-sync) | Sync your vault across desktop and mobile through a private GitHub repo you choose. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Typewriter Prelude](https://github.com/l3v1usss/obsidian-typewriter-prelude) | A typewriter-inspired writing environment for Obsidian with a live 3D machine model, procedural paper, synthesized sounds and dynamic light. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10959,13 +10852,11 @@
 | [Painted Status Bar Clock and Stopwatch](https://github.com/poeticpolytech/painted-status-bar-stopwatch) | Customizable 12/24h status bar clock, optional session stopwatch, and optional status bar styling with accent color. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Daily Notes Popup Calendar](https://github.com/zihoou/daily-notes-calendar) | Open and create daily, weekly, and monthly notes from a theme-aware popup calendar. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Living Stone](https://github.com/viacai/living-stone) | 在Obsidian中阅读md格式的书报：书库在左栏，支持全库检索；阅读器在标签页，支持全文检索、记住阅读进度和历史，纲目在滑轨上以圆点定位等。 - This plugin has not been manually reviewed by Obsidian staff. |
-| [Table Studio](https://github.com/pupu31415926-ux/obsidian-table-studio) | Notion-style Markdown tables: drag to resize columns, header highlighting, table styles, roomier spacing, frozen headers, row and column colors, alignment, transpose and copy as CSV or LaTeX. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Simple Encrypted Sync](https://github.com/mirowin/simple-sync-obsidian) | Sync an Obsidian vault between devices through a self-hosted, end-to-end encrypted server. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Session Link Titles](https://github.com/cantbeblank96/Session_Link_Titles) | Turn pasted URLs into titled Markdown links, with a browser-session fallback for sites that reject ordinary requests. - This plugin has not been manually reviewed by Obsidian staff. |
 | [ecu-ai](https://github.com/erencanucarr/ecu-ai) | Run AI coding agents like Claude Code and Codex or etc. in your Obsidian sidebar. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Cross Vault Switcher](https://github.com/yurden-mskv/obsidian-vault-switcher) | Left-click to switch vaults in the current window; Ctrl/Cmd-click to open another window and keep the current one. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Interactive HTML Embeds](https://github.com/colinleeo/embeds-html-notes) | Link to a specific state of an interactive HTML file, embed it in a note, and find notes that reference the scene. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Excalidraw MCP](https://github.com/quangliz/excalidraw-mcp-obsidian-plugin) | Control Excalidraw drawings from AI agents via a local MCP bridge with layout checks and image export. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Page Strider](https://github.com/matthew-pot/obsidian-page-strider) | Read neighboring notes as one continuous page: notes before and after the current one load as you scroll, in file explorer order. Click any note to edit it in place. - This plugin has not been manually reviewed by Obsidian staff. |
 | [ClipReader](https://github.com/chi-li-peppers/obsidian-clip-reader) | Read-it-later reader for Web Clipper articles with reading queue, progress tracking, color highlights, and margin notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Bases Sheets Sync](https://github.com/chi-li-peppers/obsidian-bases-sheets-sync) | Two-way sync between Obsidian Bases and Google Sheets. Pull rows into notes, push frontmatter updates, and preview conflicts. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -10983,6 +10874,7 @@
 | [Vault Digest](https://github.com/lideke/vault-digest) | Sync your vault to GitHub with a clean linear history: rebase instead of merge commits, a lock against overlapping syncs, and commit messages that summarise your notes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Price Ratio Chart](https://github.com/phointellectual/obsidian-price-ratio-chart) | Draws a live price-ratio chart (one ticker divided by another) with 200/400/1,000-day regression lines and standard deviation bands, a 14-day RSI panel, and a 200-day z-score, from Yahoo Finance data. - This plugin has not been manually reviewed by Obsidian staff. |
 | [yuhanbo-ai-auto](https://github.com/yuhanbo758/obsidian-yuhanbo-ai-auto) | Generate text and images, search note collections, and schedule AI workflows on desktop. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Scribe Ai](https://github.com/itsdalk-lane/Scribe-Ai) | Run AI agent tasks in Obsidian with your configured model: read, search and edit notes, run commands, and use skills, web search and MCP servers. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Rizom Brain](https://github.com/rizom-ai/obsidian-rizom-brain) | Keep this vault in step with your Rizom brain: notes and images both ways, renames as renames, and edits made in both places never lost. - This plugin has not been manually reviewed by Obsidian staff. |
 | [cachly](https://github.com/cachly-dev/cachly-obsidian) | Explain it once, every AI knows it: the lessons your team's AI tools learned in Claude Code, Cursor, Copilot or JetBrains, as notes in your vault. - This plugin has not been manually reviewed by Obsidian staff. |
 | [AI Tag Consolidator](https://github.com/bzucker4/obsidian-ai-tag-consolidator) | Find near-duplicate tags like #idea and #ideas or #to-do and #todo, review each group, and merge them across your vault. Optional AI pass, with undo. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -11010,12 +10902,11 @@
 | [Daily Note Rollup](https://github.com/bzucker4/obsidian-daily-note-rollup) | Collect the unfinished tasks and open questions from your recent daily notes into one review note, each linked back to the note and line it came from. Your daily notes are never changed. - This plugin has not been manually reviewed by Obsidian staff. |
 | [OneNote Ferry](https://github.com/alcatrazyu/onenote-ferry) | Import OneNote notebooks as Markdown from OneDrive, a OneDrive download or a OneNote for Windows export, keeping highlights, links, attachments, printouts and handwriting, and bring in later changes. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Yuque Knowledge Base](https://github.com/threed33/obsidian-yuque-kb) | Manage local-first Yuque-style knowledge bases with isolated sidebars, nested doc-as-folder hierarchy, manual ordering, and .lakebook import. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Markdaily](https://github.com/hugrid-1/markdaily) | Daily journal with photos, voice notes, goals, trackers, analytics and a searchable gallery. All meaningful data is stored in portable Markdown frontmatter. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Lite Sync](https://github.com/haoyu99/lite-sync) | End-to-end encrypted sync through your own server, with full version history. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Accent Color Drift](https://github.com/nachiketa3299/accent-color-drift) | Smoothly shift your accent color through a custom palette over time. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Naborschik](https://github.com/skushnarev/naborschik) | Копирует выделенный Markdown в буфер площадки: vc.ru, Дзен, Смартлаб. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Todos](https://github.com/lorenzozanee/obsidian-todos) | Display Markdown tasks in a sidebar tab alongside Outline and jump to their position on click. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Claude Note CLI](https://github.com/matthew-pot/claude-note-cli) | Turn a note into a Claude Code session. Write instructions in the note and get the answers, tool approvals, and results back in it. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Claude Note CLI](https://github.com/matthew-pot/claude-note-cli) | Chat with Claude Code, Codex or OpenRouter, with attachments and voice input, and choose whether each question and answer is written into any Markdown note as you go. - This plugin has not been manually reviewed by Obsidian staff. |
 | [InkMark](https://github.com/lee-coderr/inkmark) | Underline comments stored beside your notes, with an optional local API for AI. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Auto Roller](https://github.com/pjeurien/obsidian-auto-roller) | Adds a button to notes tagged autoroll that rolls every table on the page in order and shows the results in a popup you can copy from. - This plugin has not been manually reviewed by Obsidian staff. |
 | [AI Checker Humanizer](https://github.com/supertj/aicheckerhumanizer-obsidian) | Check selected text for AI writing and rewrite it to sound more natural, using your AI Checker Humanizer API key. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -11030,25 +10921,28 @@
 | [Canvas Fullscreen](https://github.com/daisen4/obsidian-canvas-fullscreen) | Maximize a Canvas or selection in the app window, or show it fullscreen. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Social Favboard](https://github.com/dajiaofish/social-favboard-plugin) | 收藏夹画板：把社交媒体的喜欢与收藏（抖音 / B站 / 小红书）整理成白板卡片。浏览器旁路记录，不额外发请求，分类由你自己拖动决定。 - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mainframe Code Blocks](https://github.com/nickolaij94/obsidian-mainframe-code) | Syntax highlighting and column guides for COBOL and JCL code blocks, matching in Reading view, Live Preview and Source mode. - This plugin has not been manually reviewed by Obsidian staff. |
-| [prosefix](https://github.com/andrewbroz/obsidian-prosefix) | Fix spelling, style, typos and punctuation in notes with prosefix, and settle the questions it can't decide in a side panel. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Encrypted Backup](https://github.com/raysry/obsidian-encrypted-backup) | Back up your vault with end-to-end encryption, rate limiting, and resumable uploads to a self-hosted Go server. - This plugin has not been manually reviewed by Obsidian staff. |
 | [WeRead Dashboard](https://github.com/qingeneral/obsidian-weread-notes) | Browse WeRead reading data and sync personal highlights and notes as Markdown. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mediahide](https://github.com/finnxwz/mediahide) | Automatically hide photos and other media in the file explorer, toggleable anytime. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Git Simplified Chinese](https://github.com/aradia0001/obsidian-git-zh-cn) | Translate the Git community plugin interface into Simplified Chinese. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Mosaic-Backend](https://github.com/bot-tesla369/Mosaic-Backend) | Personal dashboard with recent notes, folders and a neural network view of your vault. Spanish interface. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Rocky Assistant](https://github.com/imrezaalie/rocky) | An offline, animated pixel-art dog that reacts to your Obsidian workspace. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Human Proof](https://github.com/tcrouzet/human-proof) | Writing process history and provenance. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Book Props](https://github.com/yukiito1999/book-props) | Keep one note per book with editions, ownership, and wishes, and check them on bookstore pages through the companion browser extension. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Excalidraw Apple Pencil Ruler](https://github.com/amaffiotto/excalidraw-apple-ruler) | Floating Apple Notes-style ruler for Excalidraw canvases with multi-touch rotation and magnetic Apple Pencil edge snapping on iPad. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Vault Tree Map](https://github.com/peihenglu/obsidian-vault-tree-map) | Interactive, expandable mind map of your vault's note hierarchy (parent / sub-notes) with automatic topological ordering by prerequisites. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Better Cooking](https://github.com/jakobbolenbach/better-cooking) | Browse, search and cook your recipe notes: servings calculator, step-by-step cooking mode with timers, and import from a link. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Coding Practice](https://github.com/daniellaah/ObsidianCodingPractice) | Rate problem notes, plan daily practice and browse your library and activity in the practice workbench. - This plugin has not been manually reviewed by Obsidian staff. |
+| [PDF to Markdown](https://github.com/thegoldenmule/obsidian-pdf-to-markdown) | Convert PDFs in your vault to Markdown notes locally with PyMuPDF, and file the originals in a resources folder. Requires uv. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Modern Chapter Companion](https://github.com/a88odon/mc-forgettables-companion) | Character sheet for the MC: Forgettables homebrew TTRPG system. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Linked Workspaces](https://github.com/notenerdofficial/linked-workspaces) | Named workspaces that link outside folders (like OneDrive) into your vault and keep them fresh for you and your AI agents. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Inknote](https://github.com/hupert528/inknote) | Handwritten notes (any device) - This plugin has not been manually reviewed by Obsidian staff. |
 | [Zotero Relay](https://github.com/hackrlife/Zotero-Relay) | Import Zotero literature notes on desktop and mobile, with tested Zotero Integration template compatibility and protected personal sections. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Yanxi](https://github.com/twobabycoach/yanxi) | Turn research notes into spaced reviews, and trace evidence back to its sources. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Rubber Hose UI](https://github.com/zebbkira/rubber-hose-obsidian) | 1930s rubber-hose cartoon animations for everyday Markdown: hopping fountain-pen caret, text-selection trombone word counter, toaster notices, reading thermometer, living tabs, and tactile pops. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Weave Exam](https://github.com/zhuzhige123/obsidian-weave-exam) | Markdown-native exam quizzes: parse notes, practice tests, and write mastery stats back into your vault. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Notula Music Scores](https://github.com/zenithrains/obsidian-notula-scores) | Engrave and play music snippets in Markdown notes, with a toggle between score and source. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Ledgerbook](https://github.com/vinsonjing/ledgerbook) | Calendar-based expense tracking with monthly income, budgets that carry over, subscriptions, prepaid cards, and cost-per-use for big purchases. Data stays in a Markdown file in your vault. - This plugin has not been manually reviewed by Obsidian staff. |
 | [another-iconize](https://github.com/somebodil/another-iconize) | Show icons for files and folders in the file explorer: by kind and extension, by rules, or one by one. They stay right when the vault is synced. - This plugin has not been manually reviewed by Obsidian staff. |
 | [MAPCalendar](https://github.com/xuelierrr/MAPCalendar) | 在 Obsidian 桌面端中嵌入咨询日程面板（独立数据，循环日程）。 - This plugin has not been manually reviewed by Obsidian staff. |
 | [Inline Ink](https://github.com/avaniausekar/inline-ink) | Handwrite and draw right inside your notes with a pen, highlighter, shapes and eraser. Drawings are saved as plain SVG images, so your Markdown stays clean. - This plugin has not been manually reviewed by Obsidian staff. |
@@ -11068,7 +10962,61 @@
 | [ecu-tables](https://github.com/erencanucarr/ecu-tables) | Paste tables from spreadsheets and web pages, format and transpose tables, and convert CSV in and out. - This plugin has not been manually reviewed by Obsidian staff. |
 | [PKM Suite](https://github.com/visual-notes/pkm-suite) | Organize Markdown notes with a vault overview, collections, categories, editing tools, and an optional calendar. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Offline Custom Linter](https://github.com/k-quels/offline-custom-linter) | Check typos, formatting, and style consistency fully offline using customizable regex and dictionary rules. Lightweight and mobile-friendly. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Related View](https://github.com/carlb01/related-view) | A semantic network graph displaying notes in structured Parents, Children, Friends, and Siblings quadrants. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Zyx Plot](https://github.com/kapilsharma/ZyxPlot) | Visual story planning: a characters × timeline plot grid, family trees and notes. Projects stay compatible with ZN Story Line. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Inkback](https://github.com/abhaymettu/obsidian-inkback) | Draw with a pen or Apple Pencil over Markdown notes. Ink stays anchored to its lines and is saved as a JSON sidecar that review agents can read. - This plugin has not been manually reviewed by Obsidian staff. |
-| [Codex Note CLI](https://github.com/matthew-pot/codex-note-cli) | Turn a note into a Codex session. Write instructions in the note and get the answers, approvals and results back in it. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Babylon](https://github.com/flassuu/obsidian-babylon-plugin) | Build a media library in your vault: search AniList, create notes from visual presets, and sync progress one way into frontmatter. - This plugin has not been manually reviewed by Obsidian staff. |
 | [Sync Open](https://github.com/abhaymettu/obsidian-sync-open) | Links that wait for sync. A sync-open link to a note that has not reached this device yet opens it the moment it arrives, instead of failing with File not found. - This plugin has not been manually reviewed by Obsidian staff. |
+| [OpenPomodoro](https://github.com/daniellaah/OpenPomodoro) | Plan daily tasks and track focused time with a Pomodoro timer. - This plugin has not been manually reviewed by Obsidian staff. |
+| [GitSync Lite](https://github.com/yu2500k/gitsync-lite) | Sync your vault with GitHub on desktop and mobile using a single access token. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Bulk Web Clipper](https://github.com/monapdx/bulk-url-importer-obsidian) | Clip the readable content of multiple public URLs into Markdown notes. - This plugin has not been manually reviewed by Obsidian staff. |
+| [True Scale Timeline](https://github.com/deno-jpg/obsidian-true-scale-timeline) | Explore note-linked events on a continuous, true-scale timeline. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Link Rot Checker](https://github.com/bzucker4/obsidian-link-rot-checker) | Find the web links in your notes that no longer work, see which notes use them, and swap a dead link for its Wayback Machine copy in one click. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ExCalibre](https://github.com/b2winus/excalibre) | Read your Calibre library in Obsidian and bring highlights into your notes. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Rich Export](https://github.com/sdkay/obsidian-rich-export) | Export html from single files, canvas pages, or whole vaults. Direct access to the exported HTML files allows you to publish your digital garden anywhere. Focuses on flexibility, features, and style parity. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Dendron Importer](https://github.com/luisabellan/dendron-obsidian-importer) | Import your Dendron vault notes with automatic folder structure conversion from dot-notation to folder hierarchy - This plugin has not been manually reviewed by Obsidian staff. |
+| [Rhetorical Verb Swap](https://github.com/andym-dc/rhetorical-verb-swap) | Swap flat verbs like "shows" or "says" for rhetorically accurate verbs, grouped by what the author is doing. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Journal Sentiment](https://github.com/thinkaliker/obsidian-journal-sentiment-analysis) | Local-only mood and sentiment analysis of monthly journal notes: tuned per-day tone, feelings, writing-style signals, month/week/day views. No network requests. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Verso Inline AI](https://github.com/jerrychaox/verso-inline-ai) | Document-native @ inline AI editing with rendered diffs, interactive HTML artifacts, and spatial Canvas orchestration. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Lexora](https://github.com/clareyu-zzz/Obsidian-Lexora) | Weave your notes, feeds and media into English lessons — word books, in-note highlighting, rich hover cards and FSRS-powered review. - This plugin has not been manually reviewed by Obsidian staff. |
+| [FinPlans](https://github.com/saifbinyusuf/finplans) | Manage monthly income and expense pockets with recurring templates and plain Markdown storage. - This plugin has not been manually reviewed by Obsidian staff. |
+| [MyNote Essentials](https://github.com/beyondxinxin/ObsidianEssentials) | Drag files and folders into a custom order, edit notes with a toolbar, apply the MyNote preset, and push vault changes with Git. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Nolis](https://github.com/r529/nolis) | A thinking workspace for Canvas: board gallery, semantic connections, outline, Markdown export and AI. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Chalk](https://github.com/roykisluk/Chalk) | Pick LaTeX terms with Option+click, write aligned derivations, and export notes to PDF or beamer slides with pandoc. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Inventory](https://github.com/lepusgriseo/brewin-inventory) | Track what you own: where everything is (rooms, containers, things inside things), what it cost, and what you got back when you sold it. Each item is a plain note. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Ikigai](https://github.com/lepusgriseo/brewin-ikigai) | Find your ikigai: what you love, what the world needs, what you're good at and what you can be paid for, as a Venn diagram you can tap, with the overlaps worked out for you. Everything lives in one plain note. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Bikes](https://github.com/lepusgriseo/brewin-bikes) | Run a bicycle workshop in your vault: parts as notes fitted to a clickable bike diagram, wear and service intervals by distance ridden, and spares stock. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Fitness](https://github.com/lepusgriseo/brewin-fitness) | Plan and log your training from your phone: plans and routines, an exercise catalog, set logging with last-time targets and a rest timer, a daily workout that climbs progression ladders, and progress charts. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Atlas Yassify](https://github.com/atlas-vtt/atlas-yassify) | Gives every token on your Atlas VTT maps some pizzazz: a bow, fresh nails and a big tumbler. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Habits](https://github.com/lepusgriseo/brewin-habits) | Track habits and vices with streaks, a year heatmap and pausing, and earn points toward rewards you cash in by chance. Optionally docked by backlog from other Brewin plugins. - This plugin has not been manually reviewed by Obsidian staff. |
+| [CordPresence](https://github.com/jojoyboy/cord-presence) | Display your active vault and note as Discord Rich Presence with customizable templates, folder/tag privacy rules, and idle detection. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Sequence Diagram](https://github.com/imrezaalie/Sequence) | Render offline sequence diagrams in Markdown with zoom, fullscreen, image export, and a live editor. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Daily Note Review](https://github.com/windboy91/daily-note-review) | Bring notes back into a simple daily review and sort them with custom actions. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Brewin Planner](https://github.com/lepusgriseo/brewin-tasks) | Plan your day from your phone: tasks with scheduling, repeats and a Someday list, events, a day, 3-day, week and month calendar, subscribed calendars, a focus timer and a morning digest. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Akashic Records](https://github.com/chronovortex07/akashic-records) | Connect your vault to a self-hosted Akashic Records knowledge service and check the link from any device. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Flexible Line Width](https://github.com/autummu2/flexible-line-width) | Set the editor line width per note, per device and globally, in px, percent or rem. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Plain Planner](https://github.com/hnt-apps/PlainPlanner) | Builds a plain-text plan for every day from your weekly, monthly and yearly routines, holidays and days off. No calendar views, just what to do today. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Task ID](https://github.com/maymeow/obsidian-task-id) | Automatically assign unique, Tasks-compatible IDs to Markdown tasks, for example for Morgen.so sync. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Recipe Flow](https://github.com/kosi123123/obsidian-recipe-flow) | Write and edit recipes as tables in the tabular recipe notation from Cooking for Engineers. - This plugin has not been manually reviewed by Obsidian staff. |
+| [AI Detector by AssetFeed](https://github.com/assetfeed/obsidian-ai-detector) | Check an English note or selection for AI-written text and see the AI-written share, the verdict and the flagged paragraphs. Requires an AssetFeed API key. https://assetfeed.com/ai-content-detector - This plugin has not been manually reviewed by Obsidian staff. |
+| [Atelier Books](https://github.com/katsudaichi/atelier-books) | Book-per-directory bookshelf, excerpt manager, vertical and horizontal OCR, book graph, and Canvas integration. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Fleeting Notes Relay](https://github.com/dewasbeer/fleeting-notes-relay) | Receive notes captured in the Fleeting Notes app: push notes arrive once, sync notes stay in sync both ways. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Deja Vu](https://github.com/jhenzi/obsidian-deja-vu) | Find what you've written about before. As you type, shows sentences from across your vault that say something similar, with context. Runs locally: no API key, nothing leaves your device. - This plugin has not been manually reviewed by Obsidian staff. |
+| [reMarkable Two-Way Sync](https://github.com/raccoon-overlord-dev/obsidian-remarkable-sync) | Two-way sync between your vault and a reMarkable tablet over the official reMarkable cloud. - This plugin has not been manually reviewed by Obsidian staff. |
+| [TaskCrafting](https://github.com/leejuhwan/task-crafting) | Sticky-note kanban with WIP limits, time-thief alerts, flow metrics and weekly reviews, stored as files in your vault. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Tickets](https://github.com/markhougaard/tickets) | Turn checklist items and notes into tickets with one hotkey, and keep checkboxes in sync with ticket status. Works with the tk command-line tool. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Ciyu Study](https://github.com/yannie2025/ciyu-study) | 在笔记里划词、搜词、插入翻译，并用独立生词本与六级听力精听安排复习。微信：y4_nnie - This plugin has not been manually reviewed by Obsidian staff. |
+| [Hardcover Sync](https://github.com/jmiba/hardcover-sync) | Keep your existing Obsidian book notes in sync with Hardcover. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Chat panel toggle for Claudian](https://github.com/hoellin/chat-panel-toggle) | Show or hide Claudian's chat panel or its floating chat box with one command each; the box never appears on its own. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Copilot Chat Outline](https://github.com/tj-bit58/copilot-chat-outline) | Adds a read-only conversation outline sidebar to Copilot chat panels. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Blue Jeans Neural](https://github.com/randercarrijo/blue-jeans-neural) | Visualize vault connections with traveling pulses and gradually revealed note titles. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Journal](https://github.com/myicor/icor-for-life-journal) | Browse your journal entries as a calm journal: cards by month with a picture, your words, a streak, a calendar and a prompt for today. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR Objects](https://github.com/myicor/icor-for-life-objects) | Work with your notes as connected objects: create any type from its template, link only to the right kind of note, and see what a note connects to. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [ICOR SQLite Viewer](https://github.com/myicor/icor-for-life-sqlite-viewer) | Open the SQLite databases in your vault, read-only: browse tables, run your own queries and see dashboards drawn from your data. Part of the ICOR for Life suite. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Calibre Shelf](https://github.com/liveaquietlife/obsidian-calibre-shelf) | Browse and search a Calibre library kept in your vault. Open books, see their details, and create literature notes with your highlights from Finally A Reader or Calibre's viewer. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Image Labeling](https://github.com/nomiknomik/obsidian-image-labeling-plugin) | Annotate photos from any folder with arrows, stars, numbered markers and text, then save the images and a Markdown block straight into your vault. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Feed](https://github.com/andypandy1189/feed-obsidian) | RSS Feed and reader that works with Obsidian Sync - This plugin has not been manually reviewed by Obsidian staff. |
+| [OmniCore Sync](https://github.com/atomnka1/omnicore-sync) | Sync notes, attachments, and vault preferences across devices using a self-hosted OmniCore server. - This plugin has not been manually reviewed by Obsidian staff. |
+| [Hromada Sync](https://github.com/olexan-art/hromada-obsidian) | Peer-to-peer sync of your vault between your own computers: no server, no cloud, no account; end-to-end encrypted. - This plugin has not been manually reviewed by Obsidian staff. |
+| [bz bill](https://github.com/yeshimei/bz-bill) | AI bookkeeping: recognise merchants, flag disagreements, advise on your finances, and add entries from screenshots — faster, sharper, more in tune with you - This plugin has not been manually reviewed by Obsidian staff. |
+| [CloverInk](https://github.com/rahathasan452/CloverInk) | Stylus-first image annotation and handwritten note plugin for Obsidian across PC, tablet, and mobile. - This plugin has not been manually reviewed by Obsidian staff. |
