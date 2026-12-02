@@ -6,6 +6,7 @@
 | [bcdavasconcelos/Obsidian-Ayu](https://github.com/bcdavasconcelos/Obsidian-Ayu) | ![Ayu](https://raw.githubusercontent.com/bcdavasconcelos/Obsidian-Ayu/master/ayu2.png) |
 | [bcdavasconcelos/Obsidian-Ayu_Mirage](https://github.com/bcdavasconcelos/Obsidian-Ayu_Mirage) | ![Ayu Mirage](https://raw.githubusercontent.com/bcdavasconcelos/Obsidian-Ayu_Mirage/master/ayu1.png) |
 | [deathau/Base2Tone-For-Obsidian.md](https://github.com/deathau/Base2Tone-For-Obsidian.md) | ![Base2Tone](https://raw.githubusercontent.com/deathau/Base2Tone-For-Obsidian.md/master/colours.gif) |
+| [pkm-er/Blue-Topaz_Obsidian-css](https://github.com/pkm-er/Blue-Topaz_Obsidian-css) | ![Blue Topaz](https://raw.githubusercontent.com/pkm-er/Blue-Topaz_Obsidian-css/master/preview_Blue%20Topaz.png) |
 | [bcdavasconcelos/Obsidian-Charcoal](https://github.com/bcdavasconcelos/Obsidian-Charcoal) | ![Charcoal](https://raw.githubusercontent.com/bcdavasconcelos/Obsidian-Charcoal/master/charcoal.png) |
 | [obsidian-ezs/obsidian-comfort-color-dark](https://github.com/obsidian-ezs/obsidian-comfort-color-dark) | ![Comfort color dark](https://raw.githubusercontent.com/obsidian-ezs/obsidian-comfort-color-dark/master/screencap.png) |
 | [nickmilo/Cybertron](https://github.com/nickmilo/Cybertron) | ![Cybertron](https://raw.githubusercontent.com/nickmilo/Cybertron/master/Cybertron.png) |
@@ -239,6 +240,7 @@
 | [hariiy-sys/Obsidian-Minimal-Edge](https://github.com/hariiy-sys/Obsidian-Minimal-Edge) | ![Minimal Edge](https://raw.githubusercontent.com/hariiy-sys/Obsidian-Minimal-Edge/master/minimal-edge.png) |
 | [golam71/obsidian-hackthebox](https://github.com/golam71/obsidian-hackthebox) | ![Hackthebox](https://raw.githubusercontent.com/golam71/obsidian-hackthebox/master/dark.png) |
 | [afrangi/Obsidian-Theme-Orange](https://github.com/afrangi/Obsidian-Theme-Orange) | ![Orange](https://raw.githubusercontent.com/afrangi/Obsidian-Theme-Orange/master/screenshot.png) |
+| [oczko24/Obsidian-transparent](https://github.com/oczko24/Obsidian-transparent) | ![Transparent](https://raw.githubusercontent.com/oczko24/Obsidian-transparent/master/cover.png) |
 | [leslyecream/Lagom-Obsidian-Theme](https://github.com/leslyecream/Lagom-Obsidian-Theme) | ![Lagom](https://raw.githubusercontent.com/leslyecream/Lagom-Obsidian-Theme/master/IMG_20241009_134537.jpg) |
 | [lorenzopegorari/SimplyColorful](https://github.com/lorenzopegorari/SimplyColorful) | ![Simply Colorful](https://raw.githubusercontent.com/lorenzopegorari/SimplyColorful/master/preview.png) |
 | [sunhaloo/OneNice](https://github.com/sunhaloo/OneNice) | ![OneNice](https://raw.githubusercontent.com/sunhaloo/OneNice/master/OneNice.png) |
@@ -280,6 +282,7 @@
 | [mrparalloid/pomme-notes](https://github.com/mrparalloid/pomme-notes) | ![Pomme Notes](https://raw.githubusercontent.com/mrparalloid/pomme-notes/master/images/screenshot.jpg) |
 | [manuelcoca/obsidian-mono-high-contrast-theme](https://github.com/manuelcoca/obsidian-mono-high-contrast-theme) | ![Mono High Contrast](https://raw.githubusercontent.com/manuelcoca/obsidian-mono-high-contrast-theme/master/assets/thumbnail.png) |
 | [incantatem2/Obsidian-deep-submerge](https://github.com/incantatem2/Obsidian-deep-submerge) | ![deep submerge](https://raw.githubusercontent.com/incantatem2/Obsidian-deep-submerge/master/images/deep-submerge-thumbnail.jpg) |
+| [ddspog/obsidian-ribbons-theme](https://github.com/ddspog/obsidian-ribbons-theme) | ![Ribbons](https://raw.githubusercontent.com/ddspog/obsidian-ribbons-theme/master/screenshot.png) |
 | [aidanastridge/Publisher](https://github.com/aidanastridge/Publisher) | ![Publisher](https://raw.githubusercontent.com/aidanastridge/Publisher/master/src/thumbnail.png) |
 | [dubefab/obsidian-TerraFlow](https://github.com/dubefab/obsidian-TerraFlow) | ![TerraFlow](https://raw.githubusercontent.com/dubefab/obsidian-TerraFlow/master/Terraflow-cover.png) |
 | [thepharaohart/Obsidian-RetroOS98](https://github.com/thepharaohart/Obsidian-RetroOS98) | ![RetroOS 98](https://raw.githubusercontent.com/thepharaohart/Obsidian-RetroOS98/master/screen.png) |
@@ -340,6 +343,7 @@
 | [flowing-abyss/obsidian-base16-default-dark](https://github.com/flowing-abyss/obsidian-base16-default-dark) | ![Base16 Default Dark](https://raw.githubusercontent.com/flowing-abyss/obsidian-base16-default-dark/master/assets/theme.png) |
 | [yuanzhixiang/obsidian-theme-quietus](https://github.com/yuanzhixiang/obsidian-theme-quietus) | ![Quietus](https://raw.githubusercontent.com/yuanzhixiang/obsidian-theme-quietus/master/screenshot.png) |
 | [davidvkimball/obsidian-oxygen](https://github.com/davidvkimball/obsidian-oxygen) | ![Oxygen](https://raw.githubusercontent.com/davidvkimball/obsidian-oxygen/master/theme-cover.png) |
+| [ducktapekiller/Brutalist](https://github.com/ducktapekiller/Brutalist) | ![Brutalist](https://raw.githubusercontent.com/ducktapekiller/Brutalist/master/screenshot.png) |
 | [y15865708228-pixel/pensea-theme](https://github.com/y15865708228-pixel/pensea-theme) | ![Pensea](https://raw.githubusercontent.com/y15865708228-pixel/pensea-theme/master/pensea.png) |
 | [artemislin/obsidian-milk-tea-theme](https://github.com/artemislin/obsidian-milk-tea-theme) | ![Milk Tea](https://raw.githubusercontent.com/artemislin/obsidian-milk-tea-theme/master/obsidian.png) |
 | [kevinlangleyjr/obsidian-slatewave](https://github.com/kevinlangleyjr/obsidian-slatewave) | ![Slatewave](https://raw.githubusercontent.com/kevinlangleyjr/obsidian-slatewave/master/docs/preview-scaled.png) |
@@ -1008,3 +1012,6 @@
 | [visualspacedev/glass-effect-obsidian-theme](https://github.com/visualspacedev/glass-effect-obsidian-theme) | ![Glass Effect](https://raw.githubusercontent.com/visualspacedev/glass-effect-obsidian-theme/master/screenshot.png) |
 | [phones/void-ink-theme](https://github.com/phones/void-ink-theme) | ![Void Ink](https://raw.githubusercontent.com/phones/void-ink-theme/master/screenshot.png) |
 | [rushi-cheulwar/Kirei](https://github.com/rushi-cheulwar/Kirei) | ![Kirei](https://raw.githubusercontent.com/rushi-cheulwar/Kirei/master/assets/poster.webp) |
+| [br1ghtburn/prismatica](https://github.com/br1ghtburn/prismatica) | ![Prismatica](https://raw.githubusercontent.com/br1ghtburn/prismatica/master/screenshot.png) |
+| [egaojing/obsidian-markedit-github](https://github.com/egaojing/obsidian-markedit-github) | ![MarkEdit GitHub](https://raw.githubusercontent.com/egaojing/obsidian-markedit-github/master/screenshot.png) |
+| [millennium-robotics-lab/blue-obsidian](https://github.com/millennium-robotics-lab/blue-obsidian) | ![Blue Archive](https://raw.githubusercontent.com/millennium-robotics-lab/blue-obsidian/master/previews/light.png) |
