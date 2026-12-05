@@ -98,7 +98,6 @@
 | [technerium/obsidian-ukiyo](https://github.com/technerium/obsidian-ukiyo) | ![Ukiyo](https://raw.githubusercontent.com/technerium/obsidian-ukiyo/master/screenshot.png) |
 | [erykwalder/dayspring-theme](https://github.com/erykwalder/dayspring-theme) | ![Dayspring](https://raw.githubusercontent.com/erykwalder/dayspring-theme/master/screenshots/thumbnail.png) |
 | [anubisnekhet/AnuPpuccin](https://github.com/anubisnekhet/AnuPpuccin) | ![AnuPpuccin](https://raw.githubusercontent.com/anubisnekhet/AnuPpuccin/master/preview.png) |
-| [marcoluzi/obsidian-synthwave](https://github.com/marcoluzi/obsidian-synthwave) | ![SynthWave](https://raw.githubusercontent.com/marcoluzi/obsidian-synthwave/master/screenshot.jpeg) |
 | [ltctceplrm/oldsidian-purple](https://github.com/ltctceplrm/oldsidian-purple) | ![Oldsidian Purple](https://raw.githubusercontent.com/ltctceplrm/oldsidian-purple/master/cover.png) |
 | [shadowash8/obsidian-aura](https://github.com/shadowash8/obsidian-aura) | ![Aura](https://raw.githubusercontent.com/shadowash8/obsidian-aura/master/assets/showcase-preview.png) |
 | [zamsyt/obsidian-ion](https://github.com/zamsyt/obsidian-ion) | ![ion](https://raw.githubusercontent.com/zamsyt/obsidian-ion/master/thumbnail.png) |
@@ -127,6 +126,7 @@
 | [subframe7536/obsidian-theme-maple](https://github.com/subframe7536/obsidian-theme-maple) | ![Maple](https://raw.githubusercontent.com/subframe7536/obsidian-theme-maple/master/img/screenshot.png) |
 | [diegoeis/obsidianotion](https://github.com/diegoeis/obsidianotion) | ![Obsidianotion](https://raw.githubusercontent.com/diegoeis/obsidianotion/master/cover.png) |
 | [victologo/elegance-theme](https://github.com/victologo/elegance-theme) | ![Elegance](https://raw.githubusercontent.com/victologo/elegance-theme/master/assets/Miniatura%20-%20Elegance%20(tema%20para%20Obisidian).jpg) |
+| [jopp-gh/Obsidian-Dune84](https://github.com/jopp-gh/Obsidian-Dune84) | ![Dune](https://raw.githubusercontent.com/jopp-gh/Obsidian-Dune84/master/Dune-Obsidian.jpg) |
 | [fireisgood/obsidian-everforest-enchanted](https://github.com/fireisgood/obsidian-everforest-enchanted) | ![Everforest Enchanted](https://raw.githubusercontent.com/fireisgood/obsidian-everforest-enchanted/master/promo_screenshot.png) |
 | [scottkirvan/GitHubDHC](https://github.com/scottkirvan/GitHubDHC) | ![GitHubDHC](https://raw.githubusercontent.com/scottkirvan/GitHubDHC/master/imgs/thumbnail.png) |
 | [lukasbach/obsidian-proper-dark](https://github.com/lukasbach/obsidian-proper-dark) | ![Proper Dark](https://raw.githubusercontent.com/lukasbach/obsidian-proper-dark/master/thumb.png) |
@@ -956,8 +956,20 @@
 | [ashotis/TwoShadesOfGrey](https://github.com/ashotis/TwoShadesOfGrey) | ![TwoShadesOfGrey](https://raw.githubusercontent.com/ashotis/TwoShadesOfGrey/master/screenshot.png) |
 | [martynkeigher/obsidian-workbench](https://github.com/martynkeigher/obsidian-workbench) | ![Workbench](https://raw.githubusercontent.com/martynkeigher/obsidian-workbench/master/images/workbench-cover-split.png) |
 | [sundowna/obsidian-onenote-theme](https://github.com/sundowna/obsidian-onenote-theme) | ![OneNote Style](https://raw.githubusercontent.com/sundowna/obsidian-onenote-theme/master/screenshot.png) |
+| [tutivsoft-com/pure-oled-black-white](https://github.com/tutivsoft-com/pure-oled-black-white) | ![Pure OLED Black White](https://raw.githubusercontent.com/tutivsoft-com/pure-oled-black-white/master/screenshot.png) |
 | [jotafurtado/ardentia](https://github.com/jotafurtado/ardentia) | ![Ardentia](https://raw.githubusercontent.com/jotafurtado/ardentia/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-pure-oled-rainbow](https://github.com/tutivsoft-com/obsidian-theme-pure-oled-rainbow) | ![Pure OLED Rainbow](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-pure-oled-rainbow/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-soft-slate-dark](https://github.com/tutivsoft-com/obsidian-theme-soft-slate-dark) | ![Soft Slate Dark](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-soft-slate-dark/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-clear-contrast-accessible](https://github.com/tutivsoft-com/obsidian-theme-clear-contrast-accessible) | ![Clear Contrast Accessible](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-clear-contrast-accessible/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-pocket-mobile](https://github.com/tutivsoft-com/obsidian-theme-pocket-mobile) | ![Pocket Mobile](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-pocket-mobile/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-warm-paper-light](https://github.com/tutivsoft-com/obsidian-theme-warm-paper-light) | ![Warm Paper Light](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-warm-paper-light/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-e-ink-reader](https://github.com/tutivsoft-com/obsidian-theme-e-ink-reader) | ![E Ink Reader](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-e-ink-reader/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-study-outline](https://github.com/tutivsoft-com/obsidian-theme-study-outline) | ![Study Outline](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-study-outline/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-readable-typography](https://github.com/tutivsoft-com/obsidian-theme-readable-typography) | ![Readable Typography](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-readable-typography/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-report-print](https://github.com/tutivsoft-com/obsidian-theme-report-print) | ![Report Print](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-report-print/master/screenshot.png) |
+| [tutivsoft-com/obsidian-theme-color-notes](https://github.com/tutivsoft-com/obsidian-theme-color-notes) | ![Color Notes](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-color-notes/master/screenshot.png) |
 | [salanmato/obsidian-ice-block](https://github.com/salanmato/obsidian-ice-block) | ![Ice Block](https://raw.githubusercontent.com/salanmato/obsidian-ice-block/master/screenshot_01.png) |
+| [tutivsoft-com/obsidian-theme-coffee-gold](https://github.com/tutivsoft-com/obsidian-theme-coffee-gold) | ![Coffee Gold](https://raw.githubusercontent.com/tutivsoft-com/obsidian-theme-coffee-gold/master/screenshot.png) |
 | [generalentropy/obsidian-ardoise](https://github.com/generalentropy/obsidian-ardoise) | ![Ardoise](https://raw.githubusercontent.com/generalentropy/obsidian-ardoise/master/screenshot.png) |
 | [paugarcia32/wabi-obsidian](https://github.com/paugarcia32/wabi-obsidian) | ![Wabi](https://raw.githubusercontent.com/paugarcia32/wabi-obsidian/master/screenshot.png) |
 | [ineocode/cocoo-obsidian](https://github.com/ineocode/cocoo-obsidian) | ![Cocoo](https://raw.githubusercontent.com/ineocode/cocoo-obsidian/master/screenshot.png) |
@@ -1021,9 +1033,16 @@
 | [br1ghtburn/prismatica](https://github.com/br1ghtburn/prismatica) | ![Prismatica](https://raw.githubusercontent.com/br1ghtburn/prismatica/master/screenshot.png) |
 | [egaojing/obsidian-markedit-github](https://github.com/egaojing/obsidian-markedit-github) | ![MarkEdit GitHub](https://raw.githubusercontent.com/egaojing/obsidian-markedit-github/master/screenshot.png) |
 | [millennium-robotics-lab/blue-obsidian](https://github.com/millennium-robotics-lab/blue-obsidian) | ![Blue Archive](https://raw.githubusercontent.com/millennium-robotics-lab/blue-obsidian/master/previews/light.png) |
-| [the-damola/orka-obsidian-theme](https://github.com/the-damola/orka-obsidian-theme) | ![ORKA](https://raw.githubusercontent.com/the-damola/orka-obsidian-theme/master/screenshot.png) |
+| [dcolorofboom/orka-obsidian-theme](https://github.com/dcolorofboom/orka-obsidian-theme) | ![ORKA](https://raw.githubusercontent.com/dcolorofboom/orka-obsidian-theme/master/screenshot.png) |
 | [maspkds/petalo-obsidian-theme](https://github.com/maspkds/petalo-obsidian-theme) | ![Petalo](https://raw.githubusercontent.com/maspkds/petalo-obsidian-theme/master/cover.png) |
 | [dhikon/Linen](https://github.com/dhikon/Linen) | ![Linen](https://raw.githubusercontent.com/dhikon/Linen/master/images/store.webp) |
 | [spacy-cloud/spacy-obsidian](https://github.com/spacy-cloud/spacy-obsidian) | ![Spacy](https://raw.githubusercontent.com/spacy-cloud/spacy-obsidian/master/screenshot.png) |
 | [zolotarevalexandr/stillwater-obsidian-theme](https://github.com/zolotarevalexandr/stillwater-obsidian-theme) | ![Stillwater](https://raw.githubusercontent.com/zolotarevalexandr/stillwater-obsidian-theme/master/./screenshots/thumbnail.png) |
 | [cyno-benzene/stealth-dark](https://github.com/cyno-benzene/stealth-dark) | ![Stealth Dark](https://raw.githubusercontent.com/cyno-benzene/stealth-dark/master/screenshot.png) |
+| [koltensaccount/obsidian-treatise](https://github.com/koltensaccount/obsidian-treatise) | ![Treatise](https://raw.githubusercontent.com/koltensaccount/obsidian-treatise/master/assets/preview-dark.png) |
+| [koltensaccount/obsidian-mathematical-typesetting-system](https://github.com/koltensaccount/obsidian-mathematical-typesetting-system) | ![Mathematical Typesetting System](https://raw.githubusercontent.com/koltensaccount/obsidian-mathematical-typesetting-system/master/assets/preview-dark.png) |
+| [paolo-santucci/obsidian-adwaita-notes](https://github.com/paolo-santucci/obsidian-adwaita-notes) | ![Adwaita Notes](https://raw.githubusercontent.com/paolo-santucci/obsidian-adwaita-notes/master/screenshots/preview.png) |
+| [leonardobalestrin/Theme-Skyfall-Obsidian](https://github.com/leonardobalestrin/Theme-Skyfall-Obsidian) | ![Skyfall](https://raw.githubusercontent.com/leonardobalestrin/Theme-Skyfall-Obsidian/master/screenshot.png) |
+| [alibi85/blade-runner-obsidian](https://github.com/alibi85/blade-runner-obsidian) | ![Blade Runner Noir](https://raw.githubusercontent.com/alibi85/blade-runner-obsidian/master/screenshot.png) |
+| [jrayas/whitefall](https://github.com/jrayas/whitefall) | ![Whitefall](https://raw.githubusercontent.com/jrayas/whitefall/master/screenshot.png) |
+| [gooozmen/minimal-you](https://github.com/gooozmen/minimal-you) | ![Minimal You](https://raw.githubusercontent.com/gooozmen/minimal-you/master/screenshots/dark.png) |
