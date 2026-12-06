@@ -262,6 +262,7 @@
 | [svnaxis/obsidian-cupertino](https://github.com/svnaxis/obsidian-cupertino) | ![Cupertino](https://raw.githubusercontent.com/svnaxis/obsidian-cupertino/master/cupertino.png) |
 | [malcolmmielle/Emerald-Echo](https://github.com/malcolmmielle/Emerald-Echo) | ![Emerald Echo](https://raw.githubusercontent.com/malcolmmielle/Emerald-Echo/master/screenshot.png) |
 | [benjaminezequiel/playground-theme](https://github.com/benjaminezequiel/playground-theme) | ![Playground](https://raw.githubusercontent.com/benjaminezequiel/playground-theme/master/docs/screenshot01.png) |
+| [druxorey/minimal-dracula-for-obsidian](https://github.com/druxorey/minimal-dracula-for-obsidian) | ![Minimal Dracula](https://raw.githubusercontent.com/druxorey/minimal-dracula-for-obsidian/master/resources/cover.png) |
 | [inc44/OLED.Black](https://github.com/inc44/OLED.Black) | ![OLED.Black](https://raw.githubusercontent.com/inc44/OLED.Black/master/screenshot.png) |
 | [iwa/Sei](https://github.com/iwa/Sei) | ![Sei](https://raw.githubusercontent.com/iwa/Sei/master/assets/thumbnail.jpg) |
 | [babidisrc/obsidian-sunbather](https://github.com/babidisrc/obsidian-sunbather) | ![Sunbather](https://raw.githubusercontent.com/babidisrc/obsidian-sunbather/master/thumbnail.png) |
@@ -848,7 +849,6 @@
 | [bufan1024/obsidian-inkstone](https://github.com/bufan1024/obsidian-inkstone) | ![Inkstone](https://raw.githubusercontent.com/bufan1024/obsidian-inkstone/master/preview.png) |
 | [sspaeti/obsidian_fireplace](https://github.com/sspaeti/obsidian_fireplace) | ![Fireplace](https://raw.githubusercontent.com/sspaeti/obsidian_fireplace/master/dark.png) |
 | [sspaeti/obsidian_asia_neon](https://github.com/sspaeti/obsidian_asia_neon) | ![Asia Neon](https://raw.githubusercontent.com/sspaeti/obsidian_asia_neon/master/dark.png) |
-| [dlsdgj/Techwear](https://github.com/dlsdgj/Techwear) | ![Techwear](https://raw.githubusercontent.com/dlsdgj/Techwear/master/screenshot.png) |
 | [evan-guyot/obsidian-undefined](https://github.com/evan-guyot/obsidian-undefined) | ![Undefined](https://raw.githubusercontent.com/evan-guyot/obsidian-undefined/master/screenshot.png) |
 | [chillbok/obsidian-adwaita-flexoki](https://github.com/chillbok/obsidian-adwaita-flexoki) | ![Adwaita Flexoki](https://raw.githubusercontent.com/chillbok/obsidian-adwaita-flexoki/master/generated/capture-image.png) |
 | [tallvincent/monokai-pro-octagon-obsidian](https://github.com/tallvincent/monokai-pro-octagon-obsidian) | ![Monokai Pro Octagon](https://raw.githubusercontent.com/tallvincent/monokai-pro-octagon-obsidian/master/screenshots/main.png) |
@@ -1046,3 +1046,6 @@
 | [alibi85/blade-runner-obsidian](https://github.com/alibi85/blade-runner-obsidian) | ![Blade Runner Noir](https://raw.githubusercontent.com/alibi85/blade-runner-obsidian/master/screenshot.png) |
 | [jrayas/whitefall](https://github.com/jrayas/whitefall) | ![Whitefall](https://raw.githubusercontent.com/jrayas/whitefall/master/screenshot.png) |
 | [gooozmen/minimal-you](https://github.com/gooozmen/minimal-you) | ![Minimal You](https://raw.githubusercontent.com/gooozmen/minimal-you/master/screenshots/dark.png) |
+| [xklob/obsidian-klob-theme](https://github.com/xklob/obsidian-klob-theme) | ![klob standard](https://raw.githubusercontent.com/xklob/obsidian-klob-theme/master/screenshot.png) |
+| [maximizemaxwell/obsidian_homura](https://github.com/maximizemaxwell/obsidian_homura) | ![Homura](https://raw.githubusercontent.com/maximizemaxwell/obsidian_homura/master/screenshots/screenshot.png) |
+| [chennanwu/pith](https://github.com/chennanwu/pith) | ![Pith](https://raw.githubusercontent.com/chennanwu/pith/master/images/cover.png) |
