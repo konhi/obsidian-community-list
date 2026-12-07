@@ -1049,3 +1049,5 @@
 | [xklob/obsidian-klob-theme](https://github.com/xklob/obsidian-klob-theme) | ![klob standard](https://raw.githubusercontent.com/xklob/obsidian-klob-theme/master/screenshot.png) |
 | [maximizemaxwell/obsidian_homura](https://github.com/maximizemaxwell/obsidian_homura) | ![Homura](https://raw.githubusercontent.com/maximizemaxwell/obsidian_homura/master/screenshots/screenshot.png) |
 | [chennanwu/pith](https://github.com/chennanwu/pith) | ![Pith](https://raw.githubusercontent.com/chennanwu/pith/master/images/cover.png) |
+| [elmer-t/obsidian-system-6](https://github.com/elmer-t/obsidian-system-6) | ![System 6](https://raw.githubusercontent.com/elmer-t/obsidian-system-6/master/thumbnail.png) |
+| [nikitakozin/obsidian-miami-sunset](https://github.com/nikitakozin/obsidian-miami-sunset) | ![Miami Sunset (Inspired by GTA VI)](https://raw.githubusercontent.com/nikitakozin/obsidian-miami-sunset/master/screenshot.png) |
