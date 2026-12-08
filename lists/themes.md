@@ -469,6 +469,7 @@
 | [jabaho9523/DarkKnightTheme](https://github.com/jabaho9523/DarkKnightTheme) | ![Dark Knight](https://raw.githubusercontent.com/jabaho9523/DarkKnightTheme/master/screenshot.png) |
 | [sonophage/Bureau](https://github.com/sonophage/Bureau) | ![Bureau](https://raw.githubusercontent.com/sonophage/Bureau/master/screenshots/bureau-wallpaper.webp) |
 | [rgormley/obsidian-github-dark-dimmed](https://github.com/rgormley/obsidian-github-dark-dimmed) | ![GitHub Dark Dimmed](https://raw.githubusercontent.com/rgormley/obsidian-github-dark-dimmed/master/imgs/promo.png) |
+| [gabrielbacha/Obsidian-Lucy](https://github.com/gabrielbacha/Obsidian-Lucy) | ![Lucy](https://raw.githubusercontent.com/gabrielbacha/Obsidian-Lucy/master/Screenshot-1.png) |
 | [jabaho9523/AlienTheme](https://github.com/jabaho9523/AlienTheme) | ![Alien](https://raw.githubusercontent.com/jabaho9523/AlienTheme/master/screenshot.png) |
 | [matheuszarkov/slytherin](https://github.com/matheuszarkov/slytherin) | ![Slytherin](https://raw.githubusercontent.com/matheuszarkov/slytherin/master/Slytherin.png) |
 | [carnalmatrix/obsidian-mantle-zenith](https://github.com/carnalmatrix/obsidian-mantle-zenith) | ![Zenith](https://raw.githubusercontent.com/carnalmatrix/obsidian-mantle-zenith/master/screenshot.png) |
@@ -1051,3 +1052,8 @@
 | [chennanwu/pith](https://github.com/chennanwu/pith) | ![Pith](https://raw.githubusercontent.com/chennanwu/pith/master/images/cover.png) |
 | [elmer-t/obsidian-system-6](https://github.com/elmer-t/obsidian-system-6) | ![System 6](https://raw.githubusercontent.com/elmer-t/obsidian-system-6/master/thumbnail.png) |
 | [nikitakozin/obsidian-miami-sunset](https://github.com/nikitakozin/obsidian-miami-sunset) | ![Miami Sunset (Inspired by GTA VI)](https://raw.githubusercontent.com/nikitakozin/obsidian-miami-sunset/master/screenshot.png) |
+| [rainpour/obsidian-dusty-theme](https://github.com/rainpour/obsidian-dusty-theme) | ![Dusty](https://raw.githubusercontent.com/rainpour/obsidian-dusty-theme/master/screenshot.png) |
+| [keli365/keli365-paper-css](https://github.com/keli365/keli365-paper-css) | ![Keli365 Paper](https://raw.githubusercontent.com/keli365/keli365-paper-css/master/screenshot.png) |
+| [camargo9/obsidian-darkmatter](https://github.com/camargo9/obsidian-darkmatter) | ![DarkMatter](https://raw.githubusercontent.com/camargo9/obsidian-darkmatter/master/screenshot.png) |
+| [sinnerbr/Steins-choice](https://github.com/sinnerbr/Steins-choice) | ![Steins](https://raw.githubusercontent.com/sinnerbr/Steins-choice/master/banner.png) |
+| [thebreakingpanda/obsidian-kagetsu](https://github.com/thebreakingpanda/obsidian-kagetsu) | ![Kagetsu](https://raw.githubusercontent.com/thebreakingpanda/obsidian-kagetsu/master/screenshot-full.png) |
