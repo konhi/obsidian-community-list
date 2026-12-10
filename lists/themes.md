@@ -842,7 +842,6 @@
 | [jiuxianzai/obsidian-theme-octavo](https://github.com/jiuxianzai/obsidian-theme-octavo) | ![Octavo](https://raw.githubusercontent.com/jiuxianzai/obsidian-theme-octavo/master/screenshot.png) |
 | [friesentius/obsidian-kanso](https://github.com/friesentius/obsidian-kanso) | ![Kanso](https://raw.githubusercontent.com/friesentius/obsidian-kanso/master/screenshot.png) |
 | [k7aleds8/damask](https://github.com/k7aleds8/damask) | ![Damascene](https://raw.githubusercontent.com/k7aleds8/damask/master/screenshot.png) |
-| [slasto/Moonpetal](https://github.com/slasto/Moonpetal) | ![Moonpetal](https://raw.githubusercontent.com/slasto/Moonpetal/master/img/cover.webp) |
 | [kuingsmile/horo_ob_theme](https://github.com/kuingsmile/horo_ob_theme) | ![Horo](https://raw.githubusercontent.com/kuingsmile/horo_ob_theme/master/screenshot.png) |
 | [xwtaidev/obsidian-morandi-theme](https://github.com/xwtaidev/obsidian-morandi-theme) | ![Morandi](https://raw.githubusercontent.com/xwtaidev/obsidian-morandi-theme/master/screenshot.png) |
 | [tuliopc23/omnia-ex-machina](https://github.com/tuliopc23/omnia-ex-machina) | ![Omnia Ex Machina](https://raw.githubusercontent.com/tuliopc23/omnia-ex-machina/master/screenshot.png) |
@@ -901,7 +900,6 @@
 | [singhaf9270/obsidian-makan](https://github.com/singhaf9270/obsidian-makan) | ![Makan](https://raw.githubusercontent.com/singhaf9270/obsidian-makan/master/Persian%20Lavender%20Vault%20Dashboard.png) |
 | [davidhurtadoai/obsidian-office-mock](https://github.com/davidhurtadoai/obsidian-office-mock) | ![Office Mock](https://raw.githubusercontent.com/davidhurtadoai/obsidian-office-mock/master/images/email-light-preview.png) |
 | [plagiarismcheckerx/plagx-writer-obsidian](https://github.com/plagiarismcheckerx/plagx-writer-obsidian) | ![Plagx Writer](https://raw.githubusercontent.com/plagiarismcheckerx/plagx-writer-obsidian/master/screenshot.png) |
-| [agiledolphin/lamplit](https://github.com/agiledolphin/lamplit) | ![Lamplit](https://raw.githubusercontent.com/agiledolphin/lamplit/master/screenshot.png) |
 | [taotao7/obsidian-cassette-futurism](https://github.com/taotao7/obsidian-cassette-futurism) | ![Cassette Futurism](https://raw.githubusercontent.com/taotao7/obsidian-cassette-futurism/master/screenshot.png) |
 | [nickmilo/Play](https://github.com/nickmilo/Play) | ![Play](https://raw.githubusercontent.com/nickmilo/Play/master/cover.png) |
 | [nicolamoscufo/eye-safe-writer](https://github.com/nicolamoscufo/eye-safe-writer) | ![Eye Safe Writer](https://raw.githubusercontent.com/nicolamoscufo/eye-safe-writer/master/screenshot.png) |
@@ -1060,3 +1058,5 @@
 | [victorgschneider/stoa-obsidian](https://github.com/victorgschneider/stoa-obsidian) | ![Stoa](https://raw.githubusercontent.com/victorgschneider/stoa-obsidian/master/screenshot.png) |
 | [galeasandres/obsidian-github-default](https://github.com/galeasandres/obsidian-github-default) | ![GitHub Default](https://raw.githubusercontent.com/galeasandres/obsidian-github-default/master/screenshot.png) |
 | [helder-maneco/Oak-Phosphor](https://github.com/helder-maneco/Oak-Phosphor) | ![Oak Phosphor](https://raw.githubusercontent.com/helder-maneco/Oak-Phosphor/master/screenshot.png) |
+| [mrluckstar/KuangJing](https://github.com/mrluckstar/KuangJing) | ![KuangJing](https://raw.githubusercontent.com/mrluckstar/KuangJing/master/Screenshot.jpg) |
+| [rockchewer/aero-sea-obsidian](https://github.com/rockchewer/aero-sea-obsidian) | ![Aero Sea](https://raw.githubusercontent.com/rockchewer/aero-sea-obsidian/master/screenshot.png) |
