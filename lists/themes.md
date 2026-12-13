@@ -756,6 +756,7 @@
 | [verticalheretic/azulejo-brutalism-obsidian](https://github.com/verticalheretic/azulejo-brutalism-obsidian) | ![Azulejo Brutalism](https://raw.githubusercontent.com/verticalheretic/azulejo-brutalism-obsidian/master/screenshot.png) |
 | [anthonyfitzpatrick/obsidian-theme-lcars](https://github.com/anthonyfitzpatrick/obsidian-theme-lcars) | ![Starship Helm Console](https://raw.githubusercontent.com/anthonyfitzpatrick/obsidian-theme-lcars/master/screenshot.png) |
 | [borozdov-obsidian-themes/utility](https://github.com/borozdov-obsidian-themes/utility) | ![Borozdov Utility](https://raw.githubusercontent.com/borozdov-obsidian-themes/utility/master/screenshots/screenshot.png) |
+| [flyingfolder/obsidian-glassive](https://github.com/flyingfolder/obsidian-glassive) | ![Glassive](https://raw.githubusercontent.com/flyingfolder/obsidian-glassive/master/screenshots/screenshot.png) |
 | [vibecodertoolkit/obsidian-manifold](https://github.com/vibecodertoolkit/obsidian-manifold) | ![Manifold](https://raw.githubusercontent.com/vibecodertoolkit/obsidian-manifold/master/images/screenshot.png) |
 | [ahmedashraafmohamed-hash/Monolith](https://github.com/ahmedashraafmohamed-hash/Monolith) | ![Monolith](https://raw.githubusercontent.com/ahmedashraafmohamed-hash/Monolith/master/screenshots/screenshot.png) |
 | [borozdov-obsidian-themes/console](https://github.com/borozdov-obsidian-themes/console) | ![Borozdov Console](https://raw.githubusercontent.com/borozdov-obsidian-themes/console/master/screenshots/screenshot.png) |
@@ -811,7 +812,6 @@
 | [joostmbakker/obsidian-basalt](https://github.com/joostmbakker/obsidian-basalt) | ![Basalt](https://raw.githubusercontent.com/joostmbakker/obsidian-basalt/master/images/listing/00-banner.png) |
 | [na7kaaaa/japanese-autumn-obsidian-theme](https://github.com/na7kaaaa/japanese-autumn-obsidian-theme) | ![Momiji Autumn](https://raw.githubusercontent.com/na7kaaaa/japanese-autumn-obsidian-theme/master/momiji.png) |
 | [draivika/brutato](https://github.com/draivika/brutato) | ![Brutato](https://raw.githubusercontent.com/draivika/brutato/master/screenshot.png) |
-| [theluckystrike/notemods-theme-finding-aid](https://github.com/theluckystrike/notemods-theme-finding-aid) | ![Finding Aid](https://raw.githubusercontent.com/theluckystrike/notemods-theme-finding-aid/master/images/light.jpg) |
 | [theluckystrike/notemods-theme-gallery-marginalia](https://github.com/theluckystrike/notemods-theme-gallery-marginalia) | ![Gallery Marginalia](https://raw.githubusercontent.com/theluckystrike/notemods-theme-gallery-marginalia/master/images/light.jpg) |
 | [ishixi233/shittori-obsidian](https://github.com/ishixi233/shittori-obsidian) | ![Matsuba](https://raw.githubusercontent.com/ishixi233/shittori-obsidian/master/screenshot.png) |
 | [n3xtb1te/Nibble](https://github.com/n3xtb1te/Nibble) | ![Nibble](https://raw.githubusercontent.com/n3xtb1te/Nibble/master/screenshot.png) |
@@ -1070,3 +1070,11 @@
 | [alcx224/Kanagawa-Nvim-for-Obsidian](https://github.com/alcx224/Kanagawa-Nvim-for-Obsidian) | ![Kanagawa Nvim](https://raw.githubusercontent.com/alcx224/Kanagawa-Nvim-for-Obsidian/master/screenshots/screenshot.png) |
 | [erykjj/helix](https://github.com/erykjj/helix) | ![Helix](https://raw.githubusercontent.com/erykjj/helix/master/res/screenshot.png) |
 | [kmor8/KamiTheme](https://github.com/kmor8/KamiTheme) | ![Kami](https://raw.githubusercontent.com/kmor8/KamiTheme/master/screenshot.png) |
+| [guardianwisp/Wisp](https://github.com/guardianwisp/Wisp) | ![Wisp](https://raw.githubusercontent.com/guardianwisp/Wisp/master/screenshots/screenshot-dark.png) |
+| [limitdev-ai/Limitless-Obsidian-Theme](https://github.com/limitdev-ai/Limitless-Obsidian-Theme) | ![Limitless](https://raw.githubusercontent.com/limitdev-ai/Limitless-Obsidian-Theme/master/screenshot.png) |
+| [letswritetw/lets-sail](https://github.com/letswritetw/lets-sail) | ![Lets Sail](https://raw.githubusercontent.com/letswritetw/lets-sail/master/screenshot.png) |
+| [iiamchloechloe-pixel/obsidian-lotus-pond](https://github.com/iiamchloechloe-pixel/obsidian-lotus-pond) | ![Lotus Pond](https://raw.githubusercontent.com/iiamchloechloe-pixel/obsidian-lotus-pond/master/screenshot.png) |
+| [niltavi/niltavi-obsidian-theme](https://github.com/niltavi/niltavi-obsidian-theme) | ![Niltavi](https://raw.githubusercontent.com/niltavi/niltavi-obsidian-theme/master/screenshots/screenshot.png) |
+| [emanon4/obsidian-mex-theme](https://github.com/emanon4/obsidian-mex-theme) | ![Mex](https://raw.githubusercontent.com/emanon4/obsidian-mex-theme/master/screenshot.png) |
+| [baguma03/obsidian-theme-monograph](https://github.com/baguma03/obsidian-theme-monograph) | ![Monograph](https://raw.githubusercontent.com/baguma03/obsidian-theme-monograph/master/screenshot.png) |
+| [specblades/obsidian-materia-ui](https://github.com/specblades/obsidian-materia-ui) | ![Materia UI](https://raw.githubusercontent.com/specblades/obsidian-materia-ui/master/screenshots/materia-menu.png) |
