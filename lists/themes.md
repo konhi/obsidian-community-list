@@ -66,7 +66,7 @@
 | [gracejoseph1236/obsidian-emerald](https://github.com/gracejoseph1236/obsidian-emerald) | ![Emerald](https://raw.githubusercontent.com/gracejoseph1236/obsidian-emerald/master/example.png) |
 | [tomzorz/Sodalite](https://github.com/tomzorz/Sodalite) | ![Sodalite](https://raw.githubusercontent.com/tomzorz/Sodalite/master/screenshot.png) |
 | [joshkasap/Obsidian-Faded-Theme](https://github.com/joshkasap/Obsidian-Faded-Theme) | ![Faded](https://raw.githubusercontent.com/joshkasap/Obsidian-Faded-Theme/master/Faded.png) |
-| [cassidoo/cardstock](https://github.com/cassidoo/cardstock) | ![Cardstock](https://raw.githubusercontent.com/cassidoo/cardstock/master/miniscreenshot.png) |
+| [cassidoo/cardstock](https://github.com/cassidoo/cardstock) | ![Cardstock](https://raw.githubusercontent.com/cassidoo/cardstock/master/screenshot.png) |
 | [nilahn/pine_forest_berry](https://github.com/nilahn/pine_forest_berry) | ![Pine Forest Berry](https://raw.githubusercontent.com/nilahn/pine_forest_berry/master/Screenshot%20PFB%201.png) |
 | [mimishahzad/rose-pine-moon-obsidian](https://github.com/mimishahzad/rose-pine-moon-obsidian) | ![Rosé Pine Moon](https://raw.githubusercontent.com/mimishahzad/rose-pine-moon-obsidian/master/assets/template.png) |
 | [gracejoseph1236/obsidian-ruby](https://github.com/gracejoseph1236/obsidian-ruby) | ![Ruby](https://raw.githubusercontent.com/gracejoseph1236/obsidian-ruby/master/example.png) |
@@ -816,7 +816,6 @@
 | [ishixi233/shittori-obsidian](https://github.com/ishixi233/shittori-obsidian) | ![Matsuba](https://raw.githubusercontent.com/ishixi233/shittori-obsidian/master/screenshot.png) |
 | [n3xtb1te/Nibble](https://github.com/n3xtb1te/Nibble) | ![Nibble](https://raw.githubusercontent.com/n3xtb1te/Nibble/master/screenshot.png) |
 | [ybraz/lareia-theme](https://github.com/ybraz/lareia-theme) | ![Lareia](https://raw.githubusercontent.com/ybraz/lareia-theme/master/screenshot.png) |
-| [theluckystrike/notemods-theme-waypoint-atlas](https://github.com/theluckystrike/notemods-theme-waypoint-atlas) | ![Waypoint Atlas](https://raw.githubusercontent.com/theluckystrike/notemods-theme-waypoint-atlas/master/images/light.jpg) |
 | [krishnanefx/obsidian-tahoe-theme](https://github.com/krishnanefx/obsidian-tahoe-theme) | ![Tahoe](https://raw.githubusercontent.com/krishnanefx/obsidian-tahoe-theme/master/screenshot.png) |
 | [abdulkader-safi/obsidian-sil-ui-theme](https://github.com/abdulkader-safi/obsidian-sil-ui-theme) | ![SIL-UI](https://raw.githubusercontent.com/abdulkader-safi/obsidian-sil-ui-theme/master/screenshots/command-palette.png) |
 | [draivika/bloc](https://github.com/draivika/bloc) | ![Bloc](https://raw.githubusercontent.com/draivika/bloc/master/screenshot.png) |
@@ -899,6 +898,7 @@
 | [singhaf9270/obsidian-makan](https://github.com/singhaf9270/obsidian-makan) | ![Makan](https://raw.githubusercontent.com/singhaf9270/obsidian-makan/master/Persian%20Lavender%20Vault%20Dashboard.png) |
 | [davidhurtadoai/obsidian-office-mock](https://github.com/davidhurtadoai/obsidian-office-mock) | ![Office Mock](https://raw.githubusercontent.com/davidhurtadoai/obsidian-office-mock/master/images/email-light-preview.png) |
 | [plagiarismcheckerx/plagx-writer-obsidian](https://github.com/plagiarismcheckerx/plagx-writer-obsidian) | ![Plagx Writer](https://raw.githubusercontent.com/plagiarismcheckerx/plagx-writer-obsidian/master/screenshot.png) |
+| [agiledolphin/lamplit](https://github.com/agiledolphin/lamplit) | ![Lamplit](https://raw.githubusercontent.com/agiledolphin/lamplit/master/screenshot.png) |
 | [taotao7/obsidian-cassette-futurism](https://github.com/taotao7/obsidian-cassette-futurism) | ![Cassette Futurism](https://raw.githubusercontent.com/taotao7/obsidian-cassette-futurism/master/screenshot.png) |
 | [nickmilo/Play](https://github.com/nickmilo/Play) | ![Play](https://raw.githubusercontent.com/nickmilo/Play/master/cover.png) |
 | [nicolamoscufo/eye-safe-writer](https://github.com/nicolamoscufo/eye-safe-writer) | ![Eye Safe Writer](https://raw.githubusercontent.com/nicolamoscufo/eye-safe-writer/master/screenshot.png) |
@@ -1069,7 +1069,6 @@
 | [switchblade34/Oxford-Brookes-Racing-Autonomous-Obsidian-Theme](https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-Obsidian-Theme) | ![OBRA](https://raw.githubusercontent.com/switchblade34/Oxford-Brookes-Racing-Autonomous-Obsidian-Theme/master/screenshot.png) |
 | [alcx224/Kanagawa-Nvim-for-Obsidian](https://github.com/alcx224/Kanagawa-Nvim-for-Obsidian) | ![Kanagawa Nvim](https://raw.githubusercontent.com/alcx224/Kanagawa-Nvim-for-Obsidian/master/screenshots/screenshot.png) |
 | [erykjj/helix](https://github.com/erykjj/helix) | ![Helix](https://raw.githubusercontent.com/erykjj/helix/master/res/screenshot.png) |
-| [kmor8/KamiTheme](https://github.com/kmor8/KamiTheme) | ![Kami](https://raw.githubusercontent.com/kmor8/KamiTheme/master/screenshot.png) |
 | [guardianwisp/Wisp](https://github.com/guardianwisp/Wisp) | ![Wisp](https://raw.githubusercontent.com/guardianwisp/Wisp/master/screenshots/screenshot-dark.png) |
 | [limitdev-ai/Limitless-Obsidian-Theme](https://github.com/limitdev-ai/Limitless-Obsidian-Theme) | ![Limitless](https://raw.githubusercontent.com/limitdev-ai/Limitless-Obsidian-Theme/master/screenshot.png) |
 | [letswritetw/lets-sail](https://github.com/letswritetw/lets-sail) | ![Lets Sail](https://raw.githubusercontent.com/letswritetw/lets-sail/master/screenshot.png) |
@@ -1078,3 +1077,10 @@
 | [emanon4/obsidian-mex-theme](https://github.com/emanon4/obsidian-mex-theme) | ![Mex](https://raw.githubusercontent.com/emanon4/obsidian-mex-theme/master/screenshot.png) |
 | [baguma03/obsidian-theme-monograph](https://github.com/baguma03/obsidian-theme-monograph) | ![Monograph](https://raw.githubusercontent.com/baguma03/obsidian-theme-monograph/master/screenshot.png) |
 | [specblades/obsidian-materia-ui](https://github.com/specblades/obsidian-materia-ui) | ![Materia UI](https://raw.githubusercontent.com/specblades/obsidian-materia-ui/master/screenshots/materia-menu.png) |
+| [josetheodoro/dissertation](https://github.com/josetheodoro/dissertation) | ![Dissertation](https://raw.githubusercontent.com/josetheodoro/dissertation/master/screenshot.png) |
+| [bengutteridge1/obsidian-gilt](https://github.com/bengutteridge1/obsidian-gilt) | ![Gilt](https://raw.githubusercontent.com/bengutteridge1/obsidian-gilt/master/screenshot.png) |
+| [s-varenia/obsidian-theme-github-soft-dark](https://github.com/s-varenia/obsidian-theme-github-soft-dark) | ![GitHub Soft Dark](https://raw.githubusercontent.com/s-varenia/obsidian-theme-github-soft-dark/master/screenshot.png) |
+| [michalspirko/cyberrust-obsidian-theme](https://github.com/michalspirko/cyberrust-obsidian-theme) | ![CyberRust](https://raw.githubusercontent.com/michalspirko/cyberrust-obsidian-theme/master/./cyberrust-preview.png) |
+| [digitalsorceress/obsidian-DigitVaultLoot-PLSERU](https://github.com/digitalsorceress/obsidian-DigitVaultLoot-PLSERU) | ![DigitVaultLoot-PLSERU](https://raw.githubusercontent.com/digitalsorceress/obsidian-DigitVaultLoot-PLSERU/master/screenshot.png) |
+| [digitalsorceress/obsidian-DigitVaultLoot-PLERUC](https://github.com/digitalsorceress/obsidian-DigitVaultLoot-PLERUC) | ![DigitVaultLoot-PLERUC](https://raw.githubusercontent.com/digitalsorceress/obsidian-DigitVaultLoot-PLERUC/master/screenshot.png) |
+| [kaveeshagimw/hogwarts-library-inspired-obsidian-theme](https://github.com/kaveeshagimw/hogwarts-library-inspired-obsidian-theme) | ![Hogwarts Library](https://raw.githubusercontent.com/kaveeshagimw/hogwarts-library-inspired-obsidian-theme/master/images/screenshot.png) |
