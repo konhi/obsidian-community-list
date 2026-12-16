@@ -1096,3 +1096,6 @@
 | [davideriboli/Obsidian-Carta-Calda](https://github.com/davideriboli/Obsidian-Carta-Calda) | ![Carta Calda](https://raw.githubusercontent.com/davideriboli/Obsidian-Carta-Calda/master/screenshot.png) |
 | [apoapsis138/obsidian-armarius-theme](https://github.com/apoapsis138/obsidian-armarius-theme) | ![Armarius](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/master/screenshot.png) |
 | [digitalsorceress/obsidian-DigitVaultLoot-HLERUC](https://github.com/digitalsorceress/obsidian-DigitVaultLoot-HLERUC) | ![DigitVaultLoot-HLERUC](https://raw.githubusercontent.com/digitalsorceress/obsidian-DigitVaultLoot-HLERUC/master/screenshot.png) |
+| [liuziddd/obsidian-linendarker](https://github.com/liuziddd/obsidian-linendarker) | ![LinenDarker](https://raw.githubusercontent.com/liuziddd/obsidian-linendarker/master/screenshot.png) |
+| [liuziddd/obsidian-factorybetter](https://github.com/liuziddd/obsidian-factorybetter) | ![FactoryBetter](https://raw.githubusercontent.com/liuziddd/obsidian-factorybetter/master/screenshot.png) |
+| [idealyx/Obsidian-VantaBlack-Theme](https://github.com/idealyx/Obsidian-VantaBlack-Theme) | ![Vanta Black](https://raw.githubusercontent.com/idealyx/Obsidian-VantaBlack-Theme/master/screenshot.png) |
