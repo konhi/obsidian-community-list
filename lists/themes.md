@@ -1063,7 +1063,6 @@
 | [mrluckstar/KuangJing](https://github.com/mrluckstar/KuangJing) | ![KuangJing](https://raw.githubusercontent.com/mrluckstar/KuangJing/master/Screenshot.jpg) |
 | [rockchewer/aero-sea-obsidian](https://github.com/rockchewer/aero-sea-obsidian) | ![Aero Sea](https://raw.githubusercontent.com/rockchewer/aero-sea-obsidian/master/screenshot.png) |
 | [ldakhoa/obsidian-craft-style](https://github.com/ldakhoa/obsidian-craft-style) | ![Craft Style](https://raw.githubusercontent.com/ldakhoa/obsidian-craft-style/master/screenshot.png) |
-| [hazenix/obsidian-paperlive-theme](https://github.com/hazenix/obsidian-paperlive-theme) | ![Paperlive](https://raw.githubusercontent.com/hazenix/obsidian-paperlive-theme/master/screenshot.png) |
 | [hiroyaiizuka/obsidian-theme-aoyaki](https://github.com/hiroyaiizuka/obsidian-theme-aoyaki) | ![Aoyaki](https://raw.githubusercontent.com/hiroyaiizuka/obsidian-theme-aoyaki/master/screenshots/screenshot.png) |
 | [hiroyaiizuka/obsidian-theme-yozakura](https://github.com/hiroyaiizuka/obsidian-theme-yozakura) | ![Yozakura](https://raw.githubusercontent.com/hiroyaiizuka/obsidian-theme-yozakura/master/screenshots/screenshot.png) |
 | [negxkuniklo/kuniklo-truo](https://github.com/negxkuniklo/kuniklo-truo) | ![Kuniklo-Truo](https://raw.githubusercontent.com/negxkuniklo/kuniklo-truo/master/screenshot.png) |
@@ -1099,3 +1098,5 @@
 | [liuziddd/obsidian-linendarker](https://github.com/liuziddd/obsidian-linendarker) | ![LinenDarker](https://raw.githubusercontent.com/liuziddd/obsidian-linendarker/master/screenshot.png) |
 | [liuziddd/obsidian-factorybetter](https://github.com/liuziddd/obsidian-factorybetter) | ![FactoryBetter](https://raw.githubusercontent.com/liuziddd/obsidian-factorybetter/master/screenshot.png) |
 | [idealyx/Obsidian-VantaBlack-Theme](https://github.com/idealyx/Obsidian-VantaBlack-Theme) | ![Vanta Black](https://raw.githubusercontent.com/idealyx/Obsidian-VantaBlack-Theme/master/screenshot.png) |
+| [davideriboli/Obsidian-Stormy-Weather](https://github.com/davideriboli/Obsidian-Stormy-Weather) | ![Stormy Weather](https://raw.githubusercontent.com/davideriboli/Obsidian-Stormy-Weather/master/screenshot.png) |
+| [stevanfreeborn/obsidian-lavender-dimmed](https://github.com/stevanfreeborn/obsidian-lavender-dimmed) | ![Lavender Dimmed](https://raw.githubusercontent.com/stevanfreeborn/obsidian-lavender-dimmed/master/screenshots/preview.png) |
