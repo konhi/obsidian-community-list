@@ -1100,3 +1100,9 @@
 | [idealyx/Obsidian-VantaBlack-Theme](https://github.com/idealyx/Obsidian-VantaBlack-Theme) | ![Vanta Black](https://raw.githubusercontent.com/idealyx/Obsidian-VantaBlack-Theme/master/screenshot.png) |
 | [davideriboli/Obsidian-Stormy-Weather](https://github.com/davideriboli/Obsidian-Stormy-Weather) | ![Stormy Weather](https://raw.githubusercontent.com/davideriboli/Obsidian-Stormy-Weather/master/screenshot.png) |
 | [stevanfreeborn/obsidian-lavender-dimmed](https://github.com/stevanfreeborn/obsidian-lavender-dimmed) | ![Lavender Dimmed](https://raw.githubusercontent.com/stevanfreeborn/obsidian-lavender-dimmed/master/screenshots/preview.png) |
+| [changjonglee96/eduba-note-Obsidian-Theme](https://github.com/changjonglee96/eduba-note-Obsidian-Theme) | ![Eduba Note](https://raw.githubusercontent.com/changjonglee96/eduba-note-Obsidian-Theme/master/screenshot.png) |
+| [keqing996/ob-theme-veil](https://github.com/keqing996/ob-theme-veil) | ![Veil](https://raw.githubusercontent.com/keqing996/ob-theme-veil/master/./screenshots/screenshot.png) |
+| [ryukabe/Moonlit](https://github.com/ryukabe/Moonlit) | ![Moonlit](https://raw.githubusercontent.com/ryukabe/Moonlit/master/screenshot.png) |
+| [rockchewer/aero-landscape-obsidian](https://github.com/rockchewer/aero-landscape-obsidian) | ![Aero Landscape](https://raw.githubusercontent.com/rockchewer/aero-landscape-obsidian/master/screenshot.png) |
+| [alexxhchen-nu/pelagic-glass](https://github.com/alexxhchen-nu/pelagic-glass) | ![Pelagic Glass](https://raw.githubusercontent.com/alexxhchen-nu/pelagic-glass/master/screenshot.png) |
+| [loltim/paperback](https://github.com/loltim/paperback) | ![Paperback](https://raw.githubusercontent.com/loltim/paperback/master/images/natural-white.png) |
