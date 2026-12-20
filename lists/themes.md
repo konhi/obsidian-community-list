@@ -1112,3 +1112,9 @@
 | [saimehsan/hacker-blue-obsidian](https://github.com/saimehsan/hacker-blue-obsidian) | ![Hacker Blue](https://raw.githubusercontent.com/saimehsan/hacker-blue-obsidian/master/screenshot.png) |
 | [ghostblade141/eva](https://github.com/ghostblade141/eva) | ![eva](https://raw.githubusercontent.com/ghostblade141/eva/master/screenshot.png) |
 | [uvmplus/belle-ink](https://github.com/uvmplus/belle-ink) | ![Belle Ink](https://raw.githubusercontent.com/uvmplus/belle-ink/master/screenshot.png) |
+| [shivbcw/cotton-and-petals](https://github.com/shivbcw/cotton-and-petals) | ![Cotton and Petals](https://raw.githubusercontent.com/shivbcw/cotton-and-petals/master/screenshots/preview.png) |
+| [norason666/dolce-obsidian](https://github.com/norason666/dolce-obsidian) | ![Dolce](https://raw.githubusercontent.com/norason666/dolce-obsidian/master/screenshots/journal-light.png) |
+| [nishanthavva/obsidian-signal9](https://github.com/nishanthavva/obsidian-signal9) | ![Signal9](https://raw.githubusercontent.com/nishanthavva/obsidian-signal9/master/screenshot.png) |
+| [dnarts/dnarts-theme](https://github.com/dnarts/dnarts-theme) | ![Dnarts](https://raw.githubusercontent.com/dnarts/dnarts-theme/master/screenshot.png) |
+| [desheelabs/desheelabs-aurora-theme](https://github.com/desheelabs/desheelabs-aurora-theme) | ![DesheeLabs Aurora](https://raw.githubusercontent.com/desheelabs/desheelabs-aurora-theme/master/screenshot.png) |
+| [rwendell/obsidian-kissa](https://github.com/rwendell/obsidian-kissa) | ![Kissa](https://raw.githubusercontent.com/rwendell/obsidian-kissa/master/screenshots/screenshot.png) |
