@@ -944,7 +944,6 @@
 | [blursedperf/obsidian-theme-doomesque](https://github.com/blursedperf/obsidian-theme-doomesque) | ![DoomEsque](https://raw.githubusercontent.com/blursedperf/obsidian-theme-doomesque/master/screenshot.png) |
 | [urfv/earthsong-obsidian-theme](https://github.com/urfv/earthsong-obsidian-theme) | ![Earthsong](https://raw.githubusercontent.com/urfv/earthsong-obsidian-theme/master/screenshot.png) |
 | [paulvschaik/obsidian-polar](https://github.com/paulvschaik/obsidian-polar) | ![Polar](https://raw.githubusercontent.com/paulvschaik/obsidian-polar/master/screenshot.png) |
-| [notnotnescap/NeoPpuccin](https://github.com/notnotnescap/NeoPpuccin) | ![NeoPpuccin](https://raw.githubusercontent.com/notnotnescap/NeoPpuccin/master/assets/gh-preview.webp) |
 | [leolloydc/obsidian-imperium-theme](https://github.com/leolloydc/obsidian-imperium-theme) | ![Imperium](https://raw.githubusercontent.com/leolloydc/obsidian-imperium-theme/master/screenshot.png) |
 | [leon4z/obsidian-lark-theme](https://github.com/leon4z/obsidian-lark-theme) | ![Lark](https://raw.githubusercontent.com/leon4z/obsidian-lark-theme/master/screenshot.png) |
 | [nunomotaricardo/obsidian-optimal-theme](https://github.com/nunomotaricardo/obsidian-optimal-theme) | ![Optimal](https://raw.githubusercontent.com/nunomotaricardo/obsidian-optimal-theme/master/screenshot.png) |
@@ -1110,6 +1109,7 @@
 | [agrippa1027/obsidian-hubbamax](https://github.com/agrippa1027/obsidian-hubbamax) | ![Hubbamax](https://raw.githubusercontent.com/agrippa1027/obsidian-hubbamax/master/screenshot.png) |
 | [usser33/Vortex-Void](https://github.com/usser33/Vortex-Void) | ![Vortex Void](https://raw.githubusercontent.com/usser33/Vortex-Void/master/Screenshots/VORT.png) |
 | [saimehsan/hacker-blue-obsidian](https://github.com/saimehsan/hacker-blue-obsidian) | ![Hacker Blue](https://raw.githubusercontent.com/saimehsan/hacker-blue-obsidian/master/screenshot.png) |
+| [panny-absurdit45/PannyAbsurdTheme](https://github.com/panny-absurdit45/PannyAbsurdTheme) | ![PannyAbsurdTheme](https://raw.githubusercontent.com/panny-absurdit45/PannyAbsurdTheme/master/docs/screenshots/cover.png) |
 | [ghostblade141/eva](https://github.com/ghostblade141/eva) | ![eva](https://raw.githubusercontent.com/ghostblade141/eva/master/screenshot.png) |
 | [uvmplus/belle-ink](https://github.com/uvmplus/belle-ink) | ![Belle Ink](https://raw.githubusercontent.com/uvmplus/belle-ink/master/screenshot.png) |
 | [shivbcw/cotton-and-petals](https://github.com/shivbcw/cotton-and-petals) | ![Cotton and Petals](https://raw.githubusercontent.com/shivbcw/cotton-and-petals/master/screenshots/preview.png) |
@@ -1118,3 +1118,5 @@
 | [dnarts/dnarts-theme](https://github.com/dnarts/dnarts-theme) | ![Dnarts](https://raw.githubusercontent.com/dnarts/dnarts-theme/master/screenshot.png) |
 | [desheelabs/desheelabs-aurora-theme](https://github.com/desheelabs/desheelabs-aurora-theme) | ![DesheeLabs Aurora](https://raw.githubusercontent.com/desheelabs/desheelabs-aurora-theme/master/screenshot.png) |
 | [rwendell/obsidian-kissa](https://github.com/rwendell/obsidian-kissa) | ![Kissa](https://raw.githubusercontent.com/rwendell/obsidian-kissa/master/screenshots/screenshot.png) |
+| [knurl-theme/obsidian](https://github.com/knurl-theme/obsidian) | ![Knurl](https://raw.githubusercontent.com/knurl-theme/obsidian/master/screenshot.png) |
+| [artsbymat/obsidian-glint-theme](https://github.com/artsbymat/obsidian-glint-theme) | ![Glint](https://raw.githubusercontent.com/artsbymat/obsidian-glint-theme/master/screenshots/light-dark-theme.jpg) |
