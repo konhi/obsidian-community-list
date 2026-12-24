@@ -301,6 +301,7 @@
 | [spekulucius/obsidian-marathon](https://github.com/spekulucius/obsidian-marathon) | ![Marathon](https://raw.githubusercontent.com/spekulucius/obsidian-marathon/master/preview.png) |
 | [omarrashad/obsidian-vesper](https://github.com/omarrashad/obsidian-vesper) | ![Vesper](https://raw.githubusercontent.com/omarrashad/obsidian-vesper/master/assets/cover.png) |
 | [isax785/Terminal2K](https://github.com/isax785/Terminal2K) | ![Terminal2K](https://raw.githubusercontent.com/isax785/Terminal2K/master/img/screenshot.png) |
+| [omkar-4/Modern-GenZ-Vibedose](https://github.com/omkar-4/Modern-GenZ-Vibedose) | ![Modern GenZ Vibedose](https://raw.githubusercontent.com/omkar-4/Modern-GenZ-Vibedose/master/screenshot.png) |
 | [bellebasso/Minimalists-Paradise](https://github.com/bellebasso/Minimalists-Paradise) | ![Minimalists Paradise](https://raw.githubusercontent.com/bellebasso/Minimalists-Paradise/master/screenshot.png) |
 | [incantatem2/Obsidian-dashboard](https://github.com/incantatem2/Obsidian-dashboard) | ![dashboard](https://raw.githubusercontent.com/incantatem2/Obsidian-dashboard/master/images/thumbnail.jpg) |
 | [anotherlusitano/SpectrumPlus](https://github.com/anotherlusitano/SpectrumPlus) | ![SpectrumPlus](https://raw.githubusercontent.com/anotherlusitano/SpectrumPlus/master/SpectrumPlusStorePreview.png) |
@@ -383,6 +384,7 @@
 | [gthelding/obsidian-citrus-neo](https://github.com/gthelding/obsidian-citrus-neo) | ![Citrus Neo](https://raw.githubusercontent.com/gthelding/obsidian-citrus-neo/master/screenshot.png) |
 | [meimakes/obsidian-retro-terminal-theme](https://github.com/meimakes/obsidian-retro-terminal-theme) | ![Retro Terminal](https://raw.githubusercontent.com/meimakes/obsidian-retro-terminal-theme/master/screenshot.png) |
 | [lukokaravan-cloud/karadigm](https://github.com/lukokaravan-cloud/karadigm) | ![Karadigm](https://raw.githubusercontent.com/lukokaravan-cloud/karadigm/master/screenshot.png) |
+| [nxxxsooo/obsidian-cyberpunk-theme](https://github.com/nxxxsooo/obsidian-cyberpunk-theme) | ![Cyberpunk](https://raw.githubusercontent.com/nxxxsooo/obsidian-cyberpunk-theme/master/screenshot.png) |
 | [lemon695/obsidian-theme-ouroboros](https://github.com/lemon695/obsidian-theme-ouroboros) | ![Ouroboros](https://raw.githubusercontent.com/lemon695/obsidian-theme-ouroboros/master/screenshot.png) |
 | [adnan0-im/Cinderpaper](https://github.com/adnan0-im/Cinderpaper) | ![Cinderpaper](https://raw.githubusercontent.com/adnan0-im/Cinderpaper/master/screenshot.png) |
 | [zojer-studio/prose-obsidian](https://github.com/zojer-studio/prose-obsidian) | ![Prose](https://raw.githubusercontent.com/zojer-studio/prose-obsidian/master/screenshot.png) |
@@ -419,6 +421,7 @@
 | [baileylu121/obsidian-compline](https://github.com/baileylu121/obsidian-compline) | ![Compline](https://raw.githubusercontent.com/baileylu121/obsidian-compline/master/screenshot.png) |
 | [adamkdean/standard-plus-obsidian-theme](https://github.com/adamkdean/standard-plus-obsidian-theme) | ![Standard Plus](https://raw.githubusercontent.com/adamkdean/standard-plus-obsidian-theme/master/preview.png) |
 | [willn-dev/Phosphor-Mono](https://github.com/willn-dev/Phosphor-Mono) | ![Phosphor-Mono](https://raw.githubusercontent.com/willn-dev/Phosphor-Mono/master/phosphor-mono-example.png) |
+| [nxxxsooo/obsidian-opencode-theme](https://github.com/nxxxsooo/obsidian-opencode-theme) | ![OpenCode](https://raw.githubusercontent.com/nxxxsooo/obsidian-opencode-theme/master/screenshot.png) |
 | [aterrylu/obsidian-pitch-black](https://github.com/aterrylu/obsidian-pitch-black) | ![Pitch Black](https://raw.githubusercontent.com/aterrylu/obsidian-pitch-black/master/screenshot.png) |
 | [incantatem2/Obsidian-jolly-holly](https://github.com/incantatem2/Obsidian-jolly-holly) | ![Jolly Holly](https://raw.githubusercontent.com/incantatem2/Obsidian-jolly-holly/master/images/thumbnail-holly.jpg) |
 | [davszp/obsidian-rationale](https://github.com/davszp/obsidian-rationale) | ![Rationale](https://raw.githubusercontent.com/davszp/obsidian-rationale/master/assets/rationale-light-thumb.png) |
@@ -1146,3 +1149,13 @@
 | [godviolance/obsidian-lycoris](https://github.com/godviolance/obsidian-lycoris) | ![Lycoris](https://raw.githubusercontent.com/godviolance/obsidian-lycoris/master/screenshot.png) |
 | [moonbloom-theme/obsidian](https://github.com/moonbloom-theme/obsidian) | ![Moonbloom](https://raw.githubusercontent.com/moonbloom-theme/obsidian/master/assets/screenshot-hq.png) |
 | [nott-theme/obsidian](https://github.com/nott-theme/obsidian) | ![NOTT](https://raw.githubusercontent.com/nott-theme/obsidian/master/screenshot.png) |
+| [nikowren/obsidian-rainbow-theme](https://github.com/nikowren/obsidian-rainbow-theme) | ![Rainbow](https://raw.githubusercontent.com/nikowren/obsidian-rainbow-theme/master/screenshot.png) |
+| [kaveeshagimw/deep-space-observatory-obsidian-theme](https://github.com/kaveeshagimw/deep-space-observatory-obsidian-theme) | ![Deep Space Observatory](https://raw.githubusercontent.com/kaveeshagimw/deep-space-observatory-obsidian-theme/master/images/screenshot.png) |
+| [kaveeshagimw/forest-after-dark-obsidian-theme](https://github.com/kaveeshagimw/forest-after-dark-obsidian-theme) | ![Forest After Dark](https://raw.githubusercontent.com/kaveeshagimw/forest-after-dark-obsidian-theme/master/images/screenshot.png) |
+| [kaveeshagimw/blueprint-obsidian-theme](https://github.com/kaveeshagimw/blueprint-obsidian-theme) | ![Blueprint](https://raw.githubusercontent.com/kaveeshagimw/blueprint-obsidian-theme/master/images/screenshot.png) |
+| [kaveeshagimw/glitch-laboratory-obsidian-theme](https://github.com/kaveeshagimw/glitch-laboratory-obsidian-theme) | ![Glitch Laboratory](https://raw.githubusercontent.com/kaveeshagimw/glitch-laboratory-obsidian-theme/master/images/screenshot.png) |
+| [kaveeshagimw/midnight-library-obsidian-theme](https://github.com/kaveeshagimw/midnight-library-obsidian-theme) | ![Midnight Library](https://raw.githubusercontent.com/kaveeshagimw/midnight-library-obsidian-theme/master/images/screenshot.png) |
+| [glowyghost/obsidian-cedar-ember](https://github.com/glowyghost/obsidian-cedar-ember) | ![Cedar Ember](https://raw.githubusercontent.com/glowyghost/obsidian-cedar-ember/master/screenshots/screenshot.png) |
+| [junaidanjum/obsidian-notes-inspired](https://github.com/junaidanjum/obsidian-notes-inspired) | ![Notes Inspired](https://raw.githubusercontent.com/junaidanjum/obsidian-notes-inspired/master/screenshot.png) |
+| [proseandpigment-app/pigment-obsidian](https://github.com/proseandpigment-app/pigment-obsidian) | ![Pigment](https://raw.githubusercontent.com/proseandpigment-app/pigment-obsidian/master/screenshot.png) |
+| [kirilllordovskij/obsidian-prts-os-arknights](https://github.com/kirilllordovskij/obsidian-prts-os-arknights) | ![PRTS OS (Arknights)](https://raw.githubusercontent.com/kirilllordovskij/obsidian-prts-os-arknights/master/screenshot.png) |
