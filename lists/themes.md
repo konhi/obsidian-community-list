@@ -820,7 +820,6 @@
 | [joostmbakker/obsidian-basalt](https://github.com/joostmbakker/obsidian-basalt) | ![Basalt](https://raw.githubusercontent.com/joostmbakker/obsidian-basalt/master/images/listing/00-banner.png) |
 | [na7kaaaa/japanese-autumn-obsidian-theme](https://github.com/na7kaaaa/japanese-autumn-obsidian-theme) | ![Momiji Autumn](https://raw.githubusercontent.com/na7kaaaa/japanese-autumn-obsidian-theme/master/momiji.png) |
 | [draivika/brutato](https://github.com/draivika/brutato) | ![Brutato](https://raw.githubusercontent.com/draivika/brutato/master/screenshot.png) |
-| [theluckystrike/notemods-theme-gallery-marginalia](https://github.com/theluckystrike/notemods-theme-gallery-marginalia) | ![Gallery Marginalia](https://raw.githubusercontent.com/theluckystrike/notemods-theme-gallery-marginalia/master/images/light.jpg) |
 | [takjakim/obsidian-seojae](https://github.com/takjakim/obsidian-seojae) | ![Seojae](https://raw.githubusercontent.com/takjakim/obsidian-seojae/master/screenshots/light.png) |
 | [ishixi233/shittori-obsidian](https://github.com/ishixi233/shittori-obsidian) | ![Matsuba](https://raw.githubusercontent.com/ishixi233/shittori-obsidian/master/screenshot.png) |
 | [n3xtb1te/Nibble](https://github.com/n3xtb1te/Nibble) | ![Nibble](https://raw.githubusercontent.com/n3xtb1te/Nibble/master/screenshot.png) |
@@ -1179,3 +1178,16 @@
 | [white-wolf-dv/Night-City-Edgerunners](https://github.com/white-wolf-dv/Night-City-Edgerunners) | ![Night City Edgerunners](https://raw.githubusercontent.com/white-wolf-dv/Night-City-Edgerunners/master/screenshot.png) |
 | [keylimevi/obsidian-atreides-theme](https://github.com/keylimevi/obsidian-atreides-theme) | ![Atreides](https://raw.githubusercontent.com/keylimevi/obsidian-atreides-theme/master/screenshot.png) |
 | [mythanar/obsidian-bruma](https://github.com/mythanar/obsidian-bruma) | ![Bruma](https://raw.githubusercontent.com/mythanar/obsidian-bruma/master/screenshot.png) |
+| [mistadikay/vignette-theme](https://github.com/mistadikay/vignette-theme) | ![Vignette](https://raw.githubusercontent.com/mistadikay/vignette-theme/master/screenshot.png) |
+| [samuelzhaoy/obsidian-paper-street](https://github.com/samuelzhaoy/obsidian-paper-street) | ![Paper Street](https://raw.githubusercontent.com/samuelzhaoy/obsidian-paper-street/master/screenshot.png) |
+| [iiamchloechloe-pixel/obsidian-prussian-ivory](https://github.com/iiamchloechloe-pixel/obsidian-prussian-ivory) | ![Prussian Ivory](https://raw.githubusercontent.com/iiamchloechloe-pixel/obsidian-prussian-ivory/master/screenshot.png) |
+| [hardik-sankhla/obsidian-kasturi](https://github.com/hardik-sankhla/obsidian-kasturi) | ![Kasturi](https://raw.githubusercontent.com/hardik-sankhla/obsidian-kasturi/master/screenshot.png) |
+| [hamza-mint/neopress-obsidian-theme](https://github.com/hamza-mint/neopress-obsidian-theme) | ![NeoPress](https://raw.githubusercontent.com/hamza-mint/neopress-obsidian-theme/master/screenshot.png) |
+| [its-bhupi/shyam-theme](https://github.com/its-bhupi/shyam-theme) | ![Shyam](https://raw.githubusercontent.com/its-bhupi/shyam-theme/master/screenshot.png) |
+| [fzizzle/phiolet-obsidian](https://github.com/fzizzle/phiolet-obsidian) | ![Phiolet](https://raw.githubusercontent.com/fzizzle/phiolet-obsidian/master/screenshot.png) |
+| [hexrelic/obsidian-wildstyle](https://github.com/hexrelic/obsidian-wildstyle) | ![Wildstyle](https://raw.githubusercontent.com/hexrelic/obsidian-wildstyle/master/screenshot.png) |
+| [maxchoi528/paper-and-ink-theme](https://github.com/maxchoi528/paper-and-ink-theme) | ![Paper and Ink](https://raw.githubusercontent.com/maxchoi528/paper-and-ink-theme/master/screenshot.png) |
+| [maxchoi528/vernier-theme](https://github.com/maxchoi528/vernier-theme) | ![Vernier](https://raw.githubusercontent.com/maxchoi528/vernier-theme/master/screenshot.png) |
+| [maxchoi528/datum-theme](https://github.com/maxchoi528/datum-theme) | ![Datum](https://raw.githubusercontent.com/maxchoi528/datum-theme/master/screenshot.png) |
+| [maxchoi528/halide-theme](https://github.com/maxchoi528/halide-theme) | ![Halide](https://raw.githubusercontent.com/maxchoi528/halide-theme/master/screenshot.png) |
+| [tsukisic/obsidian-xuan](https://github.com/tsukisic/obsidian-xuan) | ![Xuan](https://raw.githubusercontent.com/tsukisic/obsidian-xuan/master/screenshot.png) |
