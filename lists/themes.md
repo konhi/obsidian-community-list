@@ -42,7 +42,6 @@
 | [chad-bennett/al-dente-obsidian-theme](https://github.com/chad-bennett/al-dente-obsidian-theme) | ![Al Dente](https://raw.githubusercontent.com/chad-bennett/al-dente-obsidian-theme/master/aldente-screenshot.png) |
 | [santiyounger/Wasp-Obsidian-Theme](https://github.com/santiyounger/Wasp-Obsidian-Theme) | ![Wasp](https://raw.githubusercontent.com/santiyounger/Wasp-Obsidian-Theme/master/img/wasp-dark.png) |
 | [lukauskas/obsidian-highlighter-theme](https://github.com/lukauskas/obsidian-highlighter-theme) | ![Higlighter](https://raw.githubusercontent.com/lukauskas/obsidian-highlighter-theme/master/screenshot.png) |
-| [slrvb/Obsidian--ITS-Theme](https://github.com/slrvb/Obsidian--ITS-Theme) | ![ITS Theme](https://raw.githubusercontent.com/slrvb/Obsidian--ITS-Theme/master/ITS.png) |
 | [hipstersmoothie/hipstersmoothie-obsidian-theme](https://github.com/hipstersmoothie/hipstersmoothie-obsidian-theme) | ![Hipstersmoothie](https://raw.githubusercontent.com/hipstersmoothie/hipstersmoothie-obsidian-theme/master/hipstersmoothie-obsidian-theme.png) |
 | [auroral-ui/aurora-obsidian-md](https://github.com/auroral-ui/aurora-obsidian-md) | ![Aurora](https://raw.githubusercontent.com/auroral-ui/aurora-obsidian-md/master/screenshots/screenshot-1.png) |
 | [izumin5210/obsidian-iceberg](https://github.com/izumin5210/obsidian-iceberg) | ![Iceberg](https://raw.githubusercontent.com/izumin5210/obsidian-iceberg/master/screenshot.png) |
@@ -426,7 +425,6 @@
 | [nxxxsooo/obsidian-opencode-theme](https://github.com/nxxxsooo/obsidian-opencode-theme) | ![OpenCode](https://raw.githubusercontent.com/nxxxsooo/obsidian-opencode-theme/master/screenshot.png) |
 | [aterrylu/obsidian-pitch-black](https://github.com/aterrylu/obsidian-pitch-black) | ![Pitch Black](https://raw.githubusercontent.com/aterrylu/obsidian-pitch-black/master/screenshot.png) |
 | [incantatem2/Obsidian-jolly-holly](https://github.com/incantatem2/Obsidian-jolly-holly) | ![Jolly Holly](https://raw.githubusercontent.com/incantatem2/Obsidian-jolly-holly/master/images/thumbnail-holly.jpg) |
-| [davszp/obsidian-rationale](https://github.com/davszp/obsidian-rationale) | ![Rationale](https://raw.githubusercontent.com/davszp/obsidian-rationale/master/assets/rationale-light-thumb.png) |
 | [orvpagadua/Code-Azur](https://github.com/orvpagadua/Code-Azur) | ![CodeAzur](https://raw.githubusercontent.com/orvpagadua/Code-Azur/master/cover.png) |
 | [moyf/obsidian-gumroad-theme](https://github.com/moyf/obsidian-gumroad-theme) | ![Brutal Gum](https://raw.githubusercontent.com/moyf/obsidian-gumroad-theme/master/screenshot.png) |
 | [sumruler/obsidian-theme-phycat](https://github.com/sumruler/obsidian-theme-phycat) | ![Phycat](https://raw.githubusercontent.com/sumruler/obsidian-theme-phycat/master/screenshot.png) |
@@ -1110,9 +1108,9 @@
 | [stevanfreeborn/obsidian-lavender-dimmed](https://github.com/stevanfreeborn/obsidian-lavender-dimmed) | ![Lavender Dimmed](https://raw.githubusercontent.com/stevanfreeborn/obsidian-lavender-dimmed/master/screenshots/preview.png) |
 | [changjonglee96/eduba-note-Obsidian-Theme](https://github.com/changjonglee96/eduba-note-Obsidian-Theme) | ![Eduba Note](https://raw.githubusercontent.com/changjonglee96/eduba-note-Obsidian-Theme/master/screenshot.png) |
 | [keqing996/ob-theme-veil](https://github.com/keqing996/ob-theme-veil) | ![Veil](https://raw.githubusercontent.com/keqing996/ob-theme-veil/master/./screenshots/screenshot.png) |
-| [ryukabe/obsidian-moonlit](https://github.com/ryukabe/obsidian-moonlit) | ![Moonlit](https://raw.githubusercontent.com/ryukabe/obsidian-moonlit/master/screenshot.png) |
 | [rockchewer/aero-landscape-obsidian](https://github.com/rockchewer/aero-landscape-obsidian) | ![Aero Landscape](https://raw.githubusercontent.com/rockchewer/aero-landscape-obsidian/master/screenshot.png) |
 | [alexxhchen-nu/pelagic-glass](https://github.com/alexxhchen-nu/pelagic-glass) | ![Pelagic Glass](https://raw.githubusercontent.com/alexxhchen-nu/pelagic-glass/master/screenshot.png) |
+| [loltim/paperback-obsidian-theme](https://github.com/loltim/paperback-obsidian-theme) | ![Paperback](https://raw.githubusercontent.com/loltim/paperback-obsidian-theme/master/images/natural-white.png) |
 | [agrippa1027/obsidian-hubbamax](https://github.com/agrippa1027/obsidian-hubbamax) | ![Hubbamax](https://raw.githubusercontent.com/agrippa1027/obsidian-hubbamax/master/screenshot.png) |
 | [usser33/Vortex-Void](https://github.com/usser33/Vortex-Void) | ![Vortex Void](https://raw.githubusercontent.com/usser33/Vortex-Void/master/Screenshots/VORT.png) |
 | [saimehsan/hacker-blue-obsidian](https://github.com/saimehsan/hacker-blue-obsidian) | ![Hacker Blue](https://raw.githubusercontent.com/saimehsan/hacker-blue-obsidian/master/screenshot.png) |
@@ -1206,7 +1204,12 @@
 | [caetanofacco/azul-profundo-obsidian](https://github.com/caetanofacco/azul-profundo-obsidian) | ![Azul Profundo](https://raw.githubusercontent.com/caetanofacco/azul-profundo-obsidian/master/screenshot.png) |
 | [husicahusicahusica/Web2-FrutigerAero-Skeuomorphic](https://github.com/husicahusicahusica/Web2-FrutigerAero-Skeuomorphic) | ![Skeuomorphic](https://raw.githubusercontent.com/husicahusicahusica/Web2-FrutigerAero-Skeuomorphic/master/preview.png) |
 | [raknah/obsidian-entropic](https://github.com/raknah/obsidian-entropic) | ![Entropic](https://raw.githubusercontent.com/raknah/obsidian-entropic/master/screenshot.png) |
-| [cerob/offprint](https://github.com/cerob/offprint) | ![Offprint](https://raw.githubusercontent.com/cerob/offprint/master/screenshots/screenshot.png) |
+| [cerob/offprint](https://github.com/cerob/offprint) | ![Offprint](https://raw.githubusercontent.com/cerob/offprint/master/screenshots/screenshot.webp) |
 | [omardoescode/nightcap](https://github.com/omardoescode/nightcap) | ![Nightcap](https://raw.githubusercontent.com/omardoescode/nightcap/master/screenshot.png) |
 | [ruuuuuubi/vaultscape-theme](https://github.com/ruuuuuubi/vaultscape-theme) | ![Vaultscape](https://raw.githubusercontent.com/ruuuuuubi/vaultscape-theme/master/screenshot.png) |
 | [cerob/preprint](https://github.com/cerob/preprint) | ![Preprint](https://raw.githubusercontent.com/cerob/preprint/master/screenshots/screenshot.png) |
+| [yomilab/yomi-theme-obsidian](https://github.com/yomilab/yomi-theme-obsidian) | ![Yomi Reading](https://raw.githubusercontent.com/yomilab/yomi-theme-obsidian/master/screenshot.png) |
+| [davidhurtadoai/frontlight-e-ink-reader](https://github.com/davidhurtadoai/frontlight-e-ink-reader) | ![Frontlight E Ink Reader](https://raw.githubusercontent.com/davidhurtadoai/frontlight-e-ink-reader/master/screenshots/screenshot.png) |
+| [haza/pop-up-book](https://github.com/haza/pop-up-book) | ![Pop-up Book](https://raw.githubusercontent.com/haza/pop-up-book/master/screenshot.png) |
+| [ibehren1/obsidian-nighttrain-theme](https://github.com/ibehren1/obsidian-nighttrain-theme) | ![Nighttrain](https://raw.githubusercontent.com/ibehren1/obsidian-nighttrain-theme/master/screenshots/screenshot.png) |
+| [hamidrezaashkiyan/obsidian-vscode-islands](https://github.com/hamidrezaashkiyan/obsidian-vscode-islands) | ![VS Code Modern Islands](https://raw.githubusercontent.com/hamidrezaashkiyan/obsidian-vscode-islands/master/assets/preview-dark.png) |
