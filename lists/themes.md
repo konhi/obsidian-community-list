@@ -269,6 +269,7 @@
 | [benjaminezequiel/playground-theme](https://github.com/benjaminezequiel/playground-theme) | ![Playground](https://raw.githubusercontent.com/benjaminezequiel/playground-theme/master/docs/screenshot01.png) |
 | [druxorey/minimal-dracula-for-obsidian](https://github.com/druxorey/minimal-dracula-for-obsidian) | ![Minimal Dracula](https://raw.githubusercontent.com/druxorey/minimal-dracula-for-obsidian/master/resources/cover.png) |
 | [inc44/OLED.Black](https://github.com/inc44/OLED.Black) | ![OLED.Black](https://raw.githubusercontent.com/inc44/OLED.Black/master/screenshot.png) |
+| [laughmaker/Zen](https://github.com/laughmaker/Zen) | ![Zen](https://raw.githubusercontent.com/laughmaker/Zen/master/cover.png) |
 | [iwa/Sei](https://github.com/iwa/Sei) | ![Sei](https://raw.githubusercontent.com/iwa/Sei/master/assets/thumbnail.jpg) |
 | [babidisrc/obsidian-sunbather](https://github.com/babidisrc/obsidian-sunbather) | ![Sunbather](https://raw.githubusercontent.com/babidisrc/obsidian-sunbather/master/thumbnail.png) |
 | [afonsomiranda02/MinimalRed-Obsidian-Theme](https://github.com/afonsomiranda02/MinimalRed-Obsidian-Theme) | ![Minimal Red](https://raw.githubusercontent.com/afonsomiranda02/MinimalRed-Obsidian-Theme/master/cover.png) |
@@ -441,7 +442,7 @@
 | [matothetomato/Elysian](https://github.com/matothetomato/Elysian) | ![Elysian](https://raw.githubusercontent.com/matothetomato/Elysian/master/cover.png) |
 | [sikoso774/Nebulux](https://github.com/sikoso774/Nebulux) | ![Nebulux](https://raw.githubusercontent.com/sikoso774/Nebulux/master/screenshot.png) |
 | [nnniv/palenight.obsidian](https://github.com/nnniv/palenight.obsidian) | ![Palenight](https://raw.githubusercontent.com/nnniv/palenight.obsidian/master/assets/screenshot.png) |
-| [darkings/Obsidian-MonokaiSyntax](https://github.com/darkings/Obsidian-MonokaiSyntax) | ![Monokai Syntax](https://raw.githubusercontent.com/darkings/Obsidian-MonokaiSyntax/master/screenshot.png) |
+| [4x1ons/Obsidian-MonokaiSyntax](https://github.com/4x1ons/Obsidian-MonokaiSyntax) | ![Monokai Syntax](https://raw.githubusercontent.com/4x1ons/Obsidian-MonokaiSyntax/master/screenshot.png) |
 | [amdhj22/rbr.obsidian](https://github.com/amdhj22/rbr.obsidian) | ![RBR](https://raw.githubusercontent.com/amdhj22/rbr.obsidian/master/screenshot.png) |
 | [randomusername21349/cognia-noir](https://github.com/randomusername21349/cognia-noir) | ![Cognia Noir](https://raw.githubusercontent.com/randomusername21349/cognia-noir/master/screenshot.png) |
 | [steven-theuerl/forest-phosphor-obsidian](https://github.com/steven-theuerl/forest-phosphor-obsidian) | ![Forest Phosphor](https://raw.githubusercontent.com/steven-theuerl/forest-phosphor-obsidian/master/screenshot.png) |
@@ -1202,14 +1203,20 @@
 | [iiamchloechloe-pixel/obsidian-amber-folio](https://github.com/iiamchloechloe-pixel/obsidian-amber-folio) | ![Amber Folio](https://raw.githubusercontent.com/iiamchloechloe-pixel/obsidian-amber-folio/master/screenshot.png) |
 | [iiamchloechloe-pixel/obsidian-iris-nocturne](https://github.com/iiamchloechloe-pixel/obsidian-iris-nocturne) | ![Iris Nocturne](https://raw.githubusercontent.com/iiamchloechloe-pixel/obsidian-iris-nocturne/master/screenshot.png) |
 | [caetanofacco/azul-profundo-obsidian](https://github.com/caetanofacco/azul-profundo-obsidian) | ![Azul Profundo](https://raw.githubusercontent.com/caetanofacco/azul-profundo-obsidian/master/screenshot.png) |
-| [husicahusicahusica/Web2-FrutigerAero-Skeuomorphic](https://github.com/husicahusicahusica/Web2-FrutigerAero-Skeuomorphic) | ![Skeuomorphic](https://raw.githubusercontent.com/husicahusicahusica/Web2-FrutigerAero-Skeuomorphic/master/preview.png) |
+| [likemusicwithh/Web2-FrutigerAero-Skeuomorphic](https://github.com/likemusicwithh/Web2-FrutigerAero-Skeuomorphic) | ![Skeuomorphic](https://raw.githubusercontent.com/likemusicwithh/Web2-FrutigerAero-Skeuomorphic/master/preview.png) |
 | [raknah/obsidian-entropic](https://github.com/raknah/obsidian-entropic) | ![Entropic](https://raw.githubusercontent.com/raknah/obsidian-entropic/master/screenshot.png) |
 | [cerob/offprint](https://github.com/cerob/offprint) | ![Offprint](https://raw.githubusercontent.com/cerob/offprint/master/screenshots/screenshot.webp) |
 | [omardoescode/nightcap](https://github.com/omardoescode/nightcap) | ![Nightcap](https://raw.githubusercontent.com/omardoescode/nightcap/master/screenshot.png) |
 | [ruuuuuubi/vaultscape-theme](https://github.com/ruuuuuubi/vaultscape-theme) | ![Vaultscape](https://raw.githubusercontent.com/ruuuuuubi/vaultscape-theme/master/screenshot.png) |
-| [cerob/preprint](https://github.com/cerob/preprint) | ![Preprint](https://raw.githubusercontent.com/cerob/preprint/master/screenshots/screenshot.png) |
+| [cerob/preprint](https://github.com/cerob/preprint) | ![Preprint](https://raw.githubusercontent.com/cerob/preprint/master/screenshots/screenshot.webp) |
 | [yomilab/yomi-theme-obsidian](https://github.com/yomilab/yomi-theme-obsidian) | ![Yomi Reading](https://raw.githubusercontent.com/yomilab/yomi-theme-obsidian/master/screenshot.png) |
 | [davidhurtadoai/frontlight-e-ink-reader](https://github.com/davidhurtadoai/frontlight-e-ink-reader) | ![Frontlight E Ink Reader](https://raw.githubusercontent.com/davidhurtadoai/frontlight-e-ink-reader/master/screenshots/screenshot.png) |
 | [haza/pop-up-book](https://github.com/haza/pop-up-book) | ![Pop-up Book](https://raw.githubusercontent.com/haza/pop-up-book/master/screenshot.png) |
 | [ibehren1/obsidian-nighttrain-theme](https://github.com/ibehren1/obsidian-nighttrain-theme) | ![Nighttrain](https://raw.githubusercontent.com/ibehren1/obsidian-nighttrain-theme/master/screenshots/screenshot.png) |
 | [hamidrezaashkiyan/obsidian-vscode-islands](https://github.com/hamidrezaashkiyan/obsidian-vscode-islands) | ![VS Code Modern Islands](https://raw.githubusercontent.com/hamidrezaashkiyan/obsidian-vscode-islands/master/assets/preview-dark.png) |
+| [regawaras/coffee-folio](https://github.com/regawaras/coffee-folio) | ![Coffee Folio](https://raw.githubusercontent.com/regawaras/coffee-folio/master/coffee-folio.png) |
+| [matthew-pot/obsidian-seychelles-dusk](https://github.com/matthew-pot/obsidian-seychelles-dusk) | ![Seychelles Dusk](https://raw.githubusercontent.com/matthew-pot/obsidian-seychelles-dusk/master/screenshot.png) |
+| [trongawesome/cardigan-obsidian-theme](https://github.com/trongawesome/cardigan-obsidian-theme) | ![Cardigan](https://raw.githubusercontent.com/trongawesome/cardigan-obsidian-theme/master/screenshots/hero.png) |
+| [danieomai/true-obsidian-theme](https://github.com/danieomai/true-obsidian-theme) | ![true](https://raw.githubusercontent.com/danieomai/true-obsidian-theme/master/screenshot.png) |
+| [sauravsz/soft-paper-redux](https://github.com/sauravsz/soft-paper-redux) | ![Soft Paper Redux](https://raw.githubusercontent.com/sauravsz/soft-paper-redux/master/screenshot.png) |
+| [nobleseong-gif/obsidian-big-dipper](https://github.com/nobleseong-gif/obsidian-big-dipper) | ![Big Dipper](https://raw.githubusercontent.com/nobleseong-gif/obsidian-big-dipper/master/screenshot.png) |
