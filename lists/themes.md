@@ -1238,3 +1238,10 @@
 | [editinghero/Obsidian-Astral-OLED-theme](https://github.com/editinghero/Obsidian-Astral-OLED-theme) | ![Astral OLED](https://raw.githubusercontent.com/editinghero/Obsidian-Astral-OLED-theme/master/screenshot.png) |
 | [alex3l3t33/obsidian-atelier-scholar](https://github.com/alex3l3t33/obsidian-atelier-scholar) | ![Atelier Scholar](https://raw.githubusercontent.com/alex3l3t33/obsidian-atelier-scholar/master/screenshot.png) |
 | [beingoutoftime/obsidian-ferric](https://github.com/beingoutoftime/obsidian-ferric) | ![Ferric](https://raw.githubusercontent.com/beingoutoftime/obsidian-ferric/master/screenshot.png) |
+| [br4in/Flynn-OS](https://github.com/br4in/Flynn-OS) | ![Flynn OS](https://raw.githubusercontent.com/br4in/Flynn-OS/master/images/desktop.png) |
+| [zotekx/night-circuit](https://github.com/zotekx/night-circuit) | ![Night Circuit](https://raw.githubusercontent.com/zotekx/night-circuit/master/screenshot.png) |
+| [kw0006667/inkline-theme](https://github.com/kw0006667/inkline-theme) | ![Inkline](https://raw.githubusercontent.com/kw0006667/inkline-theme/master/screenshot.png) |
+| [alex3l3t33/obsidian-jinbang](https://github.com/alex3l3t33/obsidian-jinbang) | ![Jinbang](https://raw.githubusercontent.com/alex3l3t33/obsidian-jinbang/master/screenshot.png) |
+| [yzha5/YZ-Theme-Obsidian](https://github.com/yzha5/YZ-Theme-Obsidian) | ![YZ Palette](https://raw.githubusercontent.com/yzha5/YZ-Theme-Obsidian/master/screenshot.png) |
+| [amokran/Oceanico-Theme-for-Obsidian](https://github.com/amokran/Oceanico-Theme-for-Obsidian) | ![Oceanico](https://raw.githubusercontent.com/amokran/Oceanico-Theme-for-Obsidian/master/screenshot.png) |
+| [buraksaribas/fovea-obsidian](https://github.com/buraksaribas/fovea-obsidian) | ![Fovea](https://raw.githubusercontent.com/buraksaribas/fovea-obsidian/master/screenshot.png) |
